@@ -1484,9 +1484,15 @@ void ui_def_type_tag(EidosUiCtx *c, int x, int y, int w, int type)
     u32 col = ui_type_color(type);
     u32 dark = ((col >> 17) & 0x7F) << 16 | ((col >> 9) & 0x7F) << 8 | ((col >> 1) & 0x7F);
     const char *name = ui_type_name(type);
+    int text_w = ui_text_w(name, UI_FONT_SMALL), need = text_w + 1;
 
-    ui_tag(c, x, y, w, 13, 3, col);
-    ui_text(c, x + (w - ui_text_w(name, UI_FONT_SMALL)) / 2,
+    if (need > w) {                     /* a long name in another language */
+        x -= (need - w) / 2;
+        w = need;
+    }
+    /* (a name as wide as the tag would stick out of its cut corners) */
+    ui_tag(c, x, y, w, 13, w - text_w < 4 ? 1 : 3, col);
+    ui_text(c, x + (w - text_w) / 2,
             y + ui_text_y(13, UI_FONT_SMALL), name, UI_WHITE, (s32)dark,
             UI_FONT_SMALL, 1);
 }
