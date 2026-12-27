@@ -4,6 +4,7 @@
 //
 //   -Peidos.sdl=<SDL3 source tree>       its android-project's Java classes
 //   -Peidos.jniLibs=<folder>             <abi>/libSDL3.so and <abi>/libmain.so
+//   -Peidos.assets=<folder>              mods/*.zip, the mods the app brings (optional)
 
 plugins {
     id 'com.android.application'
@@ -67,6 +68,9 @@ android {
     sourceSets.main {
         java.srcDir "${sdlSource}/android-project/app/src/main/java"
         jniLibs.srcDir jniLibsDir
+        if (project.hasProperty('eidos.assets')) {
+            assets.srcDir project.property('eidos.assets')
+        }
     }
     packagingOptions {
         jniLibs {

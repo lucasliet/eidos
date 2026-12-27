@@ -17,6 +17,11 @@ Needs the Android SDK with an NDK (r27 or later: `sdkmanager "ndk;27.3.13750724"
 a JDK 17 or later (Android Studio's own is found), CMake and Ninja. The APK
 is in `android/app/build/outputs/apk/debug/`. Only arm64-v8a is built.
 
+`--mod MOD.zip` (one mod folder in the zip, as `tools/ptbr/package_mod.py` makes it)
+puts a mod in the APK. At its first start the app copies it into the Black profile's
+`mods/` (`BundledMods.java`), once for each version of the zip: a mod the player
+removes stays removed, and one switched off is left alone.
+
 ## Running
 
 On the first start eidos asks for the ROM through Android's file list

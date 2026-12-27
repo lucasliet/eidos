@@ -169,14 +169,18 @@ public class EidosActivity extends SDLActivity {
                 }
             }
         }
+        java.io.File user = null;
+
         if (haveFileAccess()) {
             java.io.File dir = new java.io.File(
                 Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOCUMENTS), "eidos");
 
             if (dir.isDirectory() || dir.mkdirs()) {
                 SDLActivity.nativeSetenv("EIDOS_PUBLIC_DIR", dir.getAbsolutePath());
+                user = dir;
             }
         }
+        BundledMods.install(this, user);
         return super.getArguments();
     }
 

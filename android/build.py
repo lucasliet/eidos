@@ -7,7 +7,7 @@ release into libSDL3.so, and SDL3's android-project (this folder) packs them
 into an APK whose SDLActivity loads both (android/README.md).
 
     python3 android/build.py --module <build64>/module/eidos_boot.wasm
-                             [--build-dir build-android] [--release]
+                             [--build-dir build-android] [--release] [--mod MOD.zip]
 
 Needs the Android SDK (ANDROID_HOME, or Android Studio's default place) with
 an NDK, and a JDK 17 or later (JAVA_HOME, or Android Studio's own).
@@ -72,6 +72,8 @@ def main():
     ap.add_argument("--ndk", help="the NDK (default: the newest under the SDK)")
     ap.add_argument("--platform", default="android-26", help="the oldest Android it runs on")
     ap.add_argument("--release", action="store_true", help="assembleRelease (unsigned)")
+    ap.add_argument("--mod", action="append", default=[], metavar="MOD.zip",
+                    help="a mod the app puts into the Black profile (one folder in the zip; may be given again)")
     ap.add_argument("--jobs", type=int, default=8)
     a = ap.parse_args()
 
@@ -107,11 +109,18 @@ def main():
     for lib in (os.path.join(build, "libmain.so"), os.path.join(build, "sdl3", "libSDL3.so")):
         run([strip[0], "--strip-debug", "-o", os.path.join(libs, os.path.basename(lib)), lib])
 
+    assets = os.path.join(build, "modAssets")
+    shutil.rmtree(assets, ignore_errors=True)
+    os.makedirs(os.path.join(assets, "mods"))
+    for i, mod in enumerate(a.mod):
+        shutil.copyfile(mod, os.path.join(assets, "mods", "%d.zip" % i))
+
     genv = dict(os.environ, ANDROID_HOME=sdk, JAVA_HOME=java_home())
     here = os.path.dirname(os.path.abspath(__file__))
     run([os.path.join(here, "gradlew"), "--no-daemon",
          "assembleRelease" if a.release else "assembleDebug",
-         "-Peidos.sdl=" + sdl, "-Peidos.jniLibs=" + os.path.join(build, "jniLibs")],
+         "-Peidos.sdl=" + sdl, "-Peidos.jniLibs=" + os.path.join(build, "jniLibs"),
+         "-Peidos.assets=" + assets],
         cwd=here, env=genv)
     kind = "release" if a.release else "debug"
     print("android/build.py: %s" % os.path.join(here, "app", "build", "outputs", "apk", kind))
