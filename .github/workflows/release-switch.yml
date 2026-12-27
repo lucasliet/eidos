@@ -1,0 +1,73 @@
+name: Release (Switch)
+
+# Fork release: eidos for Nintendo Switch, plain and with the PT-BR mod.
+#
+# Triggered by a tag v*-switch.* (for example v0.3.0-switch.1), or by hand to
+# test the build (no release is created then).  The release lands as a draft
+# whose body is .github/switch-release-notes.md; review it and publish it.
+#
+# No ROM is used and no NSP is made: an NSP needs the player's own console keys.
+# The inherited upstream workflows (release.yml, macos.yml, discord.yml) are
+# disabled in the fork's Actions settings.
+
+on:
+  push:
+    tags: ["v*-switch.*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  switch:
+    name: switch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Install host build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ninja-build zstd
+      # pkg.devkitpro.org refuses hosted runners: take devkitPro from its image
+      - name: devkitPro (from devkitPro's image, date-pinned)
+        run: |
+          docker run --rm devkitpro/devkita64:20260219 \
+            tar -C /opt --exclude=devkitpro/pacman -cf - devkitpro | sudo tar -C /opt -xf -
+      - name: Restore the Switch toolchain
+        uses: actions/cache@v6
+        with:
+          path: .toolchain
+          key: switch-toolchain-${{ hashFiles('scripts/switch/packages*.lock', 'scripts/switch/setup-toolchain.sh', 'tools/fetch_*.py', 'cmake/aletheia_pin.cmake') }}
+      - name: Set up the pinned toolchain
+        env:
+          EIDOS_DEVKITPRO: /opt/devkitpro
+        run: scripts/switch/setup-toolchain.sh
+      - name: Check the build scripts
+        run: scripts/switch/test.sh
+      - name: Build the NRO
+        run: JOBS="$(nproc)" scripts/switch/build.sh
+      - name: Package
+        run: |
+          source .toolchain/env.sh
+          uv run --no-project python tools/ptbr/package_mod.py \
+            --mod mods/ptbr --nro build-switch/out/eidos.nro --out-dir build-switch/ptbr
+          mkdir -p build-switch/release
+          cp dist/eidos-nintendo-switch.zip build-switch/release/
+          cp "build-switch/ptbr/Pokemon Black PT-BR (Switch).zip" build-switch/release/eidos-nintendo-switch-ptbr.zip
+          cp "build-switch/ptbr/Pokemon Black PT-BR (mod).zip" build-switch/release/eidos-mod-ptbr.zip
+          (cd build-switch/release && sha256sum -- *.zip > SHA256SUMS && cat SHA256SUMS)
+      - uses: actions/upload-artifact@v7
+        with:
+          name: eidos-switch
+          path: build-switch/release/*
+          if-no-files-found: error
+      - name: Draft release
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" build-switch/release/* --draft --verify-tag \
+            --title "eidos Switch $GITHUB_REF_NAME" \
+            --notes-file .github/switch-release-notes.md
