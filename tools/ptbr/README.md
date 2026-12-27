@@ -125,3 +125,31 @@ uv run --no-project python tools/ptbr/build_ui_text.py \
 uv run --no-project python tools/ptbr/verify_ui_text.py \
     --ui-text mods/ptbr/ui_text.txt --work build-ui-ptbr
 ```
+
+## Checking that the text fits
+
+```bash
+uv run --no-project python tools/ptbr/check_width.py            # errors
+uv run --no-project python tools/ptbr/check_width.py --warnings # and warnings
+uv run --no-project python tools/ptbr/test_check_width.py       # its tests
+```
+
+Run it after every rebuild; `package_mod.py` runs it too and refuses a mod with
+errors. It needs `build-extract/rom` (step 1) and aletheia's tools, or
+`--rom`/`--tools`; without them it exits 2 and the package is made unchecked.
+
+It measures every line of the mod's `.msg` files in pixels, with the ROM's fonts
+and the pen steps of the game's print system, against the window that shows it:
+
+| Method | Window | Reports |
+|---|---|---|
+| `table` | `windows.tsv`, read from the game's code, with the source of each | errors and warnings |
+| `field` | the command that prints the line in the field scripts; the message box when no script names the line | errors and warnings |
+| `english` | unknown: the widest English line of the bank | a warning, an error only past the screen's 256 px |
+
+An **error** is cut in most games: too wide with names of a usual length in its
+slots, or too many lines for the page. A **warning** is too wide only with the
+longest names, or passes the English. A line no wider than its own English is
+never reported. When a warning turns out to be a real cut, add the window to
+`windows.tsv`. `ui_text.txt` is not checked: the engine's own screens fit their
+labels themselves.

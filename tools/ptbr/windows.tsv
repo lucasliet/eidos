@@ -1,0 +1,47 @@
+# The windows the game prints its message banks in, for check_width.py.
+#
+# archive	bank	ids	width	rows	font	source
+#
+# ids is * or a list of numbers and ranges.  width is in pixels from where the
+# text starts to the window's right edge, rows is the lines a page shows (0: not
+# checked), font is the member of a/0/2/3.  The sources are files of aletheia,
+# src/game; a table a file names is read from the overlay's data.  Of two rows
+# for one message the first counts.
+#
+# A width of 0 is text that slides past or is not printed in a window: not checked.
+#
+# Banks without a row are held against the original English (see check_width.py).
+a/0/0/2	3	*	240	0	0	ov070/itemmenu.c, messageWindows[0]: 30 tiles
+a/0/0/2	4	*	240	0	0	ov088/startmenu.c, STARTMENU_SaveEraseCreateWindow: 30 tiles
+a/0/0/2	13-16	*	240	2	0	ov093/btlv_scu.c, msgWin: 30 tiles
+a/0/0/2	17	40-51	240	0	0	ov197/b_bag_main.c, itemMsgWin: 30 tiles
+a/0/0/2	29	17-28	240	2	0	ov068/option_menu.c, OPTION_WINDOW_DESCRIPTION: 30 tiles
+a/0/0/2	38	*	0	0	0	ov048/gimmick_obj_elboard.c: the sign's text slides
+a/0/0/2	44	*	240	2	0	ov204/intro_msg.c, textWin: 30 tiles
+a/0/0/2	53	*	216	3	0	ov021/scrcmd_proc_fld.c, d_021DE170[5] (the shop): 27 tiles; the Bag has 232, the battle's 220
+a/0/0/2	58	*	240	0	0	ov177/wifibattlematch_util.c: 30 tiles
+a/0/0/2	69	19-99	240	2	0	ov071/monolith_mission_select.c, msgWindow: 30 tiles
+a/0/0/2	80	*	240	0	0	ov121/mystery_util.c: 30 tiles
+a/0/0/2	81	*	240	2	0	ov194/namein_graphic.c: 30 tiles
+a/0/0/2	87	*	240	0	0	ov123/gsync_message.c: 30 tiles
+a/0/0/2	159	*	240	2	0	ov119/pokemontrade_save.c, POKETRADE_SAVE_OpenMessageWindow: 30 tiles
+a/0/0/2	160	*	184	1	0	ov071/monolith_power.c, entryBitmaps: 23 tiles
+a/0/0/2	161	*	224	3	0	ov071/monolith_power.c, windows[1]: 28 tiles
+a/0/0/2	177-178	*	256	0	0	ov181/staff_roll.c, windowA: the screen
+a/0/0/2	179	17-99	240	0	0	ov088/startmenu.c, descWindow: 30 tiles
+a/0/0/2	183	*	144	2	0	ov198/b_plist_draw.c, d_02211CB0[2]: 18 tiles; the summary has 155
+a/0/0/2	184	*	240	0	0	ov010/fld_btl_inst_tool.c: 30 tiles
+a/0/0/2	185	*	228	0	0	ov072/townmap.c: x 28 to the screen's edge
+a/0/0/2	188	*	191	0	0	ov131/p_sta_info.c, STA_INFO_WIN_MEMO: 24 tiles, x 1
+a/0/0/2	189	*	240	2	0	ov093/btlv_scu.c, msgWin: 30 tiles
+a/0/0/2	200	*	232	2	0	ov021/talkmsgwin.c: 30 tiles, x 8
+a/0/0/2	202	*	239	3	0	ov131/p_sta_skill.c, P_STA_SKILL_WindowTemplates[11]: 30 tiles, x 1
+a/0/0/2	208	*	216	2	0	ov135/worldtrade_*.c, the message frames: 27 tiles
+a/0/0/2	209	*	216	0	0	ov099/wifi_club.c, talkWin: 27 tiles
+a/0/0/2	210	*	240	0	0	ov177/wifibattlematch_util.c: 30 tiles
+a/0/0/2	235-237	*	220	3	0	ov206/zukan_info.c, d_021BC174[3]: 28 tiles, x 4
+a/0/0/2	260-261	*	120	1	0	ov206/zukan_info.c, d_021BC174[1]: 15 tiles, centred
+a/0/0/3	1	0-3	240	0	0	ov221/chihou_zukan_award.c, d_021BA174: 30 tiles
+a/0/0/3	1	4-6	160	0	0	ov222/zenkoku_zukan_award.c, d_021BA220: 20 tiles
+a/0/0/3	423	*	240	0	0	ov021/scrcmd_proc_fld.c, d_021DE170[6]: 30 tiles
+a/0/0/3	430	12	192	7	0	ov223/psel.c, sPselEntryTable[0] (Juniper's letter): 24 tiles

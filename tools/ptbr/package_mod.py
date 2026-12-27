@@ -4,6 +4,7 @@
 import argparse
 from pathlib import Path
 import re
+import subprocess
 import sys
 import zipfile
 
@@ -29,6 +30,7 @@ O pacote contem o NRO compilado do fork lucasliet/eidos.
 
 ALLOWED_MOD_SUFFIXES = {".msg", ".txt", ".md"}
 MAX_TEXT_BYTES = 2 * 1024 * 1024
+WIDTHS_NOT_CHECKED = 2     # check_width.py's status without the ROM's data
 MSG_LINE_RE = re.compile(r"^\s*\d+\s*=")
 
 
@@ -78,6 +80,15 @@ def write_zip(items, out):
             archive.writestr(info, payload)
 
 
+def check_widths(mod):
+    """Refuse a mod whose text the game would cut.  Without the ROM's data (as in
+    the release workflow) the checker says so and the package is still made."""
+    checker = ROOT / "tools" / "ptbr" / "check_width.py"
+    status = subprocess.run([sys.executable, str(checker), "--mod", str(mod)]).returncode
+    if status not in (0, WIDTHS_NOT_CHECKED):
+        raise SystemExit(f"text does not fit its windows in {mod}, see above")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--mod", required=True)
@@ -90,6 +101,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     if not (mod / "eidos_mod.txt").is_file():
         raise SystemExit(f"not a mod directory: {mod}")
+    check_widths(mod)
 
     mod_items = []
     add_tree(mod_items, mod, "ptbr")
