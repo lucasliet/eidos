@@ -208,6 +208,10 @@ int  ui_text_wrapped(EidosUiCtx *c, int x, int y, int width, int step, int max,
                      const char *utf8, u32 color, s32 shadow, int font);
 /* utf8, or as much of it as fits maxw pixels with "..." after it, in buf. */
 const char *ui_text_fit(char *buf, size_t n, const char *utf8, int maxw, int font);
+/* A name for maxw pixels: in the large font, else the medium one (*font says which), else cut as ui_text_fit does. */
+const char *ui_name_fit(char *buf, size_t n, const char *utf8, int maxw, int *font);
+/* The next code point of a UTF-8 text, past which *utf8 is moved. */
+u32 ui_text_next(const char **utf8);
 
 EidosUiRect ui_rect(int x, int y, int w, int h);
 

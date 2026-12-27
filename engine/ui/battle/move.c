@@ -349,6 +349,24 @@ static MoveTouch move_touch(const UiBattleLayout *l, const MoveV *mv, u32 frame,
     return t;
 }
 
+/* The tile width at which the longest of the four names fits in the medium font. */
+static int move_names_w(const MoveV *mv)
+{
+    int i, most = 0;
+
+    for (i = 0; i < 4; i++) {
+        char name[40];
+        int w;
+
+        if (mv[i].id != 0) {
+            bt_move_name(mv[i].id, name, sizeof(name));
+            w = ui_text_w(name, UI_FONT_MEDIUM) + MOVE_TILE_PAD;
+            most = w > most ? w : most;
+        }
+    }
+    return most;
+}
+
 static void move_run(EidosUiCtx *c, EidosUiView *view, const EidosUiFrame *in)
 {
     u32 keys[4] = { BW_KEY_A, BW_KEY_B, 0, 0 };
@@ -386,14 +404,15 @@ static void move_run(EidosUiCtx *c, EidosUiView *view, const EidosUiFrame *in)
     if (!gptr_ok(poke)) {
         return;
     }
-    bt_battle_begin(c, &sh, &l, UI_BATTLE_MOVES);
-    bt_chooser_corners(c, &b);
-    keys_live(&b);
-    cur = bt_input_cursor(&b);
     struggle = rd32(b.in, 0x220) == 1;
     for (i = 0; i < 4; i++) {
         move_read(poke, i, &mv[i]);
     }
+    sh.move_w = struggle ? 0 : move_names_w(mv);
+    bt_battle_begin(c, &sh, &l, UI_BATTLE_MOVES);
+    bt_chooser_corners(c, &b);
+    keys_live(&b);
+    cur = bt_input_cursor(&b);
     /* the gimmick control: there while the Pokemon can use one with a move */
     g_gim_at.h = 0;
     if (!struggle) {

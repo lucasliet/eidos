@@ -324,6 +324,15 @@ static int test_text(void)
 
     /* width: advances sum */
     BW_CHECK_EQ("width AB", ui_text_w("AB", UI_FONT_LARGE), 10);
+    {
+        char cut[16];
+        int font = -1;
+
+        BW_CHECK_EQ("a name that fits is whole", strcmp(ui_name_fit(cut, sizeof cut, "ABC", 15, &font), "ABC"), 0);
+        BW_CHECK_EQ("in the large font", font, UI_FONT_LARGE);
+        BW_CHECK_EQ("a longer one is cut", strcmp(ui_name_fit(cut, sizeof cut, "ABCDEF", 25, &font), "AB..."), 0);
+        BW_CHECK_EQ("in the medium font", font, UI_FONT_MEDIUM);
+    }
     BW_CHECK_EQ("width i", ui_text_w("ii", UI_FONT_SMALL), 6);
     BW_CHECK_EQ("width A A", ui_text_w("A A", UI_FONT_MEDIUM), 13);
     BW_CHECK_EQ("width empty", ui_text_w("", UI_FONT_LARGE), 0);
