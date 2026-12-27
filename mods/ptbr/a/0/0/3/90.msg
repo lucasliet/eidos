@@ -1,4 +1,4 @@
-0 = Adoramos esportes.\nVer os jogos é ótimo, mas também gostamos de{BE00}\nassistir aos treinos!
+0 = Adoramos esportes. Ver os jogos\né ótimo, mas também gostamos de{BE00}\nassistir aos treinos!
 1 = Novas modalidades de basquete e tênis,\ncriadas por pessoas e Pokémon...{BE00}\nTalvez sejam formas avançadas de esporte.
 2 = Ei! Agora! Ali!\nAh! Não! Não, não!{BE01}\nIsso! Isso, isso!\nÉ isso aí! Haha!{BE01}\nPor que você não faz como eu falei?!
 3 = Fico assistindo ao treino em silêncio.\nÉ que confio nos atletas!

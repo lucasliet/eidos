@@ -4,5 +4,5 @@
 3 = O tipo do Poder Oculto deste Pokémon\nseria {0103:0000}!
 4 = Se quiser saber, é só me pedir, e eu\nativo meu poder oculto para você!
 5 = Um Ovo não pode usar\nPoder Oculto!
-6 = Desculpe, mas este Pokémon não pode aprender\na usar Poder Oculto.
+6 = Desculpe, mas este Pokémon não\npode aprender a usar Poder Oculto.
 7 = O Entree e o Pass Power...\nO que diabos é o Entralink?

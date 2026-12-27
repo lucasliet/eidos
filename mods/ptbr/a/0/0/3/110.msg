@@ -11,7 +11,7 @@
 10 = Não, valeu!
 11 = Ah, desculpe. Acabou tudo.{BE01}\nAquele tal de Charles comprou\ntudo o que eu tinha.
 12 = Você! Que bom que veio!\nQuer uma coisa boa?
-13 = Então, me mostre um Pokémon de Nv. 30 ou mais!{BE01}
+13 = Então me mostre um Pokémon de Nv. 30!{BE01}
 14 = Ah! Forte!{BE01}\nVocê, ótimo!\nPegue isto!{BE01}
 15 = Ah! Você ainda não é tão bom!{BE01}\nDepois de treinar os Pokémon,\nvolte aqui de novo!
 16 = Você, modesto!\nDevia aceitar que quer uma coisa boa!
@@ -19,7 +19,7 @@
 18 = Deve haver uma cidade muito prática, onde\ntudo é importado e tudo{BE00}\nestá disponível.
 19 = Em algum lugar, há uma cidade tranquila\nonde se valorizam as estações do ano.{BE01}\nOuvi dizer que importamos\nmuitos produtos dessa cidade!
 20 = É divertido ver os vegetais da estação.{BE01}\nAfinal, quando as estações mudam,\nos vegetais disponíveis também mudam!
-21 = Sempre que vimos ao mercado,\nencontramos vegetais de todas as estações.{BE00}\nNão é uma maravilha?
+21 = Sempre que vimos ao mercado, encontramos\nvegetais de todas as estações.{BE00}\nNão é uma maravilha?
 22 = Mercadorias que saem de Driftveil chegam\na uma cidade em algum outro lugar...{BE01}\nPois é. O mundo está conectado.
 23 = Mercadorias que saem de uma cidade\nem algum outro lugar chegam a Driftveil...{BE01}\nPois é. O mundo está conectado.
 24 = Eu já fiz parte da Equipe Plasma.\nTenho vários tipos de incenso.{BE01}

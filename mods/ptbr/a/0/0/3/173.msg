@@ -8,9 +8,9 @@
 7 = O rei da Equipe Plasma mostrará ao povo\nde Unova que é mais forte que um{BE00}\nCampeão que mantém Pokémon presos!{BE01}\nE, como o herói que fundou Unova,\nserá acompanhado pelo Pokémon{BE00}\nlendário.{BE01}\nEle dará esta ordem!\n“Treinadores, libertem seus Pokémon!”{BE01}\nPara isso, preparamos um castelo à altura\nde Reshiram, o Pokémon lendário, e{BE00}\ndo nosso rei!{BE01}
 8 = O rei da Equipe Plasma mostrará ao povo\nde Unova que é mais forte que um{BE00}\nCampeão que mantém Pokémon presos!{BE01}\nE, como o herói que fundou Unova,\nserá acompanhado pelo Pokémon{BE00}\nlendário.{BE01}\nEle dará esta ordem!\n“Treinadores, libertem seus Pokémon!”{BE01}\nPara isso, preparamos um castelo à altura\nde Zekrom, o Pokémon lendário, e{BE00}\ndo nosso rei!{BE01}
 9 = Alder: Não vou perder!{BE01}\nLutarei por todos os Treinadores que amam\nseus Pokémon e por todos os Pokémon que{BE00}\nconfiam em seus Treinadores!{BE01}
-10 = Ghetsis: Nosso rei não tem interesse em você.{BE01}\nEle já concluiu que a vitória contra\nvocê é garantida.{BE01}
+10 = Ghetsis: Você não interessa ao nosso rei.{BE01}\nEle já concluiu que a vitória contra\nvocê é garantida.{BE01}
 11 = Alder: Então ficou para trás só para\nme dizer isso? Para me humilhar?{BE01}
-12 = Ghetsis: Claro que não.{BE01}\nFaço isso por gentileza.\nSim, por gentileza.{BE01}\nEstou evitando que o Campeão se machuque\nsem motivo.{BE01}\nMas confesso: adoro ver\nalguém perder toda a esperança.\nEsse instante me agrada.{BE01}\nEsse momento me dá prazer.{BE01}\nBem, até mais.{BE01}
+12 = Ghetsis: Claro que não.{BE01}\nFaço isso por gentileza.\nSim, por gentileza.{BE01}\nEstou evitando que o Campeão\nse machuque sem motivo.{BE01}\nMas confesso: ver alguém\nperder toda a esperança...{BE01}\nAdoro assistir\na esse instante.{BE01}\nBem, até mais.{BE01}
 13 = Cheren: Alder...\nO que vai fazer agora?{BE01}
 14 = Alder: Hmm...{BE01}\nParece que só me resta voltar à Liga\nPokémon e lutar contra N.{BE01}\nMas me incomoda fazer exatamente o\nque Ghetsis quer...{BE01}\nMais importante: o que faremos\ncom a Dark Stone?{BE01}
 15 = Alder: Hmm...{BE01}\nParece que só me resta voltar à Liga\nPokémon e lutar contra N.{BE01}\nMas me incomoda fazer exatamente o\nque Ghetsis quer...{BE01}\nMais importante: o que faremos\ncom a Light Stone?{BE01}

@@ -6,7 +6,7 @@
 5 = Até para não fazer nada, eu me esforço\nao máximo. Sempre levo tudo a sério!
 6 = Esta é uma cidade que nunca dorme...\nMas eu preciso do meu sono de beleza.
 7 = Queria que existissem sapatos\nque recarregassem energia ao andar!
-8 = Meu cliente importante deve estar esperando...
+8 = Meu cliente deve estar esperando...
 9 = Eu só continuo andando... Hoje, amanhã\ne depois de amanhã.
 10 = Boa sorte pra mim!\nBoa sorte pra você!
 11 = Vou assistir a um jogo de beisebol\nneste fim de semana.
@@ -24,7 +24,7 @@
 23 = Argh! Você me distraiu! Eu estava tentando\ncontar todos os pedestres!
 24 = Ei, ei, garoto!\nÉ perigoso!
 25 = Você vai virar motoqueiro\nquando crescer?
-26 = O vento da noite tá me gelando até os ossos...\nMinha moto também está congelando...
+26 = O vento da noite tá gelando meus ossos...\nMinha moto também tá congelando...
 27 = Iuhuu!
 28 = Uhuuu!
 29 = É mesmo?

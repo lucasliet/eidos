@@ -7,5 +7,5 @@
 7 = Equipe Plasma: Ninguém!\nNão vou deixar ninguém nos deter!
 8 = Equipe Plasma: Por que você se mete\nno nosso caminho mesmo sem compreender{BE00}\nnosso objetivo sublime?!
 9 = Equipe Plasma: Tão jovem e tão forte!
-10 = Equipe Plasma: Tá bom, então. Se devo perder,\nque seja para o Líder de Ginásio.
+10 = Equipe Plasma: Tá bom, então. Se devo\nperder, que seja para o Líder de Ginásio.
 11 = Equipe Plasma: Neste momento,\nnosso rei está no andar de cima...{BE01}\nNão há nada que você possa fazer!

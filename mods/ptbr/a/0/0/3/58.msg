@@ -1,7 +1,7 @@
 0 = Uma bela melodia alegra as pessoas.\nUma triste entristece...{BE00}\nEsse é o poder das melodias...
-1 = O aroma que você me trouxe me lembrou\nde uma melodia antiga dos recantos das minhas{BE00}\nlembranças cor de sépia.{BE01}\nEra uma canção que minha mãe adorava...\nMe faz sentir uma saudade enorme.{BE01}\nQuer ouvir a melodia?{BE01}
+1 = O aroma que você me trouxe me lembrou de\numa melodia antiga dos recantos das minhas{BE00}\nlembranças cor de sépia.{BE01}\nEra uma canção que minha mãe adorava...\nMe faz sentir uma saudade enorme.{BE01}\nQuer ouvir a melodia?{BE01}
 2 = Minha mãe me contou de um Pokémon\nque tocava uma melodia e dançava leve{BE00}\nenchendo corações de alegria.{BE01}\nDepois a tristeza escureceu tudo,\ne o Pokémon perdeu a melodia...{BE01}\nE naquela época, uns sapatos\nvermelhos se perderam por aí...{BE01}
-3 = Quando você atravessou a porta,\nlembrei da melodia!{BE01}\nE o Pokémon que tinha esquecido como\ndançar voltou a dar passos leves outra vez!{BE01}\nVocê é a inspiração.\nVocê é uma criança misteriosa...
+3 = Quando você atravessou a porta,\nlembrei da melodia!{BE01}\nE o Pokémon que tinha esquecido\ncomo dançar voltou a dar passos leves!{BE01}\nVocê é a inspiração.\nVocê é uma criança misteriosa...
 4 = Faça ele cantar a Canção Ancestral.{BE01}\nA Forma Aria vai virar Forma Pirouette,\ne vice-versa.
 5 = {0102:0000} lembrou\nda Canção Ancestral que tinha esquecido!{BE01}
 8 = Esta é a sua primeira visita a este café.\nEstou certo?{BE01}\nPor favor...{BE01}

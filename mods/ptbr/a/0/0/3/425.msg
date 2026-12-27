@@ -3,7 +3,7 @@
 2 = Deixa eu ver...{BE01}\nBom, esse Pokémon pode aprender o golpe,\nmas vocês precisam ter um laço de{BE00}\namizade bem forte primeiro.{BE01}\nAcho que ainda não posso ensinar.
 3 = Ah, que ótimo!\nAh, mas...{BE01}\nParece que você não tem nenhum\nPokémon que possa aprender esse golpe.
 4 = Que ótimo! Qual Pokémon vai\naprender esse golpe?{BE01}
-5 = Hmm... Desculpa...\nEsse Pokémon não pode aprender esse golpe!
+5 = Hmm... Desculpa... Esse Pokémon\nnão pode aprender esse golpe!
 6 = O quê?{BE01}\nVocê quer que eu ensine o golpe a um Ovo?\nTá bom, vou tentar o meu melhor!{BE01}\n...\n...{BE01}\nDesculpa!\nAcho que é impossível!
 7 = Esse aqui?{BE01}\nHmm, mas... parece que esse Pokémon\njá conhece {0107:0000}.
 8 = Iris: O poder do Meteoro do Dragão é\nincrível demais!{BE01}\nMas depois de usá-lo, o seu Atq. Esp.\ndiminui.
@@ -19,8 +19,8 @@
 19 = Hmm...{BE01}\nEste Pokémon pode aprender o golpe, mas\nseu laço de amizade ainda não é{BE00}\nforte o suficiente.{BE01}\nSendo assim, não posso ensinar\nesse golpe a ele.
 20 = Entendo...{BE01}\nMas não há nenhum Pokémon com\nvocê agora que possa aprender esse golpe.
 21 = Qual Pokémon deve\naprender esse golpe?{BE01}
-22 = Sinto muito, mas...{BE01}\nEste Pokémon não pode aprender esse golpe.
-23 = É um pedido interessante, mas...\nNem mesmo eu posso ensinar um golpe a um Ovo.
+22 = Sinto muito, mas...{BE01}\nEste Pokémon não aprende esse golpe.
+23 = É um pedido interessante, mas... Nem\nmesmo eu posso ensinar um golpe a um Ovo.
 24 = Hmm... Parece que este Pokémon\njá conhece {0107:0000}.
 25 = Drayden: O poder do Meteoro do Dragão é\nexcepcional, mas usá-lo reduz{BE00}\no Atq. Esp. de quem usa.
 26 = Sua busca por poder trouxe você\naté aqui...{BE01}\nMuito bem.{BE01}\nVou recompensar sua paixão com alguns\ngolpes absolutamente espantosos.{BE01}\nSão os golpes definitivos!{BE01}\nDevo ensiná-los aos\nseus Pokémon?
@@ -40,6 +40,6 @@
 42 = Olha, esse Pokémon não pode aprender esse\ngolpe especial!{BE01}\nJá te falei, é só para o Pokémon que\ncomeçou a jornada com você.
 43 = Ensinar um golpe a um Ovo?\nQue papo maluco é esse?!
 44 = Esse Pokémon... Bem, parece que ele ainda\nnão tá muito à vontade com você.
-45 = Não posso ensinar duas vezes. Esse Pokémon\njá conhece o golpe especial!
+45 = Não posso ensinar duas vezes. Esse\nPokémon já conhece o golpe especial!
 46 = Quer que eu ensine {0107:0001}\npara {0101:0000}?
 47 = Os Pokémon de quem mais gosto são\nos que você ganha da professora!{BE01}\nEnsinar a todos eles um golpe\nespecial, um golpe de combo...{BE00}\nEssa é a minha promessa!

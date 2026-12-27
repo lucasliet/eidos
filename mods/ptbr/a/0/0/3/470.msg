@@ -4,7 +4,7 @@
 3 = Por aqui, por favor.{BE01}
 4 = ...Ah?{BE01}\nSinto muito, mas você não tem amigos\nregistrados no seu Pal Pad.{BE01}\nO Clube Wi-Fi não pode ser usado se\nnão houver amigos no seu Pal Pad.{BE01}\nAo menos gostaria de obter seu próprio\nFriend Code?{0200:0000}
 5 = ...Ah?{BE01}\nSinto muito, mas você não tem amigos\nregistrados no seu Pal Pad.{BE01}\nO Clube Wi-Fi não pode ser usado se\nnão houver amigos no seu Pal Pad.{BE01}\nRegistre amigos no seu\nPal Pad e depois volte.{BE01}
-6 = Em qualquer Clube Wi-Fi, você pode jogar\nusando a Nintendo Wi-Fi Connection.{BE01}\nAssim, você pode trocar Pokémon\nou batalhar com amigos registrados no seu{BE00}\nPal Pad.{BE01}\nConfira o monitor dentro\nda sala para encontrar outras\npessoas para jogar com você.{BE01}\nOu jogue com seus amigos\nfalando diretamente com eles.{BE01}\nGostaria de usar a Nintendo Wi-Fi Connection?
+6 = Em qualquer Clube Wi-Fi, você pode jogar\nusando a Nintendo Wi-Fi Connection.{BE01}\nAssim, você pode trocar Pokémon ou\nbatalhar com amigos registrados no seu{BE00}\nPal Pad.{BE01}\nConfira o monitor dentro da sala para\nencontrar outras pessoas para jogar.{BE01}\nOu jogue com seus amigos\nfalando diretamente com eles.{BE01}\nQuer usar a\nNintendo Wi-Fi Connection?
 7 = Desculpe, ainda estamos preparando tudo.\nVolte mais tarde, por favor.
 8 = Você tem pelo menos um Pokémon\nque não pode ser levado.
 9 = Erro de comunicação.

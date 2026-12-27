@@ -120,7 +120,7 @@
 120 = Se o corpo for rasgado, pode\nregenerar se o núcleo vermelho\nrestar. Ele brilha à meia-noite.
 121 = No centro do corpo há um núcleo\nvermelho, que envia sinais de rádio\nmisteriosos ao céu noturno.
 122 = Forma uma parede invisível no ar\ncom pequenas vibrações nas pontas\ndos dedos, parando as moléculas.
-123 = As foices afiadas nos antebraços\nficam cada vez mais cortantes ao\nserem usadas para cortar objetos duros.
+123 = As foices afiadas nos antebraços\nficam cada vez mais cortantes ao serem\nusadas para cortar objetos duros.
 124 = Seus gritos parecem fala humana.\nMas é impossível saber o que\nele está tentando dizer.
 125 = Gira os braços para dar um pouco\nmais de força aos socos. Inimigos\nàs vezes escapam nesse intervalo.
 126 = Quando respira fundo, ondas de\ncalor se formam ao redor do corpo,\ndificultando a visão.
@@ -190,7 +190,7 @@
 190 = Vive bem no alto das árvores.\nUsa a cauda com a mesma destreza\ne liberdade que as mãos.
 191 = De repente, cai do céu pela manhã.\nUm ano após um verão frio, sua\npopulação cresce muito.
 192 = Obtém energia da luz solar quente\ne é conhecido por se mover\nsempre em busca dela.
-193 = Paira no mesmo lugar batendo\nas asas em alta velocidade. Voa\npor toda parte para proteger seu território.
+193 = Paira no mesmo lugar batendo\nas asas em alta velocidade. Voa por toda\nparte para proteger seu território.
 194 = Ao andar em terra, cobre o corpo\ncom uma película venenosa que\nimpede a pele de ressecar.
 195 = Tem um jeito tranquilo. Não se\nimporta de bater a cabeça em\nbarcos e pedras enquanto nada.
 196 = Seu pelo é tão sensível que sente\na menor mudança no ar e consegue\nprever o clima.
@@ -204,7 +204,7 @@
 204 = Parece um pinhão. Sua casca o\nprotege de Pokémon pássaros que\no bicam por engano.
 205 = Está envolto numa carapaça de aço.\nSó os olhos espiando revelam algo\nde seu interior misterioso.
 206 = Cava o chão com a cauda e faz\num ninho parecido com um labirinto.\nConsegue voar um pouquinho.
-207 = Desliza como se estivesse patinando.\nAssusta inimigos agarrando o rosto\ndeles e espetando-os com o ferrão venenoso.
+207 = Desliza como se estivesse patinando.\nAssusta inimigos agarrando o rosto deles\ne espetando-os com o ferrão venenoso.
 208 = Acredita-se que seu corpo mudou\nporque o ferro se acumulou dentro\ndele ao engolir terra.
 209 = Pokémon pequenos fogem de seu\nrosto assustador. Ainda assim,\nmulheres o consideram fofo.
 210 = É tímido apesar da aparência.\nMas, se fica furioso, ataca com\nas enormes presas.
@@ -226,7 +226,7 @@
 226 = Enquanto nada com elegância no mar,\nignora Remoraid agarrados às nadadeiras\npara buscar restos de comida.
 227 = Apesar de estar coberto por uma\narmadura de ferro, voa a mais de\n290 quilômetros por hora.
 228 = É esperto o bastante para caçar\nem grupos. Usa vários gritos para\nse comunicar com os outros.
-229 = As chamas que solta quando está\ncom raiva contêm toxinas. Uma\nqueimadura causada por elas dói para sempre.
+229 = As chamas que solta quando está\ncom raiva contêm toxinas. Uma queimadura\ncausada por elas dói para sempre.
 230 = Vive em cavernas no fundo do mar\ne cria redemoinhos gigantescos\nsempre que se move.
 231 = É forte apesar do tamanho compacto.\nConsegue erguer e carregar um adulto\nnas costas sem esforço.
 232 = Enrola o corpo e então rola contra\no inimigo para atacar. Um golpe\né capaz de destruir uma casa.
@@ -237,7 +237,7 @@
 237 = Luta girando como um pião.\nA força centrífuga multiplica por\ndez seu poder destrutivo.
 238 = Testa tudo tocando com os lábios,\nque se lembram do que ele gosta\ne do que não gosta.
 239 = Uma corrente elétrica fraca passa\nentre seus chifres. Quem põe a mão\nali leva um choque.
-240 = Seu sangue parecido com magma\ncircula por todo o corpo. O calor\ncorporal pode passar de 590 graus Celsius.
+240 = Seu sangue parecido com magma circula\npor todo o corpo. O calor corporal\npode passar de 590 graus Celsius.
 241 = Dizem que crianças que bebem\nleite de Miltank crescem fortes\ne se tornam adultos saudáveis.
 242 = Seus ovos transbordam felicidade.\nDar apenas uma mordida faz\nqualquer pessoa sorrir.
 243 = Dizem que caiu com um relâmpago.\nDispara raios das nuvens de chuva\nque carrega nas costas.

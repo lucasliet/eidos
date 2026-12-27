@@ -1,5 +1,5 @@
 1 = Você só tem um Pokémon?\nE ainda se chama Treinador?{BE01}\nBem, é perigoso demais para\ncontinuar por aqui!{BE01}
-2 = Vamos unir nossas forças\ne dar o nosso melhor, então fique para ver!{BE01}
+2 = Vamos unir nossas forças e dar o\nnosso melhor, então fique para ver!{BE01}
 3 = Humm...\nUm mais um é dois, né?{BE01}
 4 = Talvez eu tivesse vencido se tivesse usado\numa Poção em algum momento.
 5 = É difícil vencer uma Batalha Dupla se\num Pokémon desmaiar.
@@ -15,7 +15,7 @@
 15 = Menina: Moça... Ah...\nMeu Pokémon?{BE01}
 16 = Bianca: Vai ficar tudo bem.\nTudo bem. Não chore.{BE01}
 17 = Cheren: Bianca, sério, por que\nvocê estava correndo?{BE01}
-18 = Bianca: Você precisa saber!{BE01}\nAquelas pessoas roubaram o Pokémon da menina!{BE01}
+18 = Bianca: Você precisa saber!{BE01}\nEles roubaram o Pokémon da menina!{BE01}
 19 = Cheren: Você devia ter\nfalado antes!{BE01}
 20 = {0100:0000}, vamos recuperar\naquele Pokémon.{BE01}\nBianca! Fique ao lado da menina, por favor.{BE01}
 21 = Bianca: Por favor, {0100:0000}.{BE01}\nA Equipe Plasma levou aquele Pokémon.\nRecupere-o!
@@ -36,8 +36,8 @@
 36 = Eiii, {0100:0000}!\nVenha aqui!{BE01}
 37 = Eiii, {0100:0000}!\nVenha aqui!{BE01}
 38 = Batalhas Pokémon são muito populares\n nesta Creche Pokémon.{BE01}\nSe entrar no parquinho, vão insistir\npara batalhar com você.
-39 = V-você quer uma Batalha Dupla?{BE01}\nN-nossos Pokémon ainda não são fortes.{BE01}\nTalvez a gente deixe eles na Creche Pokémon.
-40 = Nossa combinação perfeita\ndeixa todos os outros Treinadores nervosos!
+39 = V-você quer uma Batalha Dupla?{BE01}\nN-nossos Pokémon ainda não são fortes.{BE01}\nTalvez fiquem na Creche Pokémon.
+40 = Nossa combinação perfeita deixa todos\nos outros Treinadores nervosos!
 41 = Às vezes eles deixam\na gente brincar com Pokémon!
 42 = Rota 3
 44 = Dicas de Treinador!{BE01}\n\nO Pokémon no topo à esquerda\nda lista de Pokémon é importante!{BE01}\nO Pokémon colocado ali é o primeiro\na entrar numa batalha Pokémon!

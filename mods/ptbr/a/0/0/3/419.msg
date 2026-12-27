@@ -5,5 +5,5 @@
 4 = Rood: Um dia, se meu senhor N aprender\na entender os sentimentos{BE00}\ndas pessoas tão bem quanto{BE00}\nos dos Pokémon,{BE01}\ngostaria que nos reuníssemos outra vez.\nAcima de tudo, quero ver N contra Ghetsis.{BE01}
 5 = Looker: Ah... E agora,\nsobre a Equipe Plasma...{BE01}\nSou um agente da\nPolícia Internacional, e há tantas coisas{BE00}\nque você precisa me contar de uma vez!{BE01}
 6 = Rood: Se é isso que você deseja...{BE01}
-7 = Looker: Muito obrigado!{BE01}\nAgora,\nsem contar Ghetsis, ainda resta apenas {0200:0000} dos{BE00}\nSete Sábios à solta.{BE01}\nPreciso saber o que estão pensando,\no que esperam conseguir,{BE00}\nessas são as informações de que preciso.{BE00}\nRápido, sem demora, digo eu!{BE01}
+7 = Looker: Muito obrigado!{BE01}\nAgora, sem contar Ghetsis,\nainda resta apenas {0200:0000} dos{BE00}\nSete Sábios à solta.{BE01}\nPreciso saber o que estão pensando,\no que esperam conseguir,{BE00}\nessas são as informações de que preciso.{BE00}\nRápido, sem demora, digo eu!{BE01}
 8 = Looker: Muito obrigado!{BE01}\nAh, {0100:0000}...\nPreciso falar com você.{BE01}\nRecebi um relato de alguém\nbem longe daqui, que viu{BE00}\nalguém como N e... um Pokémon Dragão.{BE01}\nEstou a caminho para confirmar\na veracidade dessa informação.{BE00}\nNos veremos de novo um dia!{BE01}

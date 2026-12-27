@@ -4,6 +4,6 @@
 3 = Excelente! Qual novo apelido\nvocê gostaria de dar?{BE01}
 4 = Feito! A partir de agora, este Pokémon\nserá conhecido como {0102:0000}!{BE01}\nVocê tem razão, esse nome combina mais\ncom ele. Muito bem!
 5 = Tudo bem! Volte a me ver se\nmudar de ideia.
-6 = Feito! A partir de agora, este Pokémon\nserá conhecido como {0102:0000}!{BE01}\nNão parece diferente de antes, mas nós\ndois sabemos que este nome é muito superior!{BE00}\nQue sorte a sua!
+6 = Feito! A partir de agora, este Pokémon\nserá conhecido como {0102:0000}!{BE01}\nNão parece diferente de antes, mas\nsabemos que este nome é muito superior!{BE00}\nQue sorte a sua!
 7 = Hmmm. {0102:0000}!\nQue apelido impecável!{BE01}\nCuide bem de {0102:0000}!
 8 = Calma, calma...\nIsso aí é só um Ovo!

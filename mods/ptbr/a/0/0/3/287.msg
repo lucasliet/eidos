@@ -1,6 +1,6 @@
 0 = Quem segue o Destino é preservado,\ne quem se rebela contra ele perece.{BE01}
 1 = Quando o Caminho é esquecido,\nsurgem o dever e a justiça.{BE01}
-2 = As árvores podem impedir de ver a floresta.{BE01}
+2 = Às vezes a árvore esconde a floresta.{BE01}
 3 = Cometer um erro e não corrigi-lo\né cometer um segundo erro.{BE01}
 4 = Homens superiores entendem o que é certo.\nHomens inferiores entendem o que dá lucro.{BE01}
 5 = Não há dois sóis no céu,\nnem dois soberanos sobre o povo.{BE01}
@@ -31,4 +31,4 @@
 30 = Skyla: Agora! Acrobático!!
 31 = Brycen: ...
 32 = Iris: Eu não vou perder!\nDe jeito nenhum! Nem pensar! Não mesmo!
-33 = Drayden: Entendo parte do que vocês dizem,\nmas não posso perdoar o jeito como{BE00}\nrejeitam todo o resto!
+33 = Drayden: Entendo parte do que vocês\ndizem, mas não posso perdoar o jeito como{BE00}\nrejeitam todo o resto!

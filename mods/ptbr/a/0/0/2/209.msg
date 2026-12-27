@@ -129,10 +129,10 @@
 128 = 
 129 = 
 130 = 
-131 = Formato de Batalha{BD05:0078}: {FF00:0002}Batalha Individual{FF00:0000}
-132 = Formato de Batalha{BD05:0078}: {FF00:0002}Batalha em Dupla{FF00:0000}
-133 = Formato de Batalha{BD05:0078}: {FF00:0002}Batalha Tripla{FF00:0000}
-134 = Formato de Batalha{BD05:0078}: {FF00:0002}Batalha de Rotação{FF00:0000}
+131 = Formato de Batalha{BD05:0078}: {FF00:0002}Individual{FF00:0000}
+132 = Formato de Batalha{BD05:0078}: {FF00:0002}Em Dupla{FF00:0000}
+133 = Formato de Batalha{BD05:0078}: {FF00:0002}Tripla{FF00:0000}
+134 = Formato de Batalha{BD05:0078}: {FF00:0002}Rotativa{FF00:0000}
 135 = Regra de Batalha{BD05:0078}: {FF00:0002}Sem restrições{FF00:0000}
 136 = Regra de Batalha{BD05:0078}: {FF00:0002}Regras de nível{FF00:0000}
 137 = Lançador Wonder{BD05:0078}: {FF00:0002}Ligado{FF00:0000}

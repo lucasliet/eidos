@@ -14,7 +14,7 @@
 13 = Meu pai pediu para eu pesquisar Klink,\num Pokémon que parece uma engrenagem,{BE00}\npois estudo a origem dos Pokémon{BE00}\ne a época em que surgiram.{BE01}\nEle sabe conseguir o que quer dos\noutros, mas eu já tinha interesse{BE00}\nnisso mesmo, então é bem divertido!{BE01}\nAh, é! {0100:0000}, isto é pra você!{BE01}
 14 = Professora Juniper: Dar esse Lucky Egg\npara um Pokémon segurar aumenta bastante{BE00}\na quantidade de Pontos de Exp.{BE00}\nrecebidos em batalha!{BE01}\nTer Pokémon fortes facilita muito\npreencher as páginas da sua Pokédex!
 15 = Professora Juniper: {0100:0000}!\nEstá trabalhando na sua Pokédex?{BE01}\nContinue encontrando vários Pokémon\npara preencher todas essas páginas!
-16 = Bianca: Sou a guarda-costas da professora!{BE01}\nBom, acho que nem precisa, mas é bom\nproteger as coisas importantes!
+16 = Bianca: Sou guarda-costas da professora!{BE01}\nBom, acho que nem precisa, mas é bom\nproteger as coisas importantes!
 17 = Professora Juniper: Olá!\nEncontrou alguma coisa?{BE01}\nAcho que já estamos quase\nterminando de coletar dados.{BE01}
 18 = Esta caverna existe desde um passado\ndistante, mas...{BE01}\nNão há dados que provem que Klink\nexistia há mais de cem anos.{BE01}\nEntão isso significa que...{BE01}\nKlink surgiu do nada\ncem anos atrás!{BE01}
 19 = De onde os Pokémon vieram\ne para onde vão...{BE01}\nSe descobrirmos isso, acredito que\npodemos nos dar ainda melhor!{BE01}

@@ -4,10 +4,10 @@
 3 = Qual é, cara!\nÉ só seguir o fluxo!
 4 = Ei ei, Treinador!{BE01}\nMe mostra do que você é capaz!\nRola uma batalha rapidinha comigo!
 5 = Isso aííí!\nVamos nessa!{BE01}
-6 = E aí, beleza! Seus passos foram suaves demais!{BE01}\nMas ficaria ainda mais legal\nse eu tivesse um grupo.{BE01}
-7 = Ei, você!\nPode falar com os outros Dançarinos?{BE01}\nSe chamar os dois,\nnós três podemos arrasar juntos em equipe!
+6 = E aí, beleza! Que passos suaves!{BE01}\nMas ficaria ainda mais legal\nse eu tivesse um grupo.{BE01}
+7 = Ei, você!\nPode falar com os outros Dançarinos?{BE01}\nSe chamar os dois, nós três\npodemos arrasar juntos em equipe!
 8 = Roupa igual à minha!\nAquele cara é um Dançarino!{BE01}
-9 = O que rola na rua é...{BE01}\nQuem é que dança numa rua vazia?\nQuem é que dança num porto?{BE01}\nQuem você pode encontrar? Pergunta na rua!{BE01}
+9 = O que rola na rua é...{BE01}\nQuem é que dança numa rua vazia?\nQuem é que dança num porto?{BE01}\nQuem dá pra encontrar? Pergunta na rua!{BE01}
 10 = Valeu por falar com ele!\nEstamos comparando nossos passos!{BE01}
 11 = Sério? Eu até mostraria uns\npassos maneiros se tivesse uma equipe.
 12 = Tenho o que precisava pra encontrar\nminha dança! Uma equipe! Fantástico!

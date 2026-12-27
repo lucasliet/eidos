@@ -5,9 +5,9 @@
 4 = Mas nosso senhor N não se interessou\npor este Genesect, modificado pelo{BE00}\npoder da ciência!{BE01}
 5 = “A ciência prejudica a beleza natural\ndos Pokémon! Eles são perfeitos!”{BE01}
 6 = Foi o que ele disse...{BE01}\nEntão nossa pesquisa foi interrompida, e\nesta instalação foi fechada...{BE01}
-7 = Mas!!\nA pesquisa sobre Genesect é toda minha!{BE01}\nEntão, se quiser saber o segredo de Genesect,\nvai ter que me vencer numa batalha!{BE01}
+7 = Mas!!\nA pesquisa sobre Genesect é toda minha!{BE01}\nPara saber o segredo de Genesect,\nvai ter que me vencer em batalha!{BE01}
 8 = Batalhar com o Cientista?
-9 = Perdi tudo...{BE01}\nEsqueci que meu dever como Cientista\né tornar o mundo mais feliz.{BE01}\nEntão é isso que mereço por tentar transformar\num Pokémon numa ferramenta de luta...{BE01}
+9 = Perdi tudo...{BE01}\nEsqueci que meu dever como Cientista\né tornar o mundo mais feliz.{BE01}\nÉ o que mereço por tentar transformar\num Pokémon numa ferramenta de luta...{BE01}
 10 = Vou abandonar esse assunto de\nGenesect...{BE01}\nNão preciso mais disto...\nVou dar para você.{BE01}
 11 = Tinha outro no meu\noutro bolso...{BE01}
 12 = O item que acabei de dar foi feito\npara Genesect.{BE01}\nQuando ele segura um item desses,\no tipo do golpe Rajada Tecnológica muda,{BE00}\npara que ele sempre tenha{BE00}\numa vantagem.{BE01}

@@ -1,4 +1,4 @@
-0 = Pode me chamar de Juiz.{BE01}\nHe he, esse não é meu nome de verdade,\nmas é assim que todos me chamam.{BE01}\nÉ por causa desse poder estranho que tenho.\nÉ um dom, na verdade.{BE01}\nConsigo discernir, ou melhor, julgar, o\npotencial geral de cada Pokémon.{BE01}\nSe quiser, posso avaliar o\nincrível potencial dos seus Pokémon.{BE01}
+0 = Pode me chamar de Juiz.{BE01}\nHe he, esse não é meu nome de verdade,\nmas é assim que todos me chamam.{BE01}\nÉ por causa desse poder estranho\nque tenho. É um dom, na verdade.{BE01}\nConsigo discernir, ou melhor, julgar, o\npotencial geral de cada Pokémon.{BE01}\nSe quiser, posso avaliar o\nincrível potencial dos seus Pokémon.{BE01}
 1 = Se quiser, posso avaliar o\nincrível potencial dos seus Pokémon.{BE01}
 2 = ...Ah?\nVocê não precisa que eu avalie. Entendi.
 3 = Avaliar um Ovo?!\nAté para mim isso é pedir demais!

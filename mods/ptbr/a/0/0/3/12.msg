@@ -7,7 +7,7 @@
 7 = Cress: De fato é assim.{BE01}\nE o parceiro que você escolheu\nparece ser do tipo {0103:0000}.{BE01}
 8 = Tchanã! O incendiário de tipo Fogo Chili,\nou seja, eu, será seu oponente!{BE01}
 9 = Isso mesmo!{BE01}\nSerão eu e meus estimados Pokémon\nde tipo Água que você enfrentará!{BE01}
-10 = Nada pessoal... Sem ressentimentos... Eu\ne meus Pokémon de tipo Planta vamos... hã...{BE00}\nbatalhar, aconteça o que acontecer.{BE01}
+10 = Nada pessoal... Sem ressentimentos... Eu e\nmeus Pokémon de tipo Planta vamos... hã...{BE00}\nbatalhar, aconteça o que acontecer.{BE01}
 11 = Aaaaaai!{BE01}\nHora de brincar com FOGO!!\nSou o mais forte dos irmãos!{BE01}
 12 = Que sorte incrível a sua: vai batalhar\ncom o melhor dos três.{BE01}
 13 = Então, hã, se você aceita, eu vou, hã,\ncolocar tudo em jogo para ser, é,{BE00}\nsabe, seu oponente.{BE01}
@@ -25,10 +25,10 @@
 25 = Na região de Unova, ainda somos\nLíderes de Ginásio novatos.{BE01}\nO que significa que os outros Líderes de\nGinásio são bem mais fortes que nós.{BE00}\nPrecisaremos nos esforçar e melhorar.
 26 = Não acredito que as MTs podem ser usadas\nmais de uma vez!{BE01}\nSe quisesse, você poderia usar uma para\nensinar o mesmo golpe a todos os Pokémon!
 27 = Se houvesse 17 irmãos no\nGinásio de Striaton City...{BE01}\nHaveria um especialista para\ncada tipo de Pokémon.
-28 = Cilan: Na região de Unova, hã,\nainda somos Líderes de Ginásio novatos.{BE01}\nO que significa, bem, que os outros\nLíderes são bem mais fortes que nós.{BE01}\nIr... devagar... e firme... tudo bem, então...\nnós competimos entre si{BE00}\ne ficamos, hã, cada vez mais fortes.
+28 = Cilan: Na região de Unova, hã,\nainda somos Líderes de Ginásio novatos.{BE01}\nO que significa, bem, que os outros\nLíderes são bem mais fortes que nós.{BE01}\nIr... devagar... e firme... tudo bem,\nentão... nós competimos entre si{BE00}\ne ficamos, hã, cada vez mais fortes.
 29 = Chili: Oh! É você!{BE01}\nSeu fogo está mais intenso do que\nquando ganhou a Insígnia Trio!
 30 = Cress: ...Ouvimos sobre\no incidente com o N's Castle.{BE01}\nSe tivéssemos recebido a mensagem a tempo,\nnós três poderíamos ter ajudado.
-31 = Olá! Sou o Clyde, o guia dos\nTreinadores que desafiam um Ginásio Pokémon.{BE01}\nAgradecemos por desafiar o Ginásio.\nAceite isto para comemorar a ocasião.{BE01}
+31 = Olá! Sou o Clyde, o guia dos Treinadores\nque desafiam um Ginásio Pokémon.{BE01}\nAgradecemos por desafiar o Ginásio.\nAceite isto para comemorar a ocasião.{BE01}
 32 = Um elemento básico das batalhas Pokémon é\na relação entre os tipos.{BE01}\nSe escolher Pokémon com tipos eficazes\ne golpes eficazes,{BE00}\na vitória está a um passo!{BE01}\nNeste Ginásio, você avança\npisando no interruptor com{BE00}\no tipo que é eficaz contra o{BE00}\ntipo de Pokémon mostrado na cortina.
 33 = Espero que sempre se lembre do\nmomento incrível em que recebeu{BE00}\nesta Insígnia de Ginásio.
 34 = Bem-vindo!{BE01}\nTemos muito orgulho do nosso cardápio,\nque adaptamos para cada Treinador!

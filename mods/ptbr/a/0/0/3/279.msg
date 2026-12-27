@@ -5,7 +5,7 @@
 4 = E também isto...{BE01}
 5 = E isto também.{BE01}
 6 = Ghetsis...\nOnde ele arranjou essas coisas?{BE00}\nPara que ele planejava usá-las?{BE00}\nPor que ele deu isso a você?{BE00}\nAgora não tem como saber.{BE01}\nEle está te testando?\nOu... está te usando?{BE01}
-7 = Nós, a Tríade das Sombras, sempre fomos\ne sempre seremos os{BE00}\nservos leais de Ghetsis.{BE01}\nE as ambições de Ghetsis jamais vão cessar!{BE01}
+7 = Nós, a Tríade das Sombras, sempre fomos\ne sempre seremos os{BE00}\nservos leais de Ghetsis.{BE01}\nE as ambições de Ghetsis nunca cessarão!{BE01}
 8 = Nunca mais nos encontraremos.{BE01}\nAdeus!{BE01}
 9 = Você vem ver o famoso show do Patrat\nem Marvelous Bridge?
 10 = Beleza!\nVou ficar super animado!{BE01}
@@ -23,11 +23,11 @@
 22 = Isso marca o grande final do\nnosso show do Patrat!{BE00}\nObrigado a todos!{BE01}
 23 = Quer ver o Patrat de novo?{BE01}\nTem muitos preparativos e\ncoisas para fazer, então volte amanhã!
 24 = Skreeet?
-25 = Homem: Filho!\nTenho uma oferta para VOCÊ! E só para você.{BE01}\nEsta é sua chance. Vou vender para você o\nPokémon Magikarp secreto...{BE00}\nPor incríveis $500!{BE01}\nQue tal? Interessado?
-26 = Homem: Moça!\nTenho uma oferta para VOCÊ! E só para você.{BE01}\nEsta é sua chance. Vou vender para você o\nPokémon Magikarp secreto...{BE00}\nPor incríveis $500!{BE01}\nQue tal? Interessada?
+25 = Homem: Filho! Tenho uma oferta\npara VOCÊ! E só para você.{BE01}\nEsta é sua chance. Vou vender para você o\nPokémon Magikarp secreto...{BE00}\nPor incríveis $500!{BE01}\nQue tal? Interessado?
+26 = Homem: Moça! Tenho uma oferta\npara VOCÊ! E só para você.{BE01}\nEsta é sua chance. Vou vender para você o\nPokémon Magikarp secreto...{BE00}\nPor incríveis $500!{BE01}\nQue tal? Interessada?
 27 = {0100:0000} comprou o Magikarp\npor $500.
 28 = Quer dar um apelido\npara este Magikarp?
-29 = Parece que você não tem dinheiro suficiente.
+29 = Parece que seu dinheiro não dá.
 30 = Você não tem espaço na sua equipe!
 31 = Ah, que pena...
 32 = Homem: Ah, sim...\nNão aceitamos devoluções, entendeu?

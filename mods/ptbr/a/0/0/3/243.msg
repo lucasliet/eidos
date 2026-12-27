@@ -18,7 +18,7 @@
 17 = Ultimamente, tenho ficado entediado porque\no número de turistas diminuiu.
 18 = Há duzentos anos, uma família riquíssima\ncomprou esta ilha e a chamou de{BE00}\nLiberty Garden.{BE01}\nEra um lugar onde pessoas e Pokémon\npodiam viver em liberdade.
 19 = Cais 2 Para embarcar no barco\nde passeio, vá ao Cais 1.
-20 = Este farol brilha com a luz\nda liberdade.{BE01}\nSomente pessoas autorizadas podem entrar.
+20 = Este farol brilha com a luz\nda liberdade.{BE01}\nSó pessoas autorizadas podem entrar.
 21 = Meus colegas policiais vieram correndo\npara cá de barco!{BE01}\nGraças a eles, prendemos\nesses bandidos!
 22 = Como vai aquele Pokémon?{BE01}\nA ilha anda bem tranquila desde\naquele incidente.
 23 = Equipe Plasma para sempre!
@@ -26,7 +26,7 @@
 25 = Você não tem salvação!
 26 = Vamos, ande!
 27 = Professora Juniper: Graças a você,\n{0100:0000}, capturamos esse grupo{BE00}\nque estava aprontando!{BE01}
-28 = Victini é um Pokémon mítico que, dizem,\nemana energia do próprio corpo...{BE01}\nQuando Pokémon ou pessoas entram em contato\ncom essa energia, ela preenche seus corpos,{BE00}\ne eles demonstram mais poder que o normal.{BE01}\nPor isso, não faltavam pessoas que\nqueriam usar Victini para{BE00}\nseus próprios fins malignos...{BE01}\nTenho certeza de que a pessoa rica que\nconstruiu este cômodo subterrâneo para Victini{BE00}\nqueria ajudá-lo de coração.{BE01}\nMas acho que foi um erro prender\no coitadinho neste lugar.{BE01}\nGraças a você, Victini tem um novo destino,\nsem ser usado nos planos da{BE00}\nEquipe Plasma.{BE01}\nAgora é seu dever garantir que ninguém\nuse os poderes de Victini para o mal!{BE01}
+28 = Victini é um Pokémon mítico que, dizem,\nemana energia do próprio corpo...{BE01}\nQuando Pokémon ou pessoas têm contato\ncom essa energia, ela preenche seus{BE00}\ncorpos, e eles ficam mais fortes.{BE01}\nPor isso, não faltavam pessoas que\nqueriam usar Victini para{BE00}\nseus próprios fins malignos...{BE01}\nTenho certeza de que a pessoa rica que\nconstruiu este cômodo subterrâneo{BE00}\npara Victini queria ajudá-lo de coração.{BE01}\nMas acho que foi um erro prender\no coitadinho neste lugar.{BE01}\nGraças a você, Victini tem um novo destino,\nsem ser usado nos planos da{BE00}\nEquipe Plasma.{BE01}\nAgora é seu dever garantir que ninguém\nuse os poderes de Victini para o mal!{BE01}
 29 = E também...{BE01}\nNa Pokédex de Unova, deram\na Victini um número especial: zero.{BE01}\nOuvi que esse número foi dado na esperança\nde que o poder de Victini de dar vitória{BE00}\nseja dividido com o Treinador que{BE00}\nviaja com esta Pokédex...{BE01}
 30 = Professora Juniper!{BE01}\nCercamos os bandidos com nosso\nbarco policial de alta velocidade!{BE01}\nVamos voltar para Castelia City!\nVenha a bordo também, por favor!{BE01}
 31 = Professora Juniper: Obrigada!\nJá estou indo!{BE01}

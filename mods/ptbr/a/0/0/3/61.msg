@@ -1,11 +1,11 @@
 0 = Ghetsis: Olha só quem aparece:\no Líder de Ginásio, Burgh.{BE01}
-1 = Burgh: Então, qual seria o princípio norteador\nda Equipe Plasma, afinal?{BE01}\n“Pegar tudo o que quiser das pessoas”?{BE01}
+1 = Burgh: Então, qual seria o princípio\nnorteador da Equipe Plasma, afinal?{BE01}\n“Pegar tudo o que quiser das pessoas”?{BE01}
 2 = Bronius: Achei divertido montar\num esconderijo em frente a um Ginásio,{BE00}\nmas nos acharam{BE00}\nmais rápido que o imaginado.{BE01}
 3 = Ghetsis: Hum, de fato...{BE01}\nNão importa. Já temos uma\nbase de operações excepcional.{BE01}\nTodos conhecem a lenda\nda fundação da região de Unova?{BE01}
 4 = Iris: Eu sei! É o Pokémon do tipo Dragão\nbranco, né?{BE01}
 5 = Iris: Eu sei! É o Pokémon do tipo Dragão\npreto, né?{BE01}
-6 = Ghetsis: A verdade é esta...{BE01}\nO Dragão branco apareceu diante de um herói\nque buscava o verdadeiro caminho para unir{BE00}\num mundo cheio de povos em guerra.{BE01}\nO Pokémon branco do tipo Dragão compartilhou\nseu conhecimento e mostrou as presas{BE00}\ncontra quem se opunha a ele.{BE01}\nJuntos, o poder deste Pokémon e\no herói trouxeram união ao coração de{BE00}\ntodos na terra,{BE00}\ne foi assim que Unova foi criada.{BE01}
-7 = Ghetsis: A verdade é esta...{BE01}\nO Dragão preto apareceu diante de um herói\nque buscava o caminho ideal para unir{BE00}\num mundo cheio de povos em guerra.{BE01}\nEste Pokémon preto do tipo Dragão compartilhou\nseu conhecimento e mostrou as presas{BE00}\ncontra quem se opunha a ele.{BE01}\nJuntos, o poder deste Pokémon e\no herói trouxeram união ao coração de{BE00}\ntodos na terra,{BE00}\ne foi assim que Unova foi criada.{BE01}
+6 = Ghetsis: A verdade é esta...{BE01}\nO Dragão branco surgiu diante de um herói\nque buscava o verdadeiro caminho para unir{BE00}\num mundo cheio de povos em guerra.{BE01}\nO Pokémon branco do tipo Dragão\ncompartilhou seu conhecimento e mostrou{BE00}\nas presas contra quem se opunha a ele.{BE01}\nJuntos, o poder deste Pokémon e\no herói trouxeram união ao coração de{BE00}\ntodos na terra,{BE00}\ne foi assim que Unova foi criada.{BE01}
+7 = Ghetsis: A verdade é esta...{BE01}\nO Dragão preto apareceu diante de um herói\nque buscava o caminho ideal para unir{BE00}\num mundo cheio de povos em guerra.{BE01}\nEste Pokémon preto do tipo Dragão\ncompartilhou seu conhecimento e mostrou{BE00}\nas presas contra quem se opunha a ele.{BE01}\nJuntos, o poder deste Pokémon e\no herói trouxeram união ao coração de{BE00}\ntodos na terra,{BE00}\ne foi assim que Unova foi criada.{BE01}
 8 = Vamos trazer de volta o herói\ne esse Pokémon para Unova!{BE01}\nConquistando corações e mentes,\ncriaremos facilmente o mundo que{BE00}\nEu... digo, a Equipe Plasma quer!{BE01}
 9 = Burgh: Aqui em Castelia,\ntemos uma grande variedade de pessoas.{BE01}\nO jeito de pensar e o estilo de vida\nde cada um são bem diferentes.{BE01}\nSinceramente, tem algo no que você\ndiz que eu não consigo entender bem.
 10 = Sim?
@@ -15,7 +15,7 @@
 14 = Ghetsis: Myah-ha-ha-ha!{BE01}\nVocê é bem difícil de decifrar, um pouco\nmais inteligente do que eu esperava.{BE01}\nEu gosto de pessoas inteligentes, sabe.\nVocê vai gostar de ouvir isto...{BE01}\nDe todos os cantos do mundo,\nreuni pessoas sábias{BE00}\npara o benefício do nosso rei.{BE01}\nVocê poderia chamá-los de Sete Sábios.{BE01}\nMuito bem! Vamos acatar a sua\nopinião e seguir nosso caminho.{BE01}
 15 = Aquela garota ali...\nDevolva o Pokémon dela!{BE01}
 16 = Bianca: O-obrigada!{BE01}\nMunna, que alegria ver você de novo!{BE01}
-17 = Iris: Bianca!{BE01}\nPor que você está agradecendo a eles?\nEles roubam os Pokémon preciosos das pessoas!{BE01}
+17 = Iris: Bianca!{BE01}\nPor que você está agradecendo a eles?\nEles roubam os Pokémon das pessoas!{BE01}
 18 = Bianca: É que... estou tão feliz\nporque meu Munna está bem.{BE01}
 19 = Ghetsis: A amizade entre Pokémon\ne pessoas pode ser muito comovente.{BE01}\nMas, para libertar os Pokémon das\npessoas tolas, vamos reviver a lenda{BE00}\nde Unova, e conquistar o coração e a mente{BE00}\nde todos. Adeus...{BE01}
 20 = Iris: O que você está fazendo?\nPor que está deixando eles escaparem?!{BE01}

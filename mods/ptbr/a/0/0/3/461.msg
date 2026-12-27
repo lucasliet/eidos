@@ -13,7 +13,7 @@
 12 = O resultado é Rank Super.\nVocê é bem forte.
 13 = O resultado é Rank Normal.\nSua força é mediana.
 14 = O resultado é Rank Novato.\nVocê poderia se esforçar um pouco mais.
-15 = O resultado é Rank Iniciante.\nTalvez seja bom aprender o básico primeiro.
+15 = O resultado é Rank Iniciante. Talvez\nseja bom aprender o básico primeiro.
 16 = Estava esperando por você!{BE01}\nGostaria de desafiar o\nTeste de Batalha Individual baixado?
 17 = Gostaria de baixar\num Teste de Batalha especial?
 18 = Hmm... Não vejo nada\npara baixar...{BE01}\nO que você gostaria de fazer?
@@ -26,8 +26,8 @@
 25 = Estava esperando por você.{BE01}\nGostaria de desafiar o\nTeste de Batalha Dupla baixado?
 26 = Parece que você já fez todos os\nTestes de Batalha disponíveis.{BE01}\nO que você gostaria de fazer?
 27 = Sem resultado de teste para exibir.
-28 = Qual resultado de teste você gostaria de ver?
-29 = Comunicando... Não desligue o\nconsole. Pressione o Botão B para cancelar.
+28 = Qual resultado de teste quer ver?
+29 = Comunicando... Não desligue o console.\nPressione o Botão B para cancelar.
 30 = Desafio
 31 = Informações
 32 = Cancelar

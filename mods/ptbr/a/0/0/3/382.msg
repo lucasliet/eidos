@@ -1,9 +1,9 @@
 0 = Eu venho muito ao Shopping Mall\nporque quero todas as MTs!
-1 = No primeiro andar vendem remédios.{BE01}\nNo segundo andar vendem MTs\ne diferentes tipos de Carta.{BE01}\nNo terceiro andar vendem itens para\naumentar atributos e itens de batalha.{BE01}\nEu admiro muito o Sr. Clyde, o\nguia do Ginásio Pokémon, então estou treinando{BE00}\npara ser guia também!
+1 = No primeiro andar vendem remédios.{BE01}\nNo segundo andar vendem MTs\ne diferentes tipos de Carta.{BE01}\nNo terceiro andar vendem itens para\naumentar atributos e itens de batalha.{BE01}\nEu admiro muito o Sr. Clyde, o guia do\nGinásio Pokémon, então estou treinando{BE00}\npara ser guia também!
 2 = Até tem umas pessoas no shopping\nque desafiam você para batalhas.
 3 = O que eu mais compro é o item que aumenta\nos PS de um Pokémon, chamado HP Up.{BE01}\nTambém tem muitos outros itens\nque chamam minha atenção.
-13 = Bons Treinadores nunca usam só\nforça bruta.{BE01}\nEles pensam em várias estratégias diferentes,\ncomo escolher o Pokémon e os golpes{BE00}\ncertos para a batalha, ou o melhor momento{BE00}\npara usar um item.
-14 = Brincar de esconde-esconde seria divertido!
+13 = Bons Treinadores nunca usam só\nforça bruta.{BE01}\nEles pensam em várias estratégias\ndiferentes, como escolher o Pokémon{BE00}\ne os golpes certos para a batalha, ou{BE00}\no melhor momento para usar um item.
+14 = Seria legal brincar de esconde-esconde!
 15 = Bem-vindo ao Shopping Mall Nine!\nEle se chama Nine porque fica na Rota 9.{BE01}\nDá para lembrar pensando nisso:\n“Terminou as compras? Nein!”
 16 = Você já ouviu falar? Tem uma caverna\nao longo da Rota 9.{BE01}\nNão sei exatamente onde ela fica ou\no que tem dentro, porém.
 17 = Ei! Treinador Pokémon!{BE01}\nVocê conhece um item chamado\na Thunderstone?

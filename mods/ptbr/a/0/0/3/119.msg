@@ -5,7 +5,7 @@
 4 = Um golpe que sempre causa\num acerto crítico: Respiração de Gelo.
 5 = Por mais batalhas que eu enfrente,\nnão sei o que é força.{BE01}\nTalvez você encontre a resposta.
 6 = Só os fracos precisam\nfazer alarde da própria força.
-7 = Brycen: No passado, quando eu estava ferido e\ndesanimado, Alder compartilhou isto comigo...{BE01}\nHá força em estar junto de outras\npessoas e Pokémon. Receber o apoio deles{BE00}\nfaz você ficar mais forte.{BE01}\nO jovem chamado Cheren\ntambém parece entender isso agora.
+7 = Brycen: No passado, quando eu\nsofria, Alder me disse o seguinte...{BE01}\nHá força em estar junto de outras\npessoas e Pokémon. Receber o apoio deles{BE00}\nfaz você ficar mais forte.{BE01}\nO jovem chamado Cheren\ntambém parece entender isso agora.
 8 = Por favor, aceite esta Fresh Water!{BE01}
 9 = O gelo pode ser derretido com Fogo\nou quebrado com Lutador.{BE01}\nOu você pode esmagá-lo\ncom Pedra ou Aço.
 10 = Aprendi com Brycen a\ndizer mais com menos palavras.

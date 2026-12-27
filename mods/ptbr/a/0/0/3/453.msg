@@ -9,10 +9,10 @@
 9 = Ah, você parece estar se divertindo.{BE01}
 10 = Como vai, Treinador?{BE01}\nEstive horrivelmente entediado na casa\nde veraneio do meu pai! Posso ir com você?{BE01}
 11 = Como vai, Treinador?\nHoje eu não vou perder.{BE01}
-12 = Na casa de veraneio do meu pai, tenho tempo\nde sobra.{BE01}\nPor favor, visite-me amanhã também.\nEu batalharei com você.{BE01}
-13 = Na casa de veraneio do meu pai, tenho tempo\nde sobra.{BE01}\nPor favor, visite-me amanhã também.\nEu batalharei com você.
-14 = Você está forte como sempre.\nMas quero ver o que acontece da próxima vez.{BE01}
-15 = Como vai?\nFico feliz que tenha vindo aqui hoje também.{BE01}\nPosso pedir outra batalha?\nDeixe-me ver...{BE01}\nPrimeiro, por favor, batalhe\ncom meu irmãozinho!
+12 = Na casa de veraneio do meu\npai, tenho tempo de sobra.{BE01}\nPor favor, visite-me amanhã também.\nEu batalharei com você.{BE01}
+13 = Na casa de veraneio do meu\npai, tenho tempo de sobra.{BE01}\nPor favor, visite-me amanhã também.\nEu batalharei com você.
+14 = Você está forte como sempre. Mas quero\nver o que acontece da próxima vez.{BE01}
+15 = Como vai? Fico feliz que tenha\nvindo aqui hoje também.{BE01}\nPosso pedir outra batalha?\nDeixe-me ver...{BE01}\nPrimeiro, por favor, batalhe\ncom meu irmãozinho!
 16 = Nenhum dos Riches é páreo para você...{BE01}\nAdmiro sua força!
 17 = Ah, está bem agitado aqui por algum motivo.{BE01}
 18 = Agradeço de coração por batalhar\ncom meus netos.{BE01}\nE agora, gostaria de ver de que formas\nsuas habilidades superam as deles.{BE01}
@@ -20,7 +20,7 @@
 20 = Undella Town é um lugar relaxante e\naconchegante.{BE01}\nMas meus netos parecem\nmeio entediados.{BE01}\nPor favor, nos visite amanhã também.\nMeus netos ficarão felizes{BE00}\nem vê-lo novamente.{BE01}
 21 = Undella Town é um lugar relaxante e\naconchegante.{BE01}\nMas meus netos parecem\nmeio entediados.{BE01}\nPor favor, nos visite amanhã também.\nMeus netos ficarão felizes{BE00}\nem vê-lo novamente.
 22 = Ho, ho. Você é realmente forte!\nParece ser de confiança!{BE01}
-23 = Seja bem-vindo novamente, jovem Treinador.{BE01}\nMeus netos estão loucos para\nbatalhar mais com você.
+23 = Boas-vindas de novo, jovem Treinador.{BE01}\nMeus netos estão loucos para\nbatalhar mais com você.
 24 = As crianças de hoje são muito fortes em\nbatalhas Pokémon.{BE01}\nHoho! Será que meus netos podem se tornar\nTreinadores como você?
 25 = Hoho!\nBatalhas Pokémon trazem lembranças.{BE01}
 26 = Estou tão animado que meu sangue ferve!\nPosso incomodá-lo para uma batalha?{BE01}
@@ -37,7 +37,7 @@
 37 = Eu posso não parecer, mas entendo muito\nde Pokémon.{BE01}\nGostaria de batalhar com você novamente.
 38 = Bem-vindo.{BE01}\nHoje, com certeza, vou lhe mostrar\na verdadeira força dos Riches!
 39 = Não esperava que você fosse tão forte...{BE01}
-40 = É uma derrota completa...{BE01}\nOs Riches desejam sinceramente todo o sucesso\na você no futuro.
+40 = É uma derrota completa...{BE01}\nOs Riches desejam sinceramente\ntodo o sucesso a você no futuro.
 41 = Você! Ainda se considera\num dos Riches?{BE01}
 42 = Eu sou Miles, o próximo chefe dos Riches!\nVou proteger a honra da nossa família!{BE01}
 43 = Não importa quantas vezes tente,\nvocê não pode me derrotar!{BE01}\nVou proteger a honra\ndos Riches!{BE01}

@@ -125,7 +125,7 @@
 124 = Ponte da Vila,
 125 = e Mais
 126 = Go  Ichinose
-127 = Música--Bicicleta, Laboratório do Poké Transfer,
+127 = Música--Bicicleta, Laboratório Poké Transfer,
 128 = Cidade de Lacunosa,
 129 = e Mais
 130 = Hitomi  Sato
@@ -169,7 +169,7 @@
 168 = Naoto  Murakami
 169 = Design Principal da Interface
 170 = Tetsuji  Ohta
-171 = Supervisão de Mapas e Design dos Conjuntos de Mapas
+171 = Supervisão e Design dos Mapas
 172 = Suguru  Nakatsui
 173 = Design do Radar de Pesquisa e do Modo Tag
 174 = Shigeru  Ohmori

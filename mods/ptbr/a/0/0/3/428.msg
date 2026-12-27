@@ -1,4 +1,4 @@
-0 = Cheren: {0100:0000}! {BE01}\nEu entendo esse sentimento.\nTambém quero ir a algum lugar com{BE00}\nmeu Pokémon, mas primeiro{BE00}\ntemos que ir agradecer à professora Juniper.{BE01}\nVamos. O laboratório é por aqui!{BE01}
+0 = Cheren: {0100:0000}! {BE01}\nEu entendo esse sentimento.\nTambém quero ir a algum lugar com{BE00}\nmeu Pokémon, mas primeiro temos que{BE00}\nir agradecer à professora Juniper.{BE01}\nVamos. O laboratório é por aqui!{BE01}
 1 = Cheren: Desculpa, mas você poderia\nir até a casa da Bianca?{BE01}\nAposto que ela está viajando\nna maionese como sempre.{BE00}\nEla é muito desligada.
 2 = Bianca: ...Isso é segredo, tá?
 3 = Cheren: OK!\nVamos encontrar a professora.{BE01}
@@ -21,7 +21,7 @@
 20 = Bianca: Ei, {0100:0000}!{BE01}\nVamos todos dar o primeiro passo\nna Rota 1 juntos!{BE01}
 21 = Cheren: OK, lá vamos nós!{BE01}
 23 = Um, dois!{BE01}
-24 = O poder da ciência é incrível!{BE01}\nAgora você pode usar infravermelho para fazer\ntodo tipo de coisa num piscar de olhos!
+24 = O poder da ciência é incrível!{BE01}\nAgora, com o infravermelho, você faz todo\ntipo de coisa num piscar de olhos!
 25 = Você acha que viajar com Pokémon\nmuda as pessoas?
 26 = Eu também! Viajar e pensar sobre muitas\ncoisas com certeza faz a diferença.
 27 = É isso aí! Melhor só aproveitar a\nviagem sem pensar demais!
@@ -38,8 +38,8 @@
 38 = Cheren: Se é assim...{BE01}\nEu deixei o Ghetsis escapar quando a\nTríade das Sombras abriu uma brecha.{BE01}
 39 = Bianca: ...Ghetsis?\nA Tríade das Sombras?{BE01}
 40 = Cheren: Eu te conto depois o que\naconteceu no castelo.{BE01}\nÉ mais importante perguntar o que você\nplaneja fazer agora, Bianca.{BE01}
-41 = Bianca: Sabe de uma coisa? Sabe de uma coisa!\nEu vou para White Forest!{BE01}
-42 = Bianca: Sabe de uma coisa? Sabe de uma coisa!\nEu vou para Black City!{BE01}
+41 = Bianca: Sabe de uma coisa? Sabe de\numa coisa! Eu vou para White Forest!{BE01}
+42 = Bianca: Sabe de uma coisa? Sabe de\numa coisa! Eu vou para Black City!{BE01}
 43 = Cheren: É a cidade do outro lado\nda Rota 16 quando se sai de{BE00}\nNimbasa City. Hmm.{BE01}\nSe for por ali, talvez você consiga\nconhecer todo tipo de Pokémon{BE00}\nque nunca viu antes.{BE01}
 44 = Cedric: Oh!\nQue boa hora!{BE00}\nVejo que estão todos aqui!{BE01}
 45 = Há pouco, recebi uns dados\nda Pokédex Nacional de um conhecido.{BE01}\nJá que estão aqui, vamos atualizar\nsuas Pokédex com esses dados.{BE01}\nVão visitar lugares mais\ndistantes. Isso significa{BE00}\nque vão ver mais Pokémon.{BE01}\nDeixe-me ver sua Pokédex um instante!{BE01}

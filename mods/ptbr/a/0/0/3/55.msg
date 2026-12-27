@@ -4,10 +4,10 @@
 3 = Hm. Há uma carta junto com\na MT...{BE01}
 4 = “Confio a MT que está na Lock Capsule\na um Treinador de confiança da região{BE00}\nde Unova.{BE01}\nNão permita que ela caia nas mãos de\nvilões como a Equipe Rocket...”{BE01}
 5 = Há mais algo escrito aqui...{BE01}\n“MT95 é Rosnado.\nÉ um ataque especial do tipo Sombrio{BE00}\ne reduz o Atq. Esp. dos inimigos.”{BE01}\nEntão é isso... um golpe que testa\no senso de quem o usa!
-6 = Mesmo tendo aberto a Lock Capsule,\nnão consigo destrancar um coração fechado.{BE01}\nSou mesmo um palhaço triste...
+6 = Mesmo tendo aberto a Lock Capsule, não\nconsigo destrancar um coração fechado.{BE01}\nSou mesmo um palhaço triste...
 7 = Inventei uma máquina especial em segredo.{BE01}\nSó as pessoas que conhecem a senha\nsecreta podem usá-la.{BE01}
 8 = E tem mais!{BE01}
-9 = Esta é a senha que permitirá usar\no Relocator que inventei!{BE01}\nÉ uma máquina incrível que busca rapidamente\num Pokémon ou item especial{BE00}\nao se conectar a uma rede especial.
+9 = Esta é a senha que permitirá usar\no Relocator que inventei!{BE01}\nÉ uma máquina incrível que busca\nrapidamente um Pokémon ou item especial{BE00}\nao se conectar a uma rede especial.
 10 = Adicionei um botão ao menu principal.{BE01}\nPor favor, salve o jogo e depois volte\nà tela de título!
 11 = Infelizmente, parece que você não\nse lembra da senha...
 12 = O meu Relocator foi útil para você?

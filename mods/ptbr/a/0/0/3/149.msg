@@ -11,7 +11,7 @@
 10 = {BE09:0001}Ergam-se do chão!\nCastelo da Equipe Plasma!{BE00}\nCerquem a Liga Pokémon!{BE09:0000}{BE01}
 11 = N: {BE09:0001}O que acabou de surgir é\no castelo da Equipe Plasma.{BE01}\nAs palavras do rei ecoarão\ndo alto até todos lá embaixo.{BE09:0000}{BE01}
 12 = {BE09:0001}Você também precisa vir ao castelo.\nTudo será decidido lá.{BE01}\nSe os Pokémon serão\nlibertados das pessoas,{BE00}\nou se Pokémon e pessoas{BE00}\nviverão juntos...{BE01}\nVamos descobrir de quem é a crença mais\nforte... E o resultado mudará o mundo.{BE09:0000}{BE01}
-13 = Cheren: Senhor Alder, o senhor está acabado.\nIsso não combina com um Campeão.{BE01}
+13 = Cheren: Senhor Alder, o senhor está\nacabado. Isso não combina com um Campeão.{BE01}
 14 = Alder: Você chegou longe. Parabéns.{BE01}
 15 = Cheren: De algum jeito, venci a\nLiga Pokémon, mas não foi fácil.{BE01}
 16 = Alder: Er... Preciso dar os parabéns.{BE01}

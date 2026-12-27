@@ -1,7 +1,7 @@
 0 = Cheren: {0100:0000}!{BE01}\nEssa turma irritante não\nescuta a voz da razão.{BE01}
 1 = Equipe Plasma: Aquela criança não sabe\nextrair todo o potencial de um Pokémon.{BE01}\nIsso não deixa o Pokémon triste?{BE01}\nÉ o mesmo com todos os seus Pokémon,\nentão entreguem todos a nós agora!{BE01}\nOu melhor...\nNós mesmos vamos pegá-los!{BE01}
 2 = Equipe Plasma: Quê...? Como perdemos\nse a razão está do nosso lado?!{BE01}
-3 = Cheren: Nada mal, {0100:0000}.\nBeleza, vá devolver o Pokémon para a garota.{BE01}
+3 = Cheren: Nada mal, {0100:0000}. Beleza,\nvá devolver o Pokémon para a garota.{BE01}
 4 = Vocês não precisam devolvê-lo!{BE01}
 5 = Equipe Plasma: Que aborrecimento.{BE01}\nAlém de não entenderem nada,\nainda entraram no nosso caminho.{BE01}
 6 = Equipe Plasma: São dois de vocês\ncontra dois de nós.{BE01}\nVamos mostrar nossa força combinada\ne provar que nós temos razão!{BE01}

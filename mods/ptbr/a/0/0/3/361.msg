@@ -29,7 +29,7 @@
 28 = Aqui é a Elesa.\nPor favor, abaixe a ponte.{BE01}\nTenho dois Treinadores aqui\nque querem desafiá-lo.{BE01}\nOK...\nObrigada.{BE01}
 29 = Agora, olha só isso!{BE01}
 30 = Elesa: Tenho um compromisso na TV, já vou.{BE01}\nO Líder de Ginásio da próxima cidade\npode ser meio difícil de engolir...{BE00}\nFaçam o melhor, vocês dois.{BE01}
-31 = Cheren: O que eu sou é um Treinador.{BE01}\nEu provo que estou certo ficando mais forte\ne vencendo em batalha,{BE00}\ne mesmo contra o Campeão.{BE01}
+31 = Cheren: O que eu sou é um Treinador.{BE01}\nEu provo que estou certo ficando\nmais forte e vencendo em batalha,{BE00}\ne mesmo contra o Campeão.{BE01}
 32 = Com licença!\nPor favor, parem aí!{BE01}
 33 = A ponte está levantada agora para deixar\nos navios passarem. Não podem atravessar.{BE01}\nSe fizerem um pedido ao Líder de Ginásio\nde Driftveil, Clay, ele poderia... Bem, não{BE00}\nsei como alcançá-lo lá...{BE01}\nSe falarem com a Líder de Nimbasa,\nElesa, ela talvez ajude.
 34 = A ponte está levantada agora para deixar\nos navios passarem. Não podem atravessar.{BE01}\nSe fizerem um pedido ao Líder de Ginásio\nde Driftveil, Clay, ele poderia... Bem, não{BE00}\nsei como alcançá-lo lá...{BE01}\nSe falarem com a Líder de Nimbasa,\nElesa, ela talvez ajude.{BE01}
@@ -41,7 +41,7 @@
 42 = Mas vencer batalhas Pokémon\nnão é tudo na vida.{BE01}\nDepois que aprendi essa lição, passei a\nenxergar muitas coisas diferentes.{BE01}
 43 = Cada um tem seu próprio tipo de força,\nsejam pessoas ou Pokémon.{BE01}\nA força de tornar nossos sonhos\nrealidade, a força de proteger{BE00}\no que mais amamos...{BE01}
 44 = Por que penso assim agora?\nÉ graças a você, {0100:0000}...{BE01}\nE à Bianca... E ao Alder...{BE01}\nQuem me dera o N também\npudesse ver isso um dia.{BE01}
-45 = Vou me olhar longa e duramente\nna Rota da Vitória.{BE01}\nVou pensar sobre o que posso fazer\ne em quem posso me tornar...{BE01}\nMe visite algum dia, se quiser.\nTeremos uma batalha como nos velhos tempos.{BE01}
+45 = Vou me olhar longa e duramente\nna Rota da Vitória.{BE01}\nVou pensar sobre o que posso fazer\ne em quem posso me tornar...{BE01}\nMe visite algum dia, se quiser. Teremos\numa batalha como nos velhos tempos.{BE01}
 46 = Os Pokémon e os artistas\ntêm golpes incríveis!
 47 = Acho que conseguir fazer as pessoas\nsorrirem é um talento superlegal!{BE01}\nÉ por isso que Pokémon são tão legais!\nPorque eles conseguem fazer você sorrir!
 48 = Os artistas de rua são meus favoritos.\nEles são tão encantadores!

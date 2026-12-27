@@ -18,5 +18,5 @@
 17 = EFSUBIUIHVPGHOJL
 18 = UTPMTUFHHOJLPO
 19 = HOJLFWBSCOPPH{BE01}
-20 = A parede se moveu, e agora você pode seguir!
+20 = A parede se moveu. Agora dá pra seguir!
 21 = Parece que dá para subir por aqui!{BE01}\nQuer ir para o andar de cima?

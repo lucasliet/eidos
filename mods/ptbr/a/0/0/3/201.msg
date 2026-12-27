@@ -1,6 +1,6 @@
 0 = Zinzolin: Todos vocês--se juntem a mim!\nNão aguento mais este frio...{BE01}
-1 = Cheren: Tanto faz.\nNem acredito que estavam mesmo escondidos.{BE01}\nÉ uma chatice, mas se estão com frio,\nquerem que eu mostre a saída?{BE01}
-2 = Zinzolin: Os Pokémon são amigos do nosso rei.{BE01}\nEnquanto cuidamos deles, não podemos\ndeixar que nada lhes faça mal aqui.{BE01}\nTodos, expulsem estes intrusos!{BE01}
+1 = Cheren: Tanto faz. Nem acredito\nque estavam mesmo escondidos.{BE01}\nÉ uma chatice, mas se estão com frio,\nquerem que eu mostre a saída?{BE01}
+2 = Zinzolin: Pokémon são amigos do nosso rei.{BE01}\nEnquanto cuidamos deles, não podemos\ndeixar que nada lhes faça mal aqui.{BE01}\nTodos, expulsem estes intrusos!{BE01}
 3 = Equipe Plasma: Entendido,\nZinzolin dos Seven Sages!{BE01}\nLevantem a guarda, lá vamos nós!{BE01}
 4 = Cheren: {0100:0000}!\nCada um cuida de um lado!{BE01}
 5 = Cheren: {0100:0000}, cuide\ndaqueles caras ali!
@@ -33,7 +33,7 @@
 33 = Agora mesmo, estou tremendo.\nEstou sofrendo, mas estou vivo.{BE01}
 34 = Pokémon e pessoas vivem juntos,\ndependendo uns dos outros.{BE00}\nTalvez seja assim que você pensa.{BE01}\nSe for assim, é mesmo necessário\nseparar pessoas e Pokémon?{BE01}\nConversando com você, vi que tenho\nmuito em que pensar...{BE01}\nQueria ter mais para lhe agradecer...\nTome, fique com isto.{BE01}
 35 = Zinzolin: Meu senhor N disse que queria\ntornar os Pokémon perfeitos...{BE01}\nMas, mesmo que a relação entre\nPokémon e pessoas continuasse igual,{BE00}\nos Pokémon poderiam buscar a perfeição...{BE01}
-36 = Looker: De fato! Sou um oficial da\nPolícia Internacional, e exijo{BE00}\nouvir tudo o que sabe sobre a Equipe Plasma!{BE01}
+36 = Looker: De fato! Sou um oficial da\nPolícia Internacional, e exijo ouvir{BE00}\ntudo o que sabe sobre a Equipe Plasma!{BE01}
 37 = Zinzolin: Está frio demais e já cansei\nde ficar tremendo aqui dentro.{BE01}\nSe me der algum tempo para pensar,\ndirei o que sei.{BE00}\nEntão... me leve com você.{BE01}
 38 = Looker: Muito obrigado, mil vezes obrigado!{BE01}\nAgora, sem contar Ghetsis, resta\napenas {0200:0000} dos Seven Sages{BE00}\nainda à solta.{BE01}\nOs pensamentos que contemplam,\nas esperanças que aguardam,{BE00}\nisso--isso é o que quero saber!{BE00}\nAté nosso próximo encontro!{BE01}
 39 = Looker: Obrigado!{BE01}\n{0100:0000}, há algo que precisamos falar.{BE01}\nChegou aos meus ouvidos um relato de\nalguém longe daqui. De fato, essa pessoa{BE00}\navistou alguém como N e um...{BE00}\nPokémon dragão.{BE01}\nPlanejo examinar a exatidão\ndessa informação. {BE00}\nEspero nos vermos novamente!{BE01}

@@ -6,7 +6,7 @@
 5 = {0100:0000}!\nEu vou indo na frente.{BE01}
 6 = Ghetsis: Clay.\nÉ um prazer conhecê-lo.{BE01}\nEu sou Ghetsis, da Equipe Plasma.{BE01}\nVim buscar meus associados\nque estão sob seus cuidados.{BE01}
 7 = Clay: Não precisa agradecer, não.{BE01}\nSeus companheiros estavam tentando\nroubar os Pokémon das pessoas.{BE01}
-8 = Ghetsis: O que é isso? Parece que\nhouve um mal-entendido.{BE01}\nNós apenas libertamos Pokémon de pessoas más.{BE01}
+8 = Ghetsis: O que é isso? Parece que\nhouve um mal-entendido.{BE01}\nSó libertamos Pokémon de pessoas más.{BE01}
 9 = Clay: Bom, isso parece muito bonito,\nse for verdade.{BE01}\nPosso não falar bonito, mas pelo menos\nsou um homem honesto.{BE01}\nVocê fala muito bonito, mas o que está\ndizendo parece mentira.{BE01}\nEntão me diga direito: o que você está\ntentando dizer?{BE01}
 10 = Ghetsis: A Equipe Plasma também tem\ninteresse em Driftveil City.{BE01}\nE temos muito, muito mais membros\nalém dos que estão aqui...{BE01}
 11 = Clay: ...Bom, não sei se você está\nmentindo, mas acho que você venceu{BE00}\nsem lutar.{BE01}\nHrrmph. Tá bom. Leve-os e suma daqui!{BE01}
@@ -26,7 +26,7 @@
 26 = Opa, Treinador!{BE01}\nJá batalhou contra a Elite dos Quatro\nda Liga Pokémon?{BE01}\nNão dá para batalhar contra eles sem\nter oito Insígnias de Ginásio, né?
 27 = Ah, oceano...{BE01}\nSerá que as lágrimas que chorei\nvão fluir até Olivine City?
 28 = Aqueles brutos da Equipe Plasma me\nforçaram a batalhar.{BE01}\nE quando eu perdi, roubaram meu Pokémon!
-29 = Quando eu venco, é graças aos meus Pokémon.\nQuando eu perco, a culpa é minha.{BE01}\nÉ assim que eu penso sempre. Se ficar\nconvencido, você relaxa rápido.
+29 = Quando eu venco, é graças aos meus\nPokémon. Quando eu perco, a culpa é minha.{BE01}\nÉ assim que eu penso sempre. Se ficar\nconvencido, você relaxa rápido.
 30 = O motivo de eu estar por aqui é\nque eu quero ficar por aqui!{BE01}\nPuxa! Se meu Pokémon só conhecesse o\ngolpe Surfar, eu poderia ir sobre a água!
 31 = Tem umas crianças capturando e treinando\nPokémon perto do Cold Storage.
 32 = Dizem que os Pokémon dos raios e os\nPokémon do vento vêm e vão{BE00}\ncomo bem entendem.

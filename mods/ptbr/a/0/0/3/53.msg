@@ -1,10 +1,10 @@
-0 = Olá! Sou o Diretor do Jogo.{BE01}\nAh! Você está trabalhando\nna sua Pokédex! Se avançar bastante\nnela, por favor, mostre para mim!
+0 = Olá!\nSou o Diretor do Jogo.{BE01}\nAh! Você está completando sua Pokédex!\nSe avançar bastante, mostre para mim!
 1 = Olá!\nSou o Diretor do Jogo.{BE01}\nAh! Você capturou todas as espécies de\nPokémon de Unova!{BE01}\nUau! Excelente!\nVamos lhe dar um prêmio!!{BE01}
 2 = Vou mandar este certificado de prêmio\npara a sua casa!
 3 = Olá!\nSou o Diretor do Jogo.{BE01}\nAh! Excelente! Você finalmente reuniu\ntodos os Pokémon e completou{BE00}\na sua Pokédex!{BE01}\nPara honrar seu empenho em completar\nesta Pokédex...{BE01}\nPermita-me entregar-lhe este prêmio!{BE01}
 4 = Como você conheceu todos os Pokémon\nnecessários para completar sua Pokédex?{BE01}\nVocê se esforçou muito para capturá-los\ne treiná-los?{BE01}\nVocê os recebeu de presente\ndos seus amigos?{BE01}\nTalvez tenha conseguido alguns em trocas\ncom pessoas do mundo inteiro?{BE01}\nEmbora as Pokédex pareçam todas iguais,\nas histórias que guardam são{BE00}\ntodas únicas!
 5 = Vou mandar este certificado de prêmio\npara a sua casa também!
-6 = Cuidado com os spoilers! O que estou criando\né o final do jogo.{BE01}\nNão olhe aqui! Você vai ter que\njogar para descobrir.
+6 = Cuidado com os spoilers! O que\nestou criando é o final do jogo.{BE01}\nNão olhe aqui! Você vai ter que\njogar para descobrir.
 7 = Sou o Designer Gráfico. Estou dedicando\ntoda a minha energia a cada pixel!{BE01}\nHup! Vou colocar um pixel aqui, como se\nestivesse deixando esta parte vazada!
 8 = Uma dica para ficar forte\nnas batalhas Pokémon...{BE01}\nDeixe-me ver.\nAcho que o mais importante é...{BE00}\nter muitas batalhas!{BE01}\nSe ficar muito forte, volte\ne tenha uma batalha Pokémon comigo!
 9 = Ah! Você ficou forte! Dá para perceber.\nQuer ter uma batalha comigo?

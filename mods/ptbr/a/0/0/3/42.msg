@@ -10,5 +10,5 @@
 9 = Vim a Castelia City para ter\numa aula de dança!
 10 = O que você quer?{BE01}\nAh! O grupo de dança! Você vai\nme apresentar ao grupo!{BE01}\nAh! Então, antes disso, vamos fazer\numa batalha Pokémon!
 11 = Eu era ótima nas aulas de Pokémon!{BE01}
-12 = Se quiser que eu entre no seu grupo de dança,\nvocê precisa ser forte!
+12 = Se quiser que eu entre no seu grupo\nde dança, você precisa ser forte!
 13 = Como é?{BE01}\nAh! O grupo de dança!\nVou entrar para o grupo!{BE01}

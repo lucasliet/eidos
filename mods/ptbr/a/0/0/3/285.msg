@@ -2,7 +2,7 @@
 1 = Você tem um Fóssil, não é? Quer que eu\no transforme de volta em um Pokémon?
 2 = Qual Fóssil devo transformar\nde volta em um Pokémon?
 3 = Certo!{BE01}\nVou transformar {0109:0000}\nde volta em um Pokémon!{BE01}
-4 = Ah, quer ficar com ele como Fóssil? Tudo bem!
+4 = Ah, quer guardar o Fóssil? Tudo bem!
 6 = O Fóssil que você me deu virou\num Pokémon!{BE01}\nEste é {0101:0000}!\nCuide bem dele.{BE01}
 7 = {0100:0000} recebeu\n{0101:0001}!
 8 = Quer dar um apelido ao\n{0101:0000} que acabou de receber?

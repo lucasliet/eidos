@@ -1631,7 +1631,7 @@
 1630 = Acho que as pessoas ficam fortes\nvisitando Ginásios!
 1631 = OK! Vou desafiar Pokémon em Ginásios\ndo mundo inteiro!{BE01}\nOnde encontro Ginásios de Água...\nEm Kanto, Hoenn e Sinnoh, certo?
 1632 = Eu e meu Pokémon estamos sempre nadando.\nClaro que consigo batalhar enquanto nado!{BE01}
-1633 = Eu perdi. Mas ainda sou legal, porque poucas\npessoas podem dizer que batalharam nadando!
+1633 = Eu perdi. Mas ainda sou legal: poucos\npodem dizer que batalharam nadando!
 1634 = Dizem que um templo afundou\nno fundo do oceano em Undella!
 1635 = Ver um Pokémon usar seus melhores golpes\ncontra outro Pokémon{BE00}\né uma verdadeira aventura!{BE01}
 1636 = A aventura já acabou.

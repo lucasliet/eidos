@@ -7,12 +7,12 @@
 6 = Na região de Unova, existe um\nPokémon chamado Tornadus,{BE00}\nque provoca tempestades de vento.{BE01}\nEle voa pela região e traz\nventos violentos e chuvas torrenciais.{BE01}
 7 = Tome um pouco de sopa agora, meu bem.\nVai aquecer você.{BE01}
 8 = Uma sopa caprichada, cheia de\nlegumes saudáveis. Uma delícia!{BE01}
-9 = A chuva forte está arruinando as plantações\nque tanto me esforcei para cultivar!{BE01}\nQue Pokémon encrenqueiro!{BE01}
-10 = Pensei em tentar capturá-lo, mas ele\nvoa tão rápido que, quando eu achava{BE00}\nque o tinha encontrado, ele escapava voando.{BE01}
+9 = A chuva está arruinando as plantações\nque tanto me esforcei para cultivar!{BE01}\nQue Pokémon encrenqueiro!{BE01}
+10 = Pensei em tentar capturá-lo, mas ele\nvoa tão rápido que, quando eu achava que{BE00}\no tinha encontrado, ele escapava voando.{BE01}
 11 = Em um só dia, ele dá a volta\nna região de Unova inteira.{BE01}\nDe manhã, está no sul,\ne, à noite, está no norte.{BE01}\nEle aparece aqui à noite!
-12 = Parece que alguém em algum lugar\ndeu uma lição naquele Pokémon das tempestades.{BE01}\nSerá que foi...?
-13 = Há muito tempo, eu era um rapaz bem-apessoado,\ne minha esposa era uma moça liiinda.{BE00}\nEsta é uma história daqueles tempos.{BE01}\nBem aqui perto, um certo Pokémon\ndeu uma lição em Thundurus, que vivia{BE00}\ncausando problemas com seus raios.{BE01}\nPor uns 30 anos depois disso,\nThundurus ficou calmo e se escondeu{BE00}\nem algum lugar por aqui.
-14 = Há muito tempo, eu era um rapaz bem-apessoado,\ne minha esposa era uma moça liiinda.{BE00}\nEsta é uma história daqueles tempos.{BE01}\nBem aqui perto, um certo Pokémon\ndeu uma lição em Tornadus, que vivia{BE00}\ncausando problemas com suas tempestades.{BE01}\nPor uns 30 anos depois disso,\nTornadus ficou calmo e se escondeu{BE00}\nem algum lugar por aqui.
+12 = Parece que alguém em algum lugar deu uma\nlição naquele Pokémon das tempestades.{BE01}\nSerá que foi...?
+13 = Há muito tempo, eu era um belo rapaz,\ne minha esposa era uma moça liiinda.{BE00}\nEsta é uma história daqueles tempos.{BE01}\nBem aqui perto, um certo Pokémon\ndeu uma lição em Thundurus, que vivia{BE00}\ncausando problemas com seus raios.{BE01}\nPor uns 30 anos depois disso,\nThundurus ficou calmo e se escondeu{BE00}\nem algum lugar por aqui.
+14 = Há muito tempo, eu era um belo rapaz,\ne minha esposa era uma moça liiinda.{BE00}\nEsta é uma história daqueles tempos.{BE01}\nBem aqui perto, um certo Pokémon\ndeu uma lição em Tornadus, que vivia{BE00}\ncausando problemas com suas tempestades.{BE01}\nPor uns 30 anos depois disso,\nTornadus ficou calmo e se escondeu{BE00}\nem algum lugar por aqui.
 15 = Se você entrar na grama alta durante\numa tempestade, ele pode aparecer.
 16 = Há um Pokémon que\nacalmou Thundurus.{BE01}\nLembro de ter ouvido que construíram um\nsantuário em homenagem a esse Pokémon{BE00}\nem algum lugar da Rota 14.
 17 = Há um Pokémon que\nacalmou Tornadus.{BE01}\nLembro de ter ouvido que construíram um\nsantuário em homenagem a esse Pokémon{BE00}\nem algum lugar da Rota 14.

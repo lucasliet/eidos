@@ -2,9 +2,9 @@
 1 = Equipe Plasma: Estamos tomando os Pokémon\ndas pessoas.{BE01}\nComo você trabalha na Creche, deve ter\nmuitos Pokémon!{BE00}\nPasse todos para cá!{BE01}
 2 = Homem da Creche: Que tipo de\nabsurdo é esse?!{BE01}
 3 = Ah! Um Treinador que parece forte!\nPor favor, me ajude!{BE01}
-4 = Equipe Plasma: Se vai ficar no nosso caminho,\ntambém vamos pegar seus Pokémon!{BE01}
+4 = Equipe Plasma: Se vai ficar no nosso\ncaminho, também vamos pegar seus Pokémon!{BE01}
 5 = Equipe Plasma: !!{BE01}
-6 = Equipe Plasma: Isso desandou rapidinho!\nEntão acho que... É melhor... Correr!{BE01}\nVamos nos esconder no parque de diversões!{BE01}
+6 = Equipe Plasma: Isso desandou rapidinho!\nEntão acho que... É melhor... Correr!{BE01}\nVamos pro parque de diversões!{BE01}
 7 = Homem da Creche: Muito obrigado!{BE01}\nAceite isto como prova\nda minha gratidão.{BE01}\nÉ uma bicicleta novinha.\nEu sempre planejei passear por{BE00}\nNimbasa City...{BE00}\nMas nunca cheguei a usá-la.{BE01}
 8 = Homem da Creche: Tenho uma Creche Pokémon\nna Rota 3!{BE01}\nSe tiver algum Pokémon que queira\nque eu cuide, pode deixá-lo comigo!{BE01}\nVim só passear, mas\nacabei me metendo numa confusão!{BE01}
 9 = Bianca: Ei, {0100:0000}! Oi!{BE01}
@@ -26,7 +26,7 @@
 25 = Meu nome é Elesa.{BE01}\nSou a Líder de Ginásio desta cidade.\nE também sou modelo.{BE01}
 26 = Sabe, há muitas pessoas\ndiferentes neste mundo.{BE01}\nHá quem pense de um jeito\ncompletamente diferente do seu.{BE00}\nÀs vezes, isso pode magoar você.{BE01}
 27 = Pai da Bianca: Claro!{BE01}\nÉ exatamente isso!\nÉ por me preocupar com isso...{BE01}
-28 = Elesa: Mas é importante continuar tentando\ne aprender sobre as diferenças entre{BE00}\nvocê e as outras pessoas...{BE01}\nAprender que tudo bem ser diferente.{BE01}\nE não precisa se preocupar.{BE01}\nTreinadores sempre têm\nPokémon ao lado deles.{BE01}\nPokémon são maravilhosos. Não só\npor serem fofos, mas também por você poder{BE00}\ncontar com eles...{BE01}
+28 = Elesa: Mas é importante continuar tentando\ne aprender sobre as diferenças entre{BE00}\nvocê e as outras pessoas...{BE01}\nAprender que tudo bem ser diferente.{BE01}\nE não precisa se preocupar.{BE01}\nTreinadores sempre têm\nPokémon ao lado deles.{BE01}\nPokémon são maravilhosos. Não só por\nserem fofos, mas também por você poder{BE00}\ncontar com eles...{BE01}
 29 = Bianca: Por favor!{BE01}\nEu sei que vão acontecer coisas dolorosas,\ncomo você está preocupado!{BE00}\nEu sei! De verdade, eu entendo!{BE01}\nMas escuta...\nTambém vou conhecer muita gente legal.{BE01}\nE sabe o que mais? Desde que comecei\na viajar com Pokémon, já fiquei{BE00}\nmuito mais forte, dá para perceber.{BE01}\nEntão... por favor?{BE01}
 30 = Pai da Bianca: Hmm...\nAcho que sim.{BE01}\nSe querer continuar sua jornada\né egoísmo da sua parte,{BE00}\nquerer impedi-la é{BE00}\negoísmo da minha.{BE01}\nNunca pensei que eu é que estaria\nsendo infantil, ainda mais na minha idade!{BE01}
 31 = Os comentários desta Líder de Ginásio\nme fizeram acordar.{BE01}\nBianca, acho que é melhor você\nseguir agora o caminho que deseja.{BE01}\nEspero que sua viagem seja divertida.\nBoa viagem!{BE01}
@@ -44,9 +44,9 @@
 43 = Tem um monte de artistas\nna Rota 5.{BE01}\nVer os Pokémon e Treinadores se divertindo\nme enche de energia!
 44 = Como fui uma boa menina, pude\nir ao parque de diversões!
 45 = Roda-gigante! Roda-gigante!\nAdoro rodas-gigantes!
-46 = O Ginásio Pokémon de Nimbasa fica\nno parque de diversões!{BE01}\nCom certeza tem algum mecanismo surpreendente!
+46 = O Ginásio Pokémon de Nimbasa fica\nno parque de diversões!{BE01}\nCom certeza tem algum mecanismo!
 47 = Eu ganhei!\nDepois perdi...{BE01}
-48 = Na Gear Station há trens onde\nvocê pode batalhar contra outros Treinadores.{BE00}\nO Metrô de Batalha!{BE01}
+48 = Na Gear Station há trens onde você pode\nbatalhar contra outros Treinadores.{BE00}\nO Metrô de Batalha!{BE01}
 49 = Você é Treinador, não é?\nPor favor, aceite isto sem dizer nada!{BE01}
 50 = Se tiver um Vs. Recorder, pode gravar\nbatalhas com amigos ou no{BE00}\nMetrô de Batalha!{BE01}\nEnfim, esta mulher misteriosa vai\na algum lugar... Isso mesmo!{BE00}\nEla vai ao Instituto de Batalha!{BE01}
 51 = Nimbasa City\nIluminada por relâmpagos!

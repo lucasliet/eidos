@@ -51,7 +51,7 @@
 50 = Centro Pokémon
 51 = Uma cidade onde todos honram costumes\nantigos, vivendo como um relógio.
 52 = Centro Pokémon
-53 = Um refúgio de verão com uma praia cheia de\npessoas que aproveitam as férias de verão.
+53 = Um refúgio de verão com uma praia cheia de\ngente que aproveita as férias.
 54 = Centro Pokémon
 55 = Cidade com pátio ferroviário,\nonde os trens passam por revisão.
 56 = Cidade moderna em constante expansão\nque atrai muitas pessoas.
@@ -63,14 +63,14 @@
 62 = Uma usina usada como área de brincadeiras\npara crianças e Pokémon.
 63 = Também é possível atravessar troncos\nocos de árvores caídas.
 64 = É um lugar popular entre turistas,\nmas árido demais para ser um resort.
-65 = Ruínas antigas com uma história gloriosa,\nsoterradas na areia com o passar do tempo.
+65 = Ruínas antigas com uma história gloriosa,\nsoterradas na areia com o tempo.
 66 = Muitos produtos coletados ficam\narmazenados em temperatura constante.
 67 = Uma caverna onde pedras carregadas\neletricamente flutuam.
 68 = Tem fama de ser uma mina\ncheia de minério valioso.
 69 = A torre mais antiga da região de Unova.\nNinguém conhece a sua história.
 70 = Estas encostas íngremes são o último\nobstáculo antes da Liga Pokémon!
 71 = Diz a lenda que chegar perto\ndesta grande fenda traz desastres.
-72 = Uma ilha símbolo da esperança de um mundo\nonde humanos e Pokémon vivem em liberdade.
+72 = Uma ilha que simboliza a esperança de\num mundo de humanos e Pokémon livres.
 73 = Laboratório secreto da Equipe Plasma\nem uma pequena ilha tranquila.
 74 = Esta piscina subaquática surgiu da\nágua da chuva que se infiltrou no solo.
 75 = Uma caverna esquecida, selada com\nindícios da presença de uma lenda.
@@ -79,7 +79,7 @@
 78 = Viveram pessoas nesta vila outrora,\ne ela segue igual àquela época.
 79 = Mar de ondas reluzentes de fama mundial.
 80 = Floresta misteriosa onde se perdem\napesar da paisagem simples.
-81 = Uma pequena estrada à beira-mar, onde você\npode apreciar a paisagem marítima em paz.
+81 = Uma pequena estrada à beira-mar, onde\ndá para apreciar o mar em paz.
 82 = Uma estrada bucólica onde Treinadores\niniciantes podem desafiar uns aos outros.
 83 = Uma estrada longa e sinuosa, cheia\nde lagoas e de mato alto.
 84 = Tempestade de areia atrasou a obra\nda estrada entre duas cidades.
@@ -102,6 +102,6 @@
 101 = Uma ponte levadiça sobe e desce\nconforme os horários dos navios.
 102 = Uma ponte de aço resistente que não\nse mexe um centímetro com os trens.
 103 = Ponte antiga erguida e habitada\npelos colonos da região de Unova.
-104 = A ponte mais moderna de Unova,\ndesenhada para amortecer qualquer impacto.
+104 = A ponte mais moderna de Unova, desenhada\npara amortecer qualquer impacto.
 105 = No meio da região de Unova,\né um lugar de poder misterioso.
 106 = Treinadores em busca de mais força\nentram na caverna apesar dos riscos.

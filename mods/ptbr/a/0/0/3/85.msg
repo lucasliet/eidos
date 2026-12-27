@@ -1,5 +1,5 @@
 0 = Atletas profissionais ficam tão atraentes\ndurante um jogo!
-1 = Dá para ver o quão bons esses profissionais\nsão só de assistir ao treino deles.
+1 = Dá para ver como esses profissionais são\nbons só de assistir ao treino.
 2 = Quero ser alguém bom no\nfutebol americano e nas batalhas Pokémon!
 3 = Quero ser alguém bom no\nbeisebol e nas batalhas Pokémon!
 4 = Quero ser alguém bom no\nfutebol e nas batalhas Pokémon!

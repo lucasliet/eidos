@@ -4,7 +4,7 @@
 3 = Oh!\nQual Pokémon vai me mostrar?{BE01}
 5 = ...Hum.\nÉ difícil dizer...
 6 = Bem... é meio difícil dizer o quanto\nesse Ovo cresceu.
-7 = Oh! {0101:0000} estava no nível {0202:0001}\nao se conhecerem e agora está no nível {0202:0002}!{BE01}
+7 = Oh! {0101:0000} estava no nível {0202:0001} ao\nse conhecerem e agora está no nível {0202:0002}!{BE01}
 8 = Você o criou muito bem.\nEle recebeu muito amor de você.{BE01}
 9 = Você o criou bastante bem.\nSinto seu amor por este Pokémon.{BE01}
 10 = Você o criou bem.\nDá para ver que você tem carinho.{BE01}
@@ -21,7 +21,7 @@
 22 = Ele é um pouco apegado a você...\nÉ o que estou percebendo.
 23 = A relação não é boa nem ruim...\nParece neutra.
 24 = Hum...\nTalvez ele não goste muito de você.
-25 = Por acaso, você...{BE01}\nÉ uma pessoa muito rigorosa?\nSinto que ele realmente não gosta de você...
+25 = Por acaso, você...{BE01}\nÉ uma pessoa muito rigorosa? Sinto que\nele realmente não gosta de você...
 26 = Oh, que timidez! Vamos,\nnão esconda seu Pokémon de mim.
 27 = Muuun!
 28 = Glibalugga!

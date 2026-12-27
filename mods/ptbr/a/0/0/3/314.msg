@@ -7,7 +7,7 @@
 6 = Registros
 7 = Ajuda
 8 = Desligar
-10 = Os dados do Hall da Fama estão corrompidos.{BE01}\nEles serão corrigidos se você entrar\nno Hall da Fama novamente.{BE01}
+10 = Dados do Hall da Fama corrompidos.{BE01}\nEles serão corrigidos se você entrar\nno Hall da Fama novamente.{BE01}
 11 = Parabéns!{BE01}\nMais papéis de parede foram adicionados\npara comemorar seu sucesso.{BE01}
 12 = Parabéns!{BE01}\nPapéis de parede foram adicionados para\ncomemorar sua vitória contra a Campeã.{BE01}
 13 = O Sistema de Armazenamento Pokémon\nfoi acessado.{BE01}

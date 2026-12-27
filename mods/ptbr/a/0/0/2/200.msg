@@ -60,8 +60,8 @@
 59 = Oi, deixa eu me apresentar\nmostrando meu Cartão de Treinador.
 60 = Hã? Meu Cartão de Treinador...\nOnde foi parar?{BE01}\nDesculpe! Mostro outra hora!
 61 = Hã? Meu Cartão de Treinador...\nOnde foi parar?{BE01}\nDesculpe! Mostro outra hora!
-62 = Estou só mostrando meu Cartão de Treinador\ncomo forma de cumprimento.
-63 = Estamos mostrando nossos\nCartões de Treinador para nos conhecermos.
+62 = Estou só mostrando meu Cartão de\nTreinador como forma de cumprimento.
+63 = Estamos mostrando nossos Cartões\nde Treinador para nos conhecermos.
 64 = Espero conhecer você melhor!
 65 = Prazer em conhecer você.\nNão suma!
 66 = Ah, você queria desenhar comigo?\nClaro, mas espera só um pouquinho.

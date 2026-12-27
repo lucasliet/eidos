@@ -15,7 +15,7 @@
 15 = Conseguimos todas!\nIsso ajuda muito o Wingull!{BE01}
 16 = Obrigado, Treinador!{BE01}\nQuando vemos rostos felizes de Pokémon,\nnos sentimos felizes, não é?
 17 = Hã? O que é aquilo?\nUma carta caiu do céu?
-18 = Procurando uma Carta, é?{BE01}\nBem, será que é esta? Ela caiu na minha cabeça\nagora mesmo.{BE01}\nAqui, dê isto ao Wingull.{BE01}
+18 = Procurando uma Carta, é?{BE01}\nBem, será que é esta? Ela caiu\nna minha cabeça agora mesmo.{BE01}\nAqui, dê isto ao Wingull.{BE01}
 19 = Entendi. Aquele Wingull também estava\ntrabalhando duro por nós!
 20 = Por que a carta que enviei\ncaiu do céu...?
 21 = Por que a carta que enviei\ncaiu do céu...?{BE01}\n...Já sei!\nO Wingull a deixou cair.{BE01}\nAqui está! Por favor, dê isto ao Wingull!\nDiga para ele não deixar cair de novo!{BE01}

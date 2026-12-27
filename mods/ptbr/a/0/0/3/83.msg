@@ -8,10 +8,10 @@
 8 = Muito bem!{BE01}\nFoi um musical com alguns momentos\nmuito empolgantes!{BE01}\nAliás, recebi comentários para você\ndo público.{BE01}\nFiquei muito satisfeito.\nVou entregar tudo na ordem.{BE01}
 9 = A apresentação de fantasia de {0100:0000}\nfoi muito {0123:0001}!{BE01}
 10 = A apresentação de fantasia de {0100:0000}\nfoi muito marcante!{BE01}
-11 = Neste musical,\nnão é exagero dizer que o Pokémon de {0100:0000}{BE00}\nfoi o protagonista.{BE01}
-12 = Os Pokémon usaram adereços para transmitir\numa expressão tão rica, como se fossem{BE00}\natores!{BE01}
-13 = Ao ver os movimentos precisos do seu Pokémon,\neu também me senti {0123:0001}!{BE01}
+11 = Neste musical, não é exagero\ndizer que o Pokémon de {0100:0000}{BE00}\nfoi o protagonista.{BE01}
+12 = Os Pokémon usaram adereços\npara transmitir uma expressão{BE00}\ntão rica, como se fossem atores!{BE01}
+13 = Ao ver os movimentos precisos do seu\nPokémon, eu também me senti {0123:0001}!{BE01}
 14 = Seu Pokémon interpretou o papel muito bem.{BE01}
-15 = Parecia que o seu Pokémon estava se esforçando\npara estar à altura das suas expectativas.{BE01}\nVou dar apoio ao seu Pokémon nos bastidores!{BE01}
+15 = Seu Pokémon parecia se esforçar para\nestar à altura das suas expectativas.{BE01}\nVou apoiar seu Pokémon nos bastidores!{BE01}
 16 = Não foi muito perceptível...\nMas eu gostei! Continue assim!{BE01}
 17 = Muito obrigado por participar do\nmusical de hoje!{BE01}\nParticipe de outro musical outra vez!\nTenha um ótimo dia!{BE01}

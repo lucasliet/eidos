@@ -16,11 +16,11 @@
 15 = Mom: {0100:0000}!\nComo estão seus Pokémon?{BE01}\nVocê devia descansar um pouco!{BE01}\nBons Treinadores não forçam\nseus Pokémon além do limite.{BE01}
 16 = Mom: Ótimo! Você e seu Pokémon\nparecem cheios de energia, {0100:0000}.{BE01}\nMelhor voltar para a jornada!
 17 = Mom: {0100:0000},\nvocê está sendo gentil com seus Pokémon?{BE01}\nPokémon se esforçam tanto para te ajudar!{BE01}\nVocê normalmente é muito gentil com seus\nPokémon, não é?
-18 = Mom: Falando nisso...{BE01}\nSeu pai partiu em uma jornada\ncom Pokémon, assim como você!{BE01}\nNós nos conhecemos durante a viagem dele...
+18 = Mom: Falando nisso...{BE01}\nSeu pai partiu em uma jornada\ncom Pokémon, assim como você!{BE01}\nA gente se conheceu na viagem dele...
 19 = Mom: Como estão as coisas?{BE01}\nVocê já capturou muitos Pokémon?\nEra esse o pedido da professora, certo?
-20 = Mom: O que será que o Cheren e a Bianca\nvão encontrar durante as viagens deles.{BE01}\nO que eles realmente querem da vida...{BE01}\nSe descobrirem isso sozinhos,\nacho que as jornadas deles vão acabar sendo{BE00}\ntudo o que eles podiam esperar!
+20 = Mom: O que será que o Cheren e a Bianca\nvão encontrar durante as viagens deles.{BE01}\nO que eles realmente querem da vida...{BE01}\nSe descobrirem isso sozinhos, acho que\nas jornadas deles vão acabar sendo{BE00}\ntudo o que eles podiam esperar!
 21 = Mom: {0100:0000}!\nQue bom te ver em casa!{BE01}\nPelo jeito você passou por muita coisa!\nDevia descansar um pouquinho!{BE01}
-22 = Mom: Nossa!\nVocê e seu Pokémon estão pulando de energia!{BE01}\nIsso é só um conselhinho da sua mãe,\nmas...{BE01}\nQuando a energia de um Pokémon--quer dizer,\nos PS--acabam, corra a um Centro Pokémon{BE00}\ne recupere-os.{BE01}\nTambém é bom comprar Poções\nna Loja Pokémon para quando estiver{BE00}\naventurando longe da civilização.{BE01}\nPor favor, tome cuidado!\nTenha uma boa viagem!{BE00}\nVou torcer por você sempre!
+22 = Mom: Nossa! Você e seu Pokémon\nestão pulando de energia!{BE01}\nIsso é só um conselhinho da sua mãe,\nmas...{BE01}\nQuando a energia de um Pokémon--quer\ndizer, os PS--acabam, corra a um{BE00}\nCentro Pokémon e recupere-os.{BE01}\nTambém é bom comprar Poções\nna Loja Pokémon para quando estiver{BE00}\naventurando longe da civilização.{BE01}\nPor favor, tome cuidado!\nTenha uma boa viagem!{BE00}\nVou torcer por você sempre!
 23 = “Mom": Que bom te ver em casa, {0100:0000}.{BE01}\nPelo visto você passou por muitas\ncoisas incríveis, não é mesmo?{BE01}
 24 = “Mom": Incrível, deveras.{BE01}\nEspantoso, absolutamente, conhecer esses\ndois Pokémon lendários!{BE01}
 25 = “Mom": Ah, ah, isso é...{BE01}
@@ -35,7 +35,7 @@
 34 = Mom: ...Essa é uma Super Rod, certo?{BE01}
 35 = Looker: Sim, correto!\nÉ certamente uma Super Rod!{BE01}
 36 = Mom: Não estávamos falando dos\nSete Sábios da Equipe Plasma?{BE01}\nO que isso tem a ver com\nprocurar essas pessoas?{BE01}
-37 = Looker: Entendo.{BE01}\nÉ verdadeiramente a mamãe de {0100:0000} perguntar assim!\nQue pergunta magnífica! Admiro-a.{BE01}\nÉ meu prazer responder.{BE01}\nAbsolutamente nada!{BE01}
+37 = Looker: Entendo.{BE01}\nSó a mamãe de {0100:0000} pra perguntar isso!\nQue pergunta magnífica! Admiro-a.{BE01}\nÉ meu prazer responder.{BE01}\nAbsolutamente nada!{BE01}
 40 = Mom: Entendo...{BE01}
 41 = Looker: Sim, eu darei a explicação\ndeste item, a Super Rod!{BE01}\nPrimeiro!\nEncare a água e use a vara!{BE01}\nSegundo!\nConcentre seu ponto focal!{BE01}\nQuando ocorrer que esses Pokémon mordam,\nindicará “!”. Imediatamente, recolha!{BE01}\nQuanto ao resto, {0100:0000},\neu conto com você!{BE01}
 42 = Mom: Pessoas da Polícia Internacional\nsão meio...peculiares, não são?{BE01}\nBem, não se preocupe. Acho que você deve\nsimplesmente fazer o que quer fazer.{BE01}\nVocê já é praticamente um adulto!

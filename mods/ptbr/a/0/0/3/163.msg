@@ -1,6 +1,6 @@
 0 = Para eliminar as maneiras antiquadas\nde enxergar as coisas...
 1 = Vamos roubar Pokémon!\nVocês nunca mais vão poder ficar juntos!
-2 = Se os Pokémon deles forem libertados,\nos Treinadores deixarão de ser Treinadores!
+2 = Se os Pokémon deles forem libertados, os\nTreinadores deixarão de ser Treinadores!
 3 = Nós estamos certos!
 4 = Todos os outros estão errados!
 5 = Se você não pensa como nós, vamos usar\ntodo o nosso poder para eliminar você!
@@ -19,15 +19,15 @@
 18 = Equipe Plasma: Isso mesmo!\nEstou aqui para ganhar tempo!{BE01}\nE se você não se apressar, vamos escapar!
 19 = Equipe Plasma: Um perseguidor?{BE01}\nHã, ha ha. Um pirralho como você\nderrotou alguns de nós?!{BE01}\nNão tem jeito, mas...\nVou enfrentar você agora!{BE01}
 20 = Equipe Plasma: Tá bom.\nPode ficar com a sua Dragon Skull idiota!{BE01}
-21 = Equipe Plasma: Então o sonho do nosso rei,\no sonho que tínhamos, não vai se realizar...{BE01}
+21 = Equipe Plasma: Então o sonho do nosso rei,\no nosso sonho, não vai se realizar...{BE01}
 22 = Gorm: Como você está aguentando,\ncompanheiro súdito do nosso rei?{BE01}
-23 = Equipe Plasma: Gorm dos Sete Sábios!{BE01}\nQue vergonha que esta Dragon Skull, pela qual\nnos esforçamos tanto para conseguir,{BE00}\nfoi roubada de nós tão facilmente.{BE01}
+23 = Equipe Plasma: Gorm dos Sete Sábios!{BE01}\nQue vergonha que esta Dragon Skull, pela\nqual nos esforçamos tanto para conseguir,{BE00}\nfoi roubada de nós tão facilmente.{BE01}
 24 = Gorm: Não é importante.{BE01}\nPodemos nos dar ao luxo de abandonar\na Dragon Skull.{BE01}\nDe acordo com os resultados da nossa\npesquisa, este não é o Pokémon lendário{BE00}\nque a Equipe Plasma procura.{BE00}\nEle não tem nenhuma relação com isso.{BE01}
-25 = Mas não vamos permitir que ninguém atrapalhe\nnossos planos e saia impune.{BE01}\nVamos dar um jeito para que você nunca mais\ninterfira conosco.{BE01}
+25 = Mas não vamos permitir que ninguém\natrapalhe nossos planos e saia impune.{BE01}\nVamos dar um jeito para que você\nnunca mais interfira conosco.{BE01}
 26 = Burgh: Ah, que bom!{BE01}\nOs Pokémon Inseto estavam\nmuito agitados, então cheguei,{BE00}\ne o que eu vejo com meus olhinhos?{BE01}\nUm sujeito de aparência importante!{BE01}\nVocê veio ajudar os seus amigos,\nque eu derrotei?{BE01}
 27 = Lenora: {0100:0000}!\nBurgh!{BE01}\nOs outros não tinham nada...{BE01}\nE quem é você, afinal?{BE01}\nEsse cara é o chefão?{BE01}
 28 = Gorm: Eu sou um dos Sete\nSábios da Equipe Plasma.{BE01}\nGhetsis, outro dos Sete Sábios, vai\nlibertar os Pokémon só com palavras!{BE01}\nO restante dos Sete Sábios ordenou\nque seus aliados capturassem{BE00}\nos Pokémon com força total!{BE01}\nMas as chances agora estão contra nós.{BE01}\nA vocês, Burgh, usuário de Inseto,\ne Lenora, usuária de Normal, digo...{BE01}\nConheçam seus inimigos e a si mesmos,\ne não temerão o resultado{BE00}\nde cem batalhas...{BE00}\nDesta vez, nos retiraremos em silêncio.{BE01}
-29 = Para garantir a libertação dos Pokémon,\nvamos roubar Pokémon dos Treinadores!{BE01}\nMesmo que vocês sejam Líderes de Ginásio,\nnão toleraremos mais nenhuma{BE00}\nobstrução de vocês.{BE01}\nDe qualquer forma, vamos acertar isso um dia.{BE01}\nEspero que vocês aguardem essa hora\ntanto quanto eu...{BE01}
+29 = Para garantir a libertação dos Pokémon,\nvamos roubar Pokémon dos Treinadores!{BE01}\nMesmo que vocês sejam Líderes de Ginásio,\nnão toleraremos mais nenhuma{BE00}\nobstrução de vocês.{BE01}\nEnfim, vamos acertar isso um dia.{BE01}\nEspero que vocês aguardem essa hora\ntanto quanto eu...{BE01}
 30 = Lenora: Eles são bem rápidos.{BE01}\nO que você pretende fazer, Burgh?\nVai correr atrás deles?{BE01}
 31 = Burgh: Hmmm...{BE01}\nRecuperamos a Dragon Skull roubada,\ne se os encurralarmos, não dá para{BE00}\nsaber do que eles são capazes.{BE01}\nAcho que vou voltar, Lenora...{BE01}
 32 = Bem, bem. Bem...\nEstarei esperando pelo seu desafio no{BE00}\nGinásio Pokémon de Castelia City.{BE01}\nIsso mesmo.\nEstou muito ansioso por isso!{BE01}
@@ -36,7 +36,7 @@
 35 = Lenora: {0100:0000}, muito obrigada.{BE01}\nCom um Treinador gentil como você\ncuidando deles, os Pokémon{BE00}\nque estão com você devem estar felizes.{BE01}\nAqui está um sinal da minha gratidão.\nPor favor, use com cuidado!{BE01}
 36 = Lenora: Esta é uma Moon Stone!{BE01}\nAlguns Pokémon evoluem quando você\nusa este item neles.{BE01}\nAgora, preciso devolver a Dragon Skull\npara o museu!{BE01}\nAté mais! Cuide-se!{BE01}
 37 = Eu corro todo dia!\nMeu objetivo é ser o campeão de maratona{BE00}\nda região de Unova!
-38 = As árvores cortadas nesta estrada da floresta\nsão enviadas de Driftveil City para o mundo.
+38 = As árvores cortadas nesta floresta\nvão de Driftveil City para o mundo.
 39 = Você já ouviu falar em fitoncidas?{BE01}\nEu não entendo muito bem, mas ouvi dizer\nque o motivo de as florestas nos fazerem{BE00}\nse sentir bem são as fitoncidas!
 40 = Hmm... Eu consigo sentir...\nA presença de Pokémon ferozes.
 41 = A superfície está coberta de musgo.\nTocá-la é bom de alguma forma.

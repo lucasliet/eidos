@@ -1,9 +1,9 @@
-0 = Olá, bem-vindo ao\nCentro Pokémon.{BE01}\nNós recuperamos seus Pokémon cansados\naté a saúde plena.{BE01}\nGostaria de deixar seus Pokémon descansarem?
-1 = Bom dia! Bem-vindo ao\nCentro Pokémon.{BE01}\nNós recuperamos seus Pokémon cansados\naté a saúde plena.{BE01}\nGostaria de deixar seus Pokémon descansarem?
-2 = Olá, bem-vindo ao\nCentro Pokémon.{BE01}\nNós recuperamos seus Pokémon cansados\naté a saúde plena.{BE01}\nGostaria de deixar seus Pokémon descansarem?
+0 = Olá, bem-vindo ao\nCentro Pokémon.{BE01}\nNós recuperamos seus Pokémon cansados\naté a saúde plena.{BE01}\nQuer deixar seus Pokémon descansarem?
+1 = Bom dia! Bem-vindo ao\nCentro Pokémon.{BE01}\nNós recuperamos seus Pokémon cansados\naté a saúde plena.{BE01}\nQuer deixar seus Pokémon descansarem?
+2 = Olá, bem-vindo ao\nCentro Pokémon.{BE01}\nNós recuperamos seus Pokémon cansados\naté a saúde plena.{BE01}\nQuer deixar seus Pokémon descansarem?
 3 = Bem-vindo ao Centro Pokémon.{BE01}\nEi! Hoje é seu aniversário?
 4 = Feliz aniversário!{BE01}\nContinue visitando o Centro Pokémon\npor muitos anos.{BE01}\nAgora, gostaria de deixar\nseus Pokémon descansarem?
-5 = Não é? Ah, devo ter me confundido.{BE01}\nGostaria de deixar seus Pokémon descansarem?
+5 = Não é? Ah, devo ter me confundido.{BE01}\nQuer deixar seus Pokémon descansarem?
 6 = Tudo bem, vou pegar seus Pokémon por\nalguns segundos.
 7 = Obrigado por esperar.{BE01}\nSeus Pokémon foram recuperados\naté a saúde plena.{BE01}
 8 = Esperamos ver você de novo!
@@ -19,7 +19,7 @@
 18 = Entrar na Sala de União
 19 = Cancelar
 20 = Informações
-21 = Sinto muito...\nVocê ainda não pode entrar na Sala de União.{BE01}
+21 = Sinto muito... Você ainda não\npode entrar na Sala de União.{BE01}
 22 = Você tem pelo menos um Pokémon\nque não pode ser aceito aqui.{BE01}
-23 = Espera, Treinador!{BE01}\nSeu título no Cartão de Treinador\nainda é só “Treinador Pokémon”, não é?{BE01}\nSe você mudar seu título, poderá facilmente\nmostrar sua imagem aos outros quando{BE00}\ncumprimentá-los na Sala de União.{BE01}\nVamos ver...\nQue tal {010E:0000}?{BE00}\nO que você acha?{BE01}\nEssa é a impressão que tive de você.\nPrimeiro, vamos trocar seu título.{BE01}\nSe não gostar do novo, você pode\ntrocá-lo selecionando seu Cartão de Treinador.{BE01}
+23 = Espera, Treinador!{BE01}\nSeu título no Cartão de Treinador\nainda é só “Treinador Pokémon”, não é?{BE01}\nSe você mudar seu título, poderá\nfacilmente mostrar sua imagem aos outros{BE00}\nquando cumprimentá-los na Sala de União.{BE01}\nVamos ver...\nQue tal {010E:0000}?{BE00}\nO que você acha?{BE01}\nEssa é a impressão que tive de você.\nPrimeiro, vamos trocar seu título.{BE01}\nSe não gostar do novo, você pode trocá-lo\nselecionando seu Cartão de Treinador.{BE01}
 24 = Parece que você ainda não pode usar isso.

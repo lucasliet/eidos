@@ -6,8 +6,8 @@
 5 = Beleza! Vou defender até o fim com golpes\ncomo Proteger e Detectar!
 6 = Meus golpes favoritos?{BE01}\n...Hmm.\nAcho que são Investida e Desmantelar.
 7 = Ler o ataque do inimigo e decidir\nseu próximo movimento...{BE01}\nTanto as batalhas Pokémon quanto\no futebol americano têm a mesma emoção!
-8 = O que tem de atraente no futebol americano?\nDeixa eu ver...{BE01}\nPrimeiro, só assista a um jogo\nsem pensar nas regras!
-9 = Vou proteger meu time com o corpo inteiro\npara evitar a interferência dos adversários!
+8 = O que tem de atraente no futebol\namericano? Deixa eu ver...{BE01}\nPrimeiro, só assista a um jogo\nsem pensar nas regras!
+9 = Vou proteger meu time com o corpo todo\ncontra a interferência dos adversários!
 10 = No futebol americano, o quarterback é o\natleta que decide uma estratégia e{BE00}\nela executa.{BE01}\nEle é meio que um Treinador Pokémon!
 11 = No futebol americano, você precisa decorar\ncada formação de cor!
 12 = A bola usada no futebol americano é oval\ne difícil de arremessar, né?{BE01}\nMas, quando você pega o jeito, consegue\narremessá-la perfeitamente!

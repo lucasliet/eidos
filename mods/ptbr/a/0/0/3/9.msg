@@ -51,7 +51,7 @@
 55 = Cancelar
 56 = Quer se conectar com um amigo\ne encarar este desafio juntos?
 57 = O Rank atual de {0100:0000} é {0201:0001}.{BE01}
-58 = Que bom ver você de volta.{BE01}\nSeus resultados anteriores não foram enviados\npela Nintendo Wi-Fi Connection.{BE00}\nQuer enviá-los agora?
+58 = Que bom ver você de volta.{BE01}\nSeus resultados anteriores não foram\nenviados pela Nintendo Wi-Fi Connection.{BE00}\nQuer enviá-los agora?
 59 = Seus resultados foram enviados pela\nNintendo Wi-Fi Connection!{BE01}
 60 = Baixei os recordes seguidos do\nRank {0201:0000}, Trem Nº {0202:0001}.{BE01}\nConfira no Monitor de Desempenho\nfora desta plataforma.{BE01}
 61 = Decidam quem de vocês dois\nvai ser o líder.{BE01}\nO outro jogador deve escolher\n“Entrar no grupo.”
@@ -98,8 +98,8 @@
 103 = Que tipos de Pokémon\neu devo inscrever?
 104 = Que tipos de Pokémon\neu devo inscrever?
 105 = {0100:0000} obteve uma sequência de\n{0203:0001} vitórias no desafio do Trem Múltiplo{BE00}\ncom um Treinador.{BE01}
-106 = {0100:0000} obteve uma sequência de {0203:0001} vitórias\nno desafio do Trem Múltiplo com um amigo.{BE01}
-107 = {0100:0000} obteve uma sequência de {0203:0001} vitórias\nno desafio do Trem Múltiplo com um{BE00}\nTreinador e uma sequência de {0203:0002} vitórias no{BE00}\ndesafio do Trem Múltiplo com um amigo.{BE01}
+106 = {0100:0000} venceu {0203:0001} vezes seguidas\nno desafio do Trem Múltiplo com um amigo.{BE01}
+107 = {0100:0000} obteve uma sequência de {0203:0001}\nvitórias no desafio do Trem Múltiplo com um{BE00}\nTreinador e uma sequência de {0203:0002} vitórias{BE00}\nno desafio do Trem Múltiplo com um amigo.{BE01}
 109 = Quer embarcar\nno trem para Anville Town?
 110 = O trem vai partir em instantes.\nTodos a bordo!{BE01}
 111 = Esperamos vê-lo novamente!
