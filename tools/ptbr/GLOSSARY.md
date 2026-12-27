@@ -46,13 +46,16 @@ mention of a move, in any bank, uses exactly the name in that table.
 
 Translate consistently:
 
+The type names are the official ones from Pokémon GO. The poison condition stays
+`Veneno`.
+
 | English | PT-BR |
 |---|---|
 | Normal | Normal |
 | Fighting | Lutador |
 | Flying | Voador |
-| Poison | Veneno |
-| Ground | Terra |
+| Poison (type) | Venenoso |
+| Ground (type) | Terrestre |
 | Rock | Pedra |
 | Bug | Inseto |
 | Ghost | Fantasma |
