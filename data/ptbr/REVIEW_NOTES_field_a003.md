@@ -1,0 +1,27 @@
+# Notas de revisão contextual — lotes `a/0/0/3` e `a/2-extra`
+
+Revisores devem checar estes pontos sinalizados pelos tradutores (todos os IDs listados JÁ foram traduzidos; não deixar em inglês exceto política do glossário):
+
+## Conflitos / consistência a harmonizar globalmente
+- `Town Map` (21:69, 21:70, 154:13, e outros): item — manter padrão do glossário/acervo `a/0/0/2` (itens em inglês segundo GLOSSARY? Verificar `GLOSSARY.md` e bancos de itens; o item bate com banco de nomes de itens). Um worker traduziu como `Mapa da Região` — harmonizar com a decisão do acervo de `a/0/0/2`.
+- `Pokémon type` traduzido como `tipo elemental` em 47:60/47:84 — conferir com padrão do glossário (`tipo` / `tipo de Pokémon`) e harmonizar com `a/0/0/2`.
+- Nomes das linhas do Metrô de Batalha (`Single/Double/Multi/Super Single/Super Double/Super Multi Train`, `Super Single Train` etc.): lotes usaram `Trem Individual`, `Trem Duplo`, `Trem Múltiplo`, `Trem Super Individual`... e também `Trem Individual Super` em 9:97–9:100. Harmonizar num padrão só (ver também 71:18–71:24, 81:5–81:29).
+- `Battle Points (BP)` (`BP` vs `PB`): 9:14–9:20 usou `Pontos de Batalha (BP)` — alinhar com uso de `a/0/0/2`.
+- Nomes/locais próprios mantidos em inglês vs traduzidos parcialmente: `Café Warehouse` (31:0), `Studio Castelia`, `Café Sonata`, `Gear Station`, `Mistralton Cargo Service` (`Serviço de Carga Mistralton`), `Survey Radar` (47:99), ruas/píeres de Castelia (`Rua Castelia`, `Rua Mode`, `Píer Unity`...), `Rota 3/5/11` (OK `Rota`), `Opelucid Badge` → `Insígnia de Opelucid` (comparar com nome da insígnia no acervo). Harmonizar conforme regra de locais/itens do GLOSSARY e `a/0/0/2`.
+- Termos de Battle Company: `Battle Company` → `Companhia de Batalha`, `chairman` → `presidente`/`diretor` (51:0), `estatístico` para `researcher/scout` (47:7, 47:249...), `estatístico de nível B/A/S/S+` — conferir cargo/patente no original e manter coerência interna do banco 47.
+- Formas do Metrô/estatísticas em caixa alta curtas (`RECORDE`, `DESCANSAR`, `DESISTIR` vs `RECORD/REST/RETIRE` em 80:2–80:4) e opções largas `QUANDO SE TORNA Nº 1` (71:13–71:17) — checar reflow/largura.
+
+## Casos específicos por banco/ID
+- Easy Chat bancos `148–156` (do extra):
+  - Prefixo `絵_` preservado do original (ícone de imagem do Easy Chat — manter; glifo `絵` passou no cmap).
+  - `FOE` → `INIMIGO`, `OPPONENT` → `ADVERSÁRIO` (verificar se o jogo mostra `inimigo`/`oponente` — glossário só fixa `foe`).
+  - `PARENT` → `PAIS` (150:13); `BOARD` → `QUADRO` (152:84); `FAIRGROUND` → `PARQUE` (152:93); `KINDERGARTEN` → `PRÉ-ESCOLA` (152:95); `DOWSING` → `DETECTOR` (154:12); `⒆⒇ CENTRO` (154:22); `OH MY` → `NOSSA` (156:25); `HUH?`/`EH?` → `QUÊ?`/`HÃ?`, `SNICKER`/`GIGGLE` ambos `RISINHA` (156 — considerar diferenciar); branding PGL/GTS/GEONET/ENTRALINK/MUSICAL mantido (155) — checar se alguns nomes de recursos têm tradução no acervo.
+- Créditos banco `177` (extra):
+  - Verificar cargos que ficaram em inglês por engano de algum worker (um lote traduziu só 14/101; workers seguintes traduziram só 14/101 em outro): procurar entradas com palavras de cargo (`Director`, `Programming`, `Programmer`, `Design`, `Graphics`, `Sound`, `Music`, `Art`, `Planning`, `Producer`, `Supervisor`, `Support`, `Staff`, `Management`, `Coordination`, `Engineer`, `System`, `Text`, `Localization`, `QA`, `Testing`) que NÃO são nome de pessoa/empresa/título e traduzir cargos. `Debug  Management` → `Gestão  de  Depuração` ficou inconsistente com títulos em português normal — harmonizar espaços duplos `  ` do original preservados.
+- `21:21/21:22` duplicados OK; `21:60/21:61` ("as duas/essas duas" — verificar se se refere às duas pedras ou dois ladrões no contexto de próximos índices); `21:57/21:59` `Hã?`/`Hum...`; `22:16` `Plasmaaaa!`.
+- Quiz banco `122` (`122:55` `golana` mantido como distrator, `122:57` resposta letra `L` precisa bater com a palavra da pergunta/resposta em PT-BR no mesmo banco — conferir adjacências `122:*`, `122:72` peso convertido para `15 kg` vs converter ou manter unidades, `122:79` categoria `Comedor de Sonhos`).
+- Gritos/onomatopeias de Pokémon: `Plasmaaaa!`, `Glubaaa!`, `Chulululucha!`, `Muuun!`, `Glibalugga!`, `Skee!`, `Yip yap!` — política: onomatopeias podem ser adaptadas ou mantidas de forma consistente com acervo `a/0/0/2` (`unchanged` filtra legítimas).
+- `61:16`: `en` diz `Munny` (typo da ROM para Munna) → tradutor usou `Munna` — OK se o jogo exibe texto estático.
+- `86:3` (`15 to 18 pounds`) convertido para `cerca de 7 a 8 quilos`, `122:72` convertido para `15 kg` — padronizar conversão métrica para NPCs que citam libras (converter para kg/métrico em PT-BR é padrão de localização; checar se `a/0/0/2` converteu ou manteve — GLOSSARY decide).
+- `64`? `162`? Não; checar `26/27` etc. somente onde apontado acima: `29:0` DS Wireless (`Comunicação Sem Fio do DS`), `34:19/34:20` placa Ginásio, `39:0` GAME FREAK, `47:60/84` `tipo elemental`, `47:128` (`por mais / este tanto de horas` — reescrever de forma natural sem barra literal se barra aparecer na tela!), `70:2`, `70:1` Rota 5, `99:0/1` `Shiny` mantido em inglês — conferir como `Shiny` ficou no acervo `a/0/0/2` (glossário decide se `Shiny` fica ou vira `Brilhante`).
+- `96`/`156`/`156:25` etc.: checar falsos amigos (`atualmente`, `eventualmente`, `excitado`), registro PT-BR de estúdio, gênero em falas com `{F000:0100:...}` (jogador masculino/feminino — usar formas neutras quando o jogo seleciona gênero).

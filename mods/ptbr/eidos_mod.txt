@@ -1,0 +1,4 @@
+name = PT-BR
+description = Brazilian Portuguese localization of the game's text (dialogues, Pokédex, credits, and interface).
+order = 100
+ui_text = ui_text.txt

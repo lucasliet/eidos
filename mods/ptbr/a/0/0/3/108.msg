@@ -1,0 +1,2 @@
+0 = Eu trabalho... ♪\nno Armazém Frigorífico... ♪{BE01}\nHã? O Armazém Frigorífico fica na parte\nmais ao sul da cidade.
+1 = Que Treinador incrível!\nDeixa eu te dar uma dica de treino.{BE01}\nNuma batalha contra um Treinador, mesmo que\nos itens do seu Pokémon sejam tomados,{BE00}\nnão se preocupe.{BE01}\nEles serão devolvidos em segurança\ndepois da batalha.{BE01}\n...Mas os itens de uso único parecem\ndesaparecer.

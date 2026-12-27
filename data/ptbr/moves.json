@@ -1,0 +1,2242 @@
+{
+  "0": {
+    "name": "-----",
+    "source": "game"
+  },
+  "1": {
+    "name": "Pancada",
+    "source": "go"
+  },
+  "2": {
+    "name": "Golpe de Caratê",
+    "source": "go"
+  },
+  "3": {
+    "name": "Tapa Duplo",
+    "source": "go"
+  },
+  "4": {
+    "name": "Soco Cometa",
+    "source": "mod"
+  },
+  "5": {
+    "name": "Megassoco",
+    "source": "mod"
+  },
+  "6": {
+    "name": "Dia de Pagamento",
+    "source": "mod"
+  },
+  "7": {
+    "name": "Soco de Fogo",
+    "source": "go"
+  },
+  "8": {
+    "name": "Soco de Gelo",
+    "source": "go"
+  },
+  "9": {
+    "name": "Soco Trovoada",
+    "source": "go"
+  },
+  "10": {
+    "name": "Arranhão",
+    "source": "go"
+  },
+  "11": {
+    "name": "Agarramento Compressor",
+    "source": "go"
+  },
+  "12": {
+    "name": "Guilhotina",
+    "source": "mod"
+  },
+  "13": {
+    "name": "Vento Navalha",
+    "source": "mod"
+  },
+  "14": {
+    "name": "Dança das Espadas",
+    "source": "mod"
+  },
+  "15": {
+    "name": "Cortar",
+    "source": "go"
+  },
+  "16": {
+    "name": "Lufada de Vento",
+    "source": "go"
+  },
+  "17": {
+    "name": "Ataque de Asa",
+    "source": "go"
+  },
+  "18": {
+    "name": "Vendaval",
+    "source": "mod"
+  },
+  "19": {
+    "name": "Voar",
+    "source": "go"
+  },
+  "20": {
+    "name": "Amarrar",
+    "source": "mod"
+  },
+  "21": {
+    "name": "Pancada Brusca",
+    "source": "go"
+  },
+  "22": {
+    "name": "Chicote de Vinha",
+    "source": "go"
+  },
+  "23": {
+    "name": "Pisotear",
+    "source": "go"
+  },
+  "24": {
+    "name": "Chute Duplo",
+    "source": "go"
+  },
+  "25": {
+    "name": "Megachute",
+    "source": "mod"
+  },
+  "26": {
+    "name": "Chute de Pulo",
+    "source": "mod"
+  },
+  "27": {
+    "name": "Chute Giratório",
+    "source": "mod"
+  },
+  "28": {
+    "name": "Ataque de Areia",
+    "source": "go"
+  },
+  "29": {
+    "name": "Cabeçada",
+    "source": "go"
+  },
+  "30": {
+    "name": "Ataque de Chifre",
+    "source": "go"
+  },
+  "31": {
+    "name": "Ataque de Fúria",
+    "source": "mod"
+  },
+  "32": {
+    "name": "Chifre Broca",
+    "source": "go"
+  },
+  "33": {
+    "name": "Investida",
+    "source": "go"
+  },
+  "34": {
+    "name": "Pancada Corporal",
+    "source": "go"
+  },
+  "35": {
+    "name": "Embrulho",
+    "source": "go"
+  },
+  "36": {
+    "name": "Desmantelar",
+    "source": "go"
+  },
+  "37": {
+    "name": "Descontrole",
+    "source": "mod"
+  },
+  "38": {
+    "name": "Faca de Dois Gumes",
+    "source": "mod"
+  },
+  "39": {
+    "name": "Abanar a Cauda",
+    "source": "mod"
+  },
+  "40": {
+    "name": "Ferrão Venenoso",
+    "source": "go"
+  },
+  "41": {
+    "name": "Agulha Dupla",
+    "source": "go"
+  },
+  "42": {
+    "name": "Míssil de Espinhos",
+    "source": "mod"
+  },
+  "43": {
+    "name": "Encarar",
+    "source": "mod"
+  },
+  "44": {
+    "name": "Mordida",
+    "source": "go"
+  },
+  "45": {
+    "name": "Grunhido",
+    "source": "mod"
+  },
+  "46": {
+    "name": "Rugido",
+    "source": "mod"
+  },
+  "47": {
+    "name": "Cantar",
+    "source": "mod"
+  },
+  "48": {
+    "name": "Supersônico",
+    "source": "mod"
+  },
+  "49": {
+    "name": "Estrondo Sônico",
+    "source": "mod"
+  },
+  "50": {
+    "name": "Desativar",
+    "source": "mod"
+  },
+  "51": {
+    "name": "Ácido",
+    "source": "go"
+  },
+  "52": {
+    "name": "Brasa",
+    "source": "go"
+  },
+  "53": {
+    "name": "Lança-chamas",
+    "source": "go"
+  },
+  "54": {
+    "name": "Névoa",
+    "source": "mod"
+  },
+  "55": {
+    "name": "Revólver d'Água",
+    "source": "go"
+  },
+  "56": {
+    "name": "Jato d'Água",
+    "source": "go"
+  },
+  "57": {
+    "name": "Surfar",
+    "source": "go"
+  },
+  "58": {
+    "name": "Raio Congelante",
+    "source": "go"
+  },
+  "59": {
+    "name": "Nevasca",
+    "source": "go"
+  },
+  "60": {
+    "name": "Feixe Psíquico",
+    "source": "go"
+  },
+  "61": {
+    "name": "Jato de Bolhas",
+    "source": "go"
+  },
+  "62": {
+    "name": "Raio Aurora",
+    "source": "go"
+  },
+  "63": {
+    "name": "Hiper-raio",
+    "source": "go"
+  },
+  "64": {
+    "name": "Bicada",
+    "source": "go"
+  },
+  "65": {
+    "name": "Bico Broca",
+    "source": "go"
+  },
+  "66": {
+    "name": "Submissão",
+    "source": "go"
+  },
+  "67": {
+    "name": "Rasteira",
+    "source": "go"
+  },
+  "68": {
+    "name": "Contra-atacar",
+    "source": "go"
+  },
+  "69": {
+    "name": "Arremesso Sísmico",
+    "source": "mod"
+  },
+  "70": {
+    "name": "Força",
+    "source": "mod"
+  },
+  "71": {
+    "name": "Absorção",
+    "source": "go"
+  },
+  "72": {
+    "name": "Megadreno",
+    "source": "go"
+  },
+  "73": {
+    "name": "Semente Sanguessuga",
+    "source": "mod"
+  },
+  "74": {
+    "name": "Crescimento",
+    "source": "mod"
+  },
+  "75": {
+    "name": "Folha Navalha",
+    "source": "go"
+  },
+  "76": {
+    "name": "Raio Solar",
+    "source": "go"
+  },
+  "77": {
+    "name": "Pó Venenoso",
+    "source": "mod"
+  },
+  "78": {
+    "name": "Esporo Paralisante",
+    "source": "mod"
+  },
+  "79": {
+    "name": "Pó Sonífero",
+    "source": "mod"
+  },
+  "80": {
+    "name": "Dança das Pétalas",
+    "source": "mod"
+  },
+  "81": {
+    "name": "Tiro de Seda",
+    "source": "mod"
+  },
+  "82": {
+    "name": "Fúria do Dragão",
+    "source": "mod"
+  },
+  "83": {
+    "name": "Chama Furacão",
+    "source": "go"
+  },
+  "84": {
+    "name": "Trovoada de Choques",
+    "source": "go"
+  },
+  "85": {
+    "name": "Relâmpago",
+    "source": "go"
+  },
+  "86": {
+    "name": "Onda de Trovão",
+    "source": "mod"
+  },
+  "87": {
+    "name": "Trovão",
+    "source": "go"
+  },
+  "88": {
+    "name": "Lançamento de Rocha",
+    "source": "go"
+  },
+  "89": {
+    "name": "Terremoto",
+    "source": "go"
+  },
+  "90": {
+    "name": "Fissura",
+    "source": "go"
+  },
+  "91": {
+    "name": "Cavar",
+    "source": "go"
+  },
+  "92": {
+    "name": "Tóxico",
+    "source": "mod"
+  },
+  "93": {
+    "name": "Confusão",
+    "source": "go"
+  },
+  "94": {
+    "name": "Psíquico",
+    "source": "go"
+  },
+  "95": {
+    "name": "Hipnose",
+    "source": "mod"
+  },
+  "96": {
+    "name": "Meditar",
+    "source": "mod"
+  },
+  "97": {
+    "name": "Agilidade",
+    "source": "mod"
+  },
+  "98": {
+    "name": "Ataque Rápido",
+    "source": "go"
+  },
+  "99": {
+    "name": "Raiva",
+    "source": "mod"
+  },
+  "100": {
+    "name": "Teletransporte",
+    "source": "mod"
+  },
+  "101": {
+    "name": "Sombra Noturna",
+    "source": "go"
+  },
+  "102": {
+    "name": "Imitação",
+    "source": "mod"
+  },
+  "103": {
+    "name": "Guincho",
+    "source": "mod"
+  },
+  "104": {
+    "name": "Cópias Ilusórias",
+    "source": "mod"
+  },
+  "105": {
+    "name": "Recuperar",
+    "source": "mod"
+  },
+  "106": {
+    "name": "Endurecer",
+    "source": "mod"
+  },
+  "107": {
+    "name": "Minimizar",
+    "source": "mod"
+  },
+  "108": {
+    "name": "Cortina de Fumaça",
+    "source": "mod"
+  },
+  "109": {
+    "name": "Raio Confuso",
+    "source": "mod"
+  },
+  "110": {
+    "name": "Recolher",
+    "source": "mod"
+  },
+  "111": {
+    "name": "Defesa Enrolada",
+    "source": "mod"
+  },
+  "112": {
+    "name": "Barreira",
+    "source": "mod"
+  },
+  "113": {
+    "name": "Tela de Luz",
+    "source": "mod"
+  },
+  "114": {
+    "name": "Neblina",
+    "source": "mod"
+  },
+  "115": {
+    "name": "Reflexo",
+    "source": "mod"
+  },
+  "116": {
+    "name": "Energia Focalizada",
+    "source": "mod"
+  },
+  "117": {
+    "name": "Paciência",
+    "source": "mod"
+  },
+  "118": {
+    "name": "Metrônomo",
+    "source": "mod"
+  },
+  "119": {
+    "name": "Movimento Espelhado",
+    "source": "mod"
+  },
+  "120": {
+    "name": "Autodestruição",
+    "source": "mod"
+  },
+  "121": {
+    "name": "Bomba de Ovo",
+    "source": "mod"
+  },
+  "122": {
+    "name": "Lambida",
+    "source": "go"
+  },
+  "123": {
+    "name": "Nevoeiro de Fumaça",
+    "source": "go"
+  },
+  "124": {
+    "name": "Ataque de Lama",
+    "source": "go"
+  },
+  "125": {
+    "name": "Bastão de Osso",
+    "source": "go"
+  },
+  "126": {
+    "name": "Rajada de Fogo",
+    "source": "go"
+  },
+  "127": {
+    "name": "Cachoeira",
+    "source": "go"
+  },
+  "128": {
+    "name": "Aperto de Concha",
+    "source": "mod"
+  },
+  "129": {
+    "name": "Ataque Veloz",
+    "source": "go"
+  },
+  "130": {
+    "name": "Quebra-crânio",
+    "source": "go"
+  },
+  "131": {
+    "name": "Canhão de Espinhos",
+    "source": "mod"
+  },
+  "132": {
+    "name": "Constrição",
+    "source": "mod"
+  },
+  "133": {
+    "name": "Amnésia",
+    "source": "mod"
+  },
+  "134": {
+    "name": "Cinese",
+    "source": "mod"
+  },
+  "135": {
+    "name": "Ovo Cozido",
+    "source": "mod"
+  },
+  "136": {
+    "name": "Chute de Pulo Alto",
+    "source": "go"
+  },
+  "137": {
+    "name": "Olhar Paralisante",
+    "source": "mod"
+  },
+  "138": {
+    "name": "Devora-sonhos",
+    "source": "mod"
+  },
+  "139": {
+    "name": "Gás Venenoso",
+    "source": "mod"
+  },
+  "140": {
+    "name": "Bombardeio",
+    "source": "mod"
+  },
+  "141": {
+    "name": "Suga-vidas",
+    "source": "go"
+  },
+  "142": {
+    "name": "Beijo Adorável",
+    "source": "mod"
+  },
+  "143": {
+    "name": "Ataque do Céu",
+    "source": "go"
+  },
+  "144": {
+    "name": "Transformação",
+    "source": "go"
+  },
+  "145": {
+    "name": "Bolha",
+    "source": "go"
+  },
+  "146": {
+    "name": "Soco Atordoante",
+    "source": "mod"
+  },
+  "147": {
+    "name": "Esporo",
+    "source": "mod"
+  },
+  "148": {
+    "name": "Clarão",
+    "source": "mod"
+  },
+  "149": {
+    "name": "Onda Psíquica",
+    "source": "go"
+  },
+  "150": {
+    "name": "Borrifada",
+    "source": "go"
+  },
+  "151": {
+    "name": "Armadura Ácida",
+    "source": "mod"
+  },
+  "152": {
+    "name": "Martelo Caranguejo",
+    "source": "go"
+  },
+  "153": {
+    "name": "Explosão",
+    "source": "mod"
+  },
+  "154": {
+    "name": "Golpes Furiosos",
+    "source": "mod"
+  },
+  "155": {
+    "name": "Ossomerangue",
+    "source": "mod"
+  },
+  "156": {
+    "name": "Descansar",
+    "source": "go"
+  },
+  "157": {
+    "name": "Deslize de Pedras",
+    "source": "go"
+  },
+  "158": {
+    "name": "Hiperpresa",
+    "source": "go"
+  },
+  "159": {
+    "name": "Afiar",
+    "source": "mod"
+  },
+  "160": {
+    "name": "Conversão",
+    "source": "mod"
+  },
+  "161": {
+    "name": "Triataque",
+    "source": "go"
+  },
+  "162": {
+    "name": "Superpresa",
+    "source": "mod"
+  },
+  "163": {
+    "name": "Talho",
+    "source": "go"
+  },
+  "164": {
+    "name": "Substituto",
+    "source": "mod"
+  },
+  "165": {
+    "name": "Insistência",
+    "source": "go"
+  },
+  "166": {
+    "name": "Esboço",
+    "source": "mod"
+  },
+  "167": {
+    "name": "Chute Triplo",
+    "source": "mod"
+  },
+  "168": {
+    "name": "Ladrão",
+    "source": "mod"
+  },
+  "169": {
+    "name": "Teia de Aranha",
+    "source": "mod"
+  },
+  "170": {
+    "name": "Leitura Mental",
+    "source": "mod"
+  },
+  "171": {
+    "name": "Pesadelo",
+    "source": "mod"
+  },
+  "172": {
+    "name": "Roda de Fogo",
+    "source": "go"
+  },
+  "173": {
+    "name": "Ronco",
+    "source": "mod"
+  },
+  "174": {
+    "name": "Maldição",
+    "source": "mod"
+  },
+  "175": {
+    "name": "Debater-se",
+    "source": "mod"
+  },
+  "176": {
+    "name": "Conversão 2",
+    "source": "mod"
+  },
+  "177": {
+    "name": "Explosão Aérea",
+    "source": "go"
+  },
+  "178": {
+    "name": "Esporo de Algodão",
+    "source": "mod"
+  },
+  "179": {
+    "name": "Reviravolta",
+    "source": "mod"
+  },
+  "180": {
+    "name": "Despeito",
+    "source": "mod"
+  },
+  "181": {
+    "name": "Neve em Pó",
+    "source": "go"
+  },
+  "182": {
+    "name": "Proteger",
+    "source": "mod"
+  },
+  "183": {
+    "name": "Soco Mach",
+    "source": "mod"
+  },
+  "184": {
+    "name": "Cara Assustadora",
+    "source": "mod"
+  },
+  "185": {
+    "name": "Ataque Dissimulado",
+    "source": "go"
+  },
+  "186": {
+    "name": "Beijo Doce",
+    "source": "mod"
+  },
+  "187": {
+    "name": "Batuque na Barriga",
+    "source": "mod"
+  },
+  "188": {
+    "name": "Bomba de Lodo",
+    "source": "go"
+  },
+  "189": {
+    "name": "Tapa de Lama",
+    "source": "go"
+  },
+  "190": {
+    "name": "Polvo-canhão",
+    "source": "go"
+  },
+  "191": {
+    "name": "Espinhos",
+    "source": "mod"
+  },
+  "192": {
+    "name": "Canhão Zap",
+    "source": "go"
+  },
+  "193": {
+    "name": "Previsão",
+    "source": "mod"
+  },
+  "194": {
+    "name": "Laço do Destino",
+    "source": "mod"
+  },
+  "195": {
+    "name": "Canto Fúnebre",
+    "source": "mod"
+  },
+  "196": {
+    "name": "Vento Congelante",
+    "source": "go"
+  },
+  "197": {
+    "name": "Detectar",
+    "source": "mod"
+  },
+  "198": {
+    "name": "Rajada de Ossos",
+    "source": "mod"
+  },
+  "199": {
+    "name": "Mirar",
+    "source": "go"
+  },
+  "200": {
+    "name": "Ultraje",
+    "source": "go"
+  },
+  "201": {
+    "name": "Tempestade de Areia",
+    "source": "mod"
+  },
+  "202": {
+    "name": "Gigadreno",
+    "source": "go"
+  },
+  "203": {
+    "name": "Resistir",
+    "source": "mod"
+  },
+  "204": {
+    "name": "Encantar",
+    "source": "go"
+  },
+  "205": {
+    "name": "Rolagem",
+    "source": "go"
+  },
+  "206": {
+    "name": "Golpe Falso",
+    "source": "mod"
+  },
+  "207": {
+    "name": "Arrogância",
+    "source": "mod"
+  },
+  "208": {
+    "name": "Beber Leite",
+    "source": "mod"
+  },
+  "209": {
+    "name": "Faísca",
+    "source": "go"
+  },
+  "210": {
+    "name": "Cortador de Fúria",
+    "source": "go"
+  },
+  "211": {
+    "name": "Asa de Aço",
+    "source": "go"
+  },
+  "212": {
+    "name": "Olhar Maligno",
+    "source": "mod"
+  },
+  "213": {
+    "name": "Atrair",
+    "source": "mod"
+  },
+  "214": {
+    "name": "Falar Dormindo",
+    "source": "mod"
+  },
+  "215": {
+    "name": "Sino Curativo",
+    "source": "mod"
+  },
+  "216": {
+    "name": "Retorno",
+    "source": "go"
+  },
+  "217": {
+    "name": "Presente",
+    "source": "go"
+  },
+  "218": {
+    "name": "Frustração",
+    "source": "go"
+  },
+  "219": {
+    "name": "Salvaguarda",
+    "source": "mod"
+  },
+  "220": {
+    "name": "Divisão de Dor",
+    "source": "mod"
+  },
+  "221": {
+    "name": "Fogo Sagrado",
+    "source": "go"
+  },
+  "222": {
+    "name": "Magnitude",
+    "source": "mod"
+  },
+  "223": {
+    "name": "Soco Dinâmico",
+    "source": "go"
+  },
+  "224": {
+    "name": "Megachifre",
+    "source": "go"
+  },
+  "225": {
+    "name": "Sopro do Dragão",
+    "source": "go"
+  },
+  "226": {
+    "name": "Passar o Bastão",
+    "source": "mod"
+  },
+  "227": {
+    "name": "Bis",
+    "source": "mod"
+  },
+  "228": {
+    "name": "Perseguição",
+    "source": "mod"
+  },
+  "229": {
+    "name": "Giro Rápido",
+    "source": "mod"
+  },
+  "230": {
+    "name": "Aroma Doce",
+    "source": "mod"
+  },
+  "231": {
+    "name": "Cauda de Ferro",
+    "source": "go"
+  },
+  "232": {
+    "name": "Garra de Metal",
+    "source": "go"
+  },
+  "233": {
+    "name": "Arremesso Vital",
+    "source": "mod"
+  },
+  "234": {
+    "name": "Sol da Manhã",
+    "source": "mod"
+  },
+  "235": {
+    "name": "Síntese",
+    "source": "mod"
+  },
+  "236": {
+    "name": "Luar",
+    "source": "mod"
+  },
+  "237": {
+    "name": "Poder Oculto",
+    "source": "go"
+  },
+  "238": {
+    "name": "Golpe Cruzado",
+    "source": "go"
+  },
+  "239": {
+    "name": "Twister",
+    "source": "go"
+  },
+  "240": {
+    "name": "Dança da Chuva",
+    "source": "mod"
+  },
+  "241": {
+    "name": "Dia Ensolarado",
+    "source": "mod"
+  },
+  "242": {
+    "name": "Mastigada",
+    "source": "go"
+  },
+  "243": {
+    "name": "Casaco Espelhado",
+    "source": "go"
+  },
+  "244": {
+    "name": "Autossugestão",
+    "source": "mod"
+  },
+  "245": {
+    "name": "Velocidade Extrema",
+    "source": "mod"
+  },
+  "246": {
+    "name": "Poder Ancestral",
+    "source": "go"
+  },
+  "247": {
+    "name": "Bola Sombria",
+    "source": "go"
+  },
+  "248": {
+    "name": "Visão do Futuro",
+    "source": "go"
+  },
+  "249": {
+    "name": "Esmagamento de Pedras",
+    "source": "go"
+  },
+  "250": {
+    "name": "Redemoinho",
+    "source": "mod"
+  },
+  "251": {
+    "name": "Surra em Grupo",
+    "source": "mod"
+  },
+  "252": {
+    "name": "Golpe Surpresa",
+    "source": "mod"
+  },
+  "253": {
+    "name": "Alvoroço",
+    "source": "mod"
+  },
+  "254": {
+    "name": "Estocar",
+    "source": "mod"
+  },
+  "255": {
+    "name": "Cuspir",
+    "source": "mod"
+  },
+  "256": {
+    "name": "Engolir",
+    "source": "mod"
+  },
+  "257": {
+    "name": "Onda de Calor",
+    "source": "go"
+  },
+  "258": {
+    "name": "Granizo",
+    "source": "mod"
+  },
+  "259": {
+    "name": "Tormento",
+    "source": "mod"
+  },
+  "260": {
+    "name": "Bajular",
+    "source": "mod"
+  },
+  "261": {
+    "name": "Fogo-fátuo",
+    "source": "mod"
+  },
+  "262": {
+    "name": "Lembrança Final",
+    "source": "mod"
+  },
+  "263": {
+    "name": "Fachada",
+    "source": "mod"
+  },
+  "264": {
+    "name": "Soco Focalizado",
+    "source": "mod"
+  },
+  "265": {
+    "name": "Sais Aromáticos",
+    "source": "mod"
+  },
+  "266": {
+    "name": "Siga-me",
+    "source": "mod"
+  },
+  "267": {
+    "name": "Poder da Natureza",
+    "source": "mod"
+  },
+  "268": {
+    "name": "Carregar",
+    "source": "mod"
+  },
+  "269": {
+    "name": "Provocar",
+    "source": "mod"
+  },
+  "270": {
+    "name": "Mão Amiga",
+    "source": "mod"
+  },
+  "271": {
+    "name": "Truque",
+    "source": "mod"
+  },
+  "272": {
+    "name": "Interpretação",
+    "source": "mod"
+  },
+  "273": {
+    "name": "Desejo",
+    "source": "mod"
+  },
+  "274": {
+    "name": "Assistência",
+    "source": "mod"
+  },
+  "275": {
+    "name": "Enraizar",
+    "source": "mod"
+  },
+  "276": {
+    "name": "Superpoder",
+    "source": "go"
+  },
+  "277": {
+    "name": "Casaco Mágico",
+    "source": "mod"
+  },
+  "278": {
+    "name": "Reciclar",
+    "source": "mod"
+  },
+  "279": {
+    "name": "Vingança",
+    "source": "mod"
+  },
+  "280": {
+    "name": "Quebra-telha",
+    "source": "go"
+  },
+  "281": {
+    "name": "Bocejo",
+    "source": "go"
+  },
+  "282": {
+    "name": "Desarmar",
+    "source": "mod"
+  },
+  "283": {
+    "name": "Esforço",
+    "source": "mod"
+  },
+  "284": {
+    "name": "Erupção",
+    "source": "mod"
+  },
+  "285": {
+    "name": "Troca de Habilidade",
+    "source": "mod"
+  },
+  "286": {
+    "name": "Aprisionar",
+    "source": "mod"
+  },
+  "287": {
+    "name": "Revigorar",
+    "source": "mod"
+  },
+  "288": {
+    "name": "Rancor",
+    "source": "mod"
+  },
+  "289": {
+    "name": "Surrupiar",
+    "source": "mod"
+  },
+  "290": {
+    "name": "Poder Secreto",
+    "source": "mod"
+  },
+  "291": {
+    "name": "Mergulhar",
+    "source": "mod"
+  },
+  "292": {
+    "name": "Estocadas de Palma",
+    "source": "mod"
+  },
+  "293": {
+    "name": "Camuflagem",
+    "source": "mod"
+  },
+  "294": {
+    "name": "Cauda Brilhante",
+    "source": "mod"
+  },
+  "295": {
+    "name": "Purga de Esplendor",
+    "source": "go"
+  },
+  "296": {
+    "name": "Bola de Névoa",
+    "source": "go"
+  },
+  "297": {
+    "name": "Dança das Penas",
+    "source": "go"
+  },
+  "298": {
+    "name": "Dança Cambaleante",
+    "source": "mod"
+  },
+  "299": {
+    "name": "Chute Labareda",
+    "source": "go"
+  },
+  "300": {
+    "name": "Banho de Lama",
+    "source": "mod"
+  },
+  "301": {
+    "name": "Bola de Gelo",
+    "source": "mod"
+  },
+  "302": {
+    "name": "Braço de Espinhos",
+    "source": "mod"
+  },
+  "303": {
+    "name": "Preguiça",
+    "source": "mod"
+  },
+  "304": {
+    "name": "Hipervoz",
+    "source": "mod"
+  },
+  "305": {
+    "name": "Presa Venenosa",
+    "source": "go"
+  },
+  "306": {
+    "name": "Garra Esmagadora",
+    "source": "go"
+  },
+  "307": {
+    "name": "Queimadura Explosiva",
+    "source": "go"
+  },
+  "308": {
+    "name": "Hidro Canhão",
+    "source": "go"
+  },
+  "309": {
+    "name": "Meteoro Esmagador",
+    "source": "go"
+  },
+  "310": {
+    "name": "Abismar",
+    "source": "go"
+  },
+  "311": {
+    "name": "Esfera Climática",
+    "source": "go"
+  },
+  "312": {
+    "name": "Aromaterapia",
+    "source": "mod"
+  },
+  "313": {
+    "name": "Lágrimas Falsas",
+    "source": "mod"
+  },
+  "314": {
+    "name": "Cortador de Ar",
+    "source": "go"
+  },
+  "315": {
+    "name": "Superaquecimento",
+    "source": "go"
+  },
+  "316": {
+    "name": "Farejar",
+    "source": "mod"
+  },
+  "317": {
+    "name": "Tumba de Rochas",
+    "source": "go"
+  },
+  "318": {
+    "name": "Vento Prateado",
+    "source": "go"
+  },
+  "319": {
+    "name": "Som de Metal",
+    "source": "go"
+  },
+  "320": {
+    "name": "Assobio de Grama",
+    "source": "mod"
+  },
+  "321": {
+    "name": "Cócegas",
+    "source": "mod"
+  },
+  "322": {
+    "name": "Poder Cósmico",
+    "source": "mod"
+  },
+  "323": {
+    "name": "Tromba d'Água",
+    "source": "mod"
+  },
+  "324": {
+    "name": "Feixe Sinalizador",
+    "source": "go"
+  },
+  "325": {
+    "name": "Soco Sombrio",
+    "source": "go"
+  },
+  "326": {
+    "name": "Extrassensorial",
+    "source": "go"
+  },
+  "327": {
+    "name": "Gancho Celeste",
+    "source": "mod"
+  },
+  "328": {
+    "name": "Fosso de Areia",
+    "source": "go"
+  },
+  "329": {
+    "name": "Zero Absoluto",
+    "source": "mod"
+  },
+  "330": {
+    "name": "Água Barrenta",
+    "source": "go"
+  },
+  "331": {
+    "name": "Projétil de Semente",
+    "source": "go"
+  },
+  "332": {
+    "name": "Ás dos Ares",
+    "source": "go"
+  },
+  "333": {
+    "name": "Lança Congelada",
+    "source": "go"
+  },
+  "334": {
+    "name": "Defesa de Ferro",
+    "source": "mod"
+  },
+  "335": {
+    "name": "Bloquear",
+    "source": "mod"
+  },
+  "336": {
+    "name": "Uivo",
+    "source": "mod"
+  },
+  "337": {
+    "name": "Garra de Dragão",
+    "source": "go"
+  },
+  "338": {
+    "name": "Planta Mortal",
+    "source": "go"
+  },
+  "339": {
+    "name": "Musculação",
+    "source": "mod"
+  },
+  "340": {
+    "name": "Quicar",
+    "source": "mod"
+  },
+  "341": {
+    "name": "Tiro de Lama",
+    "source": "go"
+  },
+  "342": {
+    "name": "Cauda Venenosa",
+    "source": "mod"
+  },
+  "343": {
+    "name": "Cobiça",
+    "source": "mod"
+  },
+  "344": {
+    "name": "Investida Trovão",
+    "source": "go"
+  },
+  "345": {
+    "name": "Folha Mágica",
+    "source": "go"
+  },
+  "346": {
+    "name": "Banho d'Água",
+    "source": "mod"
+  },
+  "347": {
+    "name": "Mente Calma",
+    "source": "mod"
+  },
+  "348": {
+    "name": "Lâmina de Folha",
+    "source": "go"
+  },
+  "349": {
+    "name": "Dança do Dragão",
+    "source": "mod"
+  },
+  "350": {
+    "name": "Explosão de Rocha",
+    "source": "go"
+  },
+  "351": {
+    "name": "Onda de Choque",
+    "source": "mod"
+  },
+  "352": {
+    "name": "Pulso d'Água",
+    "source": "go"
+  },
+  "353": {
+    "name": "Desejo Cruel",
+    "source": "go"
+  },
+  "354": {
+    "name": "Impulso Psíquico",
+    "source": "go"
+  },
+  "355": {
+    "name": "Pouso",
+    "source": "mod"
+  },
+  "356": {
+    "name": "Gravidade",
+    "source": "mod"
+  },
+  "357": {
+    "name": "Olho Milagroso",
+    "source": "mod"
+  },
+  "358": {
+    "name": "Tapa Despertador",
+    "source": "mod"
+  },
+  "359": {
+    "name": "Braço Martelo",
+    "source": "mod"
+  },
+  "360": {
+    "name": "Girobola",
+    "source": "go"
+  },
+  "361": {
+    "name": "Desejo Curativo",
+    "source": "mod"
+  },
+  "362": {
+    "name": "Salmoura",
+    "source": "go"
+  },
+  "363": {
+    "name": "Dádiva Natural",
+    "source": "mod"
+  },
+  "364": {
+    "name": "Finta",
+    "source": "mod"
+  },
+  "365": {
+    "name": "Beliscar",
+    "source": "mod"
+  },
+  "366": {
+    "name": "Vento a Favor",
+    "source": "mod"
+  },
+  "367": {
+    "name": "Acupressão",
+    "source": "mod"
+  },
+  "368": {
+    "name": "Explosão Metálica",
+    "source": "mod"
+  },
+  "369": {
+    "name": "Meia-volta",
+    "source": "mod"
+  },
+  "370": {
+    "name": "Corpo-a-corpo",
+    "source": "go"
+  },
+  "371": {
+    "name": "Revide",
+    "source": "go"
+  },
+  "372": {
+    "name": "Garantia",
+    "source": "mod"
+  },
+  "373": {
+    "name": "Embargo",
+    "source": "mod"
+  },
+  "374": {
+    "name": "Arremessar",
+    "source": "mod"
+  },
+  "375": {
+    "name": "Desvio Psíquico",
+    "source": "mod"
+  },
+  "376": {
+    "name": "Trunfo",
+    "source": "mod"
+  },
+  "377": {
+    "name": "Bloqueio de Cura",
+    "source": "mod"
+  },
+  "378": {
+    "name": "Espremer",
+    "source": "mod"
+  },
+  "379": {
+    "name": "Truque de Poder",
+    "source": "mod"
+  },
+  "380": {
+    "name": "Ácido Gástrico",
+    "source": "mod"
+  },
+  "381": {
+    "name": "Canto da Sorte",
+    "source": "mod"
+  },
+  "382": {
+    "name": "Eu Primeiro",
+    "source": "mod"
+  },
+  "383": {
+    "name": "Copião",
+    "source": "mod"
+  },
+  "384": {
+    "name": "Troca de Poder",
+    "source": "mod"
+  },
+  "385": {
+    "name": "Troca de Defesa",
+    "source": "mod"
+  },
+  "386": {
+    "name": "Punição",
+    "source": "mod"
+  },
+  "387": {
+    "name": "Último Recurso",
+    "source": "go"
+  },
+  "388": {
+    "name": "Semente da Aflição",
+    "source": "mod"
+  },
+  "389": {
+    "name": "Soco Enganador",
+    "source": "go"
+  },
+  "390": {
+    "name": "Espinhos Tóxicos",
+    "source": "mod"
+  },
+  "391": {
+    "name": "Troca de Corações",
+    "source": "mod"
+  },
+  "392": {
+    "name": "Aqua Anel",
+    "source": "mod"
+  },
+  "393": {
+    "name": "Levitação Magnética",
+    "source": "mod"
+  },
+  "394": {
+    "name": "Blitz Flamejante",
+    "source": "mod"
+  },
+  "395": {
+    "name": "Palma da Força",
+    "source": "go"
+  },
+  "396": {
+    "name": "Aura Esférica",
+    "source": "go"
+  },
+  "397": {
+    "name": "Polir Rocha",
+    "source": "mod"
+  },
+  "398": {
+    "name": "Golpe Envenenado",
+    "source": "go"
+  },
+  "399": {
+    "name": "Pulso Sombrio",
+    "source": "go"
+  },
+  "400": {
+    "name": "Talho Noturno",
+    "source": "go"
+  },
+  "401": {
+    "name": "Aqua Cauda",
+    "source": "go"
+  },
+  "402": {
+    "name": "Bomba de Sementes",
+    "source": "go"
+  },
+  "403": {
+    "name": "Golpe de Ar",
+    "source": "go"
+  },
+  "404": {
+    "name": "Tesoura X",
+    "source": "go"
+  },
+  "405": {
+    "name": "Zumbido de Inseto",
+    "source": "go"
+  },
+  "406": {
+    "name": "Pulso do Dragão",
+    "source": "go"
+  },
+  "407": {
+    "name": "Investida do Dragão",
+    "source": "mod"
+  },
+  "408": {
+    "name": "Gema Poderosa",
+    "source": "go"
+  },
+  "409": {
+    "name": "Soco Dreno",
+    "source": "go"
+  },
+  "410": {
+    "name": "Onda de Vácuo",
+    "source": "mod"
+  },
+  "411": {
+    "name": "Explosão Focalizada",
+    "source": "go"
+  },
+  "412": {
+    "name": "Bola de Energia",
+    "source": "go"
+  },
+  "413": {
+    "name": "Pássaro Bravo",
+    "source": "go"
+  },
+  "414": {
+    "name": "Poder da Terra",
+    "source": "go"
+  },
+  "415": {
+    "name": "Troca Relâmpago",
+    "source": "mod"
+  },
+  "416": {
+    "name": "Gigaimpacto",
+    "source": "go"
+  },
+  "417": {
+    "name": "Plano Maligno",
+    "source": "mod"
+  },
+  "418": {
+    "name": "Soco Projétil",
+    "source": "go"
+  },
+  "419": {
+    "name": "Avalanche",
+    "source": "go"
+  },
+  "420": {
+    "name": "Caco de Gelo",
+    "source": "go"
+  },
+  "421": {
+    "name": "Garra Sombria",
+    "source": "go"
+  },
+  "422": {
+    "name": "Presa Trovejante",
+    "source": "go"
+  },
+  "423": {
+    "name": "Presa de Gelo",
+    "source": "go"
+  },
+  "424": {
+    "name": "Presas de Fogo",
+    "source": "go"
+  },
+  "425": {
+    "name": "Furtividade nas Sombras",
+    "source": "go"
+  },
+  "426": {
+    "name": "Bomba de Lama",
+    "source": "go"
+  },
+  "427": {
+    "name": "Corte Psíquico",
+    "source": "go"
+  },
+  "428": {
+    "name": "Cabeçada Zen",
+    "source": "go"
+  },
+  "429": {
+    "name": "Tiro no Espelho",
+    "source": "go"
+  },
+  "430": {
+    "name": "Canhão de Flash",
+    "source": "go"
+  },
+  "431": {
+    "name": "Escalada",
+    "source": "mod"
+  },
+  "432": {
+    "name": "Dispersar Névoa",
+    "source": "mod"
+  },
+  "433": {
+    "name": "Sala de Truques",
+    "source": "mod"
+  },
+  "434": {
+    "name": "Meteoro do Dragão",
+    "source": "go"
+  },
+  "435": {
+    "name": "Descarga",
+    "source": "go"
+  },
+  "436": {
+    "name": "Jorro de Lava",
+    "source": "mod"
+  },
+  "437": {
+    "name": "Tempestade de Folhas",
+    "source": "go"
+  },
+  "438": {
+    "name": "Chicote Poderoso",
+    "source": "go"
+  },
+  "439": {
+    "name": "Demolidor de Pedras",
+    "source": "go"
+  },
+  "440": {
+    "name": "Corte-veneno",
+    "source": "go"
+  },
+  "441": {
+    "name": "Tiro de Sujeira",
+    "source": "go"
+  },
+  "442": {
+    "name": "Cabeça de Ferro",
+    "source": "go"
+  },
+  "443": {
+    "name": "Bomba Ímã",
+    "source": "go"
+  },
+  "444": {
+    "name": "Gume de Pedra",
+    "source": "go"
+  },
+  "445": {
+    "name": "Cativar",
+    "source": "mod"
+  },
+  "446": {
+    "name": "Pedras Furtivas",
+    "source": "mod"
+  },
+  "447": {
+    "name": "Nó de Grama",
+    "source": "go"
+  },
+  "448": {
+    "name": "Tagarelice",
+    "source": "mod"
+  },
+  "449": {
+    "name": "Julgamento",
+    "source": "mod"
+  },
+  "450": {
+    "name": "Picada",
+    "source": "go"
+  },
+  "451": {
+    "name": "Carga de Raio",
+    "source": "go"
+  },
+  "452": {
+    "name": "Martelo de Madeira",
+    "source": "mod"
+  },
+  "453": {
+    "name": "Aqua Jato",
+    "source": "go"
+  },
+  "454": {
+    "name": "Ordem de Ataque",
+    "source": "mod"
+  },
+  "455": {
+    "name": "Ordem de Defesa",
+    "source": "mod"
+  },
+  "456": {
+    "name": "Ordem de Cura",
+    "source": "mod"
+  },
+  "457": {
+    "name": "Cabeçada Brutal",
+    "source": "mod"
+  },
+  "458": {
+    "name": "Golpe Duplo",
+    "source": "mod"
+  },
+  "459": {
+    "name": "Rugido do Tempo",
+    "source": "go"
+  },
+  "460": {
+    "name": "Laceração Espacial",
+    "source": "go"
+  },
+  "461": {
+    "name": "Dança Lunar",
+    "source": "mod"
+  },
+  "462": {
+    "name": "Aperto Esmagador",
+    "source": "go"
+  },
+  "463": {
+    "name": "Tempestade de Magma",
+    "source": "go"
+  },
+  "464": {
+    "name": "Vazio Sombrio",
+    "source": "mod"
+  },
+  "465": {
+    "name": "Semente Ofuscante",
+    "source": "go"
+  },
+  "466": {
+    "name": "Vento Ominoso",
+    "source": "go"
+  },
+  "467": {
+    "name": "Força das Sombras",
+    "source": "go"
+  },
+  "468": {
+    "name": "Afiar Garras",
+    "source": "mod"
+  },
+  "469": {
+    "name": "Guarda Ampla",
+    "source": "mod"
+  },
+  "470": {
+    "name": "Divisão de Defesa",
+    "source": "mod"
+  },
+  "471": {
+    "name": "Divisão de Poder",
+    "source": "mod"
+  },
+  "472": {
+    "name": "Sala Maravilhosa",
+    "source": "mod"
+  },
+  "473": {
+    "name": "Choque Psíquico",
+    "source": "go"
+  },
+  "474": {
+    "name": "Choque Venenoso",
+    "source": "mod"
+  },
+  "475": {
+    "name": "Autotomia",
+    "source": "mod"
+  },
+  "476": {
+    "name": "Pó Irritante",
+    "source": "mod"
+  },
+  "477": {
+    "name": "Telecinese",
+    "source": "mod"
+  },
+  "478": {
+    "name": "Sala Mágica",
+    "source": "mod"
+  },
+  "479": {
+    "name": "Derrubada",
+    "source": "go"
+  },
+  "480": {
+    "name": "Arremesso Violento",
+    "source": "mod"
+  },
+  "481": {
+    "name": "Rajada de Chamas",
+    "source": "go"
+  },
+  "482": {
+    "name": "Onda de Lama",
+    "source": "go"
+  },
+  "483": {
+    "name": "Dança Vibrante",
+    "source": "mod"
+  },
+  "484": {
+    "name": "Golpe Pesado",
+    "source": "go"
+  },
+  "485": {
+    "name": "Barulho Sincronizado",
+    "source": "go"
+  },
+  "486": {
+    "name": "Bola Elétrica",
+    "source": "mod"
+  },
+  "487": {
+    "name": "Encharcar",
+    "source": "mod"
+  },
+  "488": {
+    "name": "Ataque de Chamas",
+    "source": "go"
+  },
+  "489": {
+    "name": "Enroscar",
+    "source": "mod"
+  },
+  "490": {
+    "name": "Movimento Baixo",
+    "source": "go"
+  },
+  "491": {
+    "name": "Spray Ácido",
+    "source": "go"
+  },
+  "492": {
+    "name": "Jogo Sujo",
+    "source": "go"
+  },
+  "493": {
+    "name": "Raio Simples",
+    "source": "mod"
+  },
+  "494": {
+    "name": "Ritmo Contagiante",
+    "source": "mod"
+  },
+  "495": {
+    "name": "Você Primeiro",
+    "source": "mod"
+  },
+  "496": {
+    "name": "Coro",
+    "source": "mod"
+  },
+  "497": {
+    "name": "Voz Ecoante",
+    "source": "mod"
+  },
+  "498": {
+    "name": "Desgastar",
+    "source": "mod"
+  },
+  "499": {
+    "name": "Névoa Purificadora",
+    "source": "mod"
+  },
+  "500": {
+    "name": "Poder Acumulado",
+    "source": "mod"
+  },
+  "501": {
+    "name": "Guarda Rápida",
+    "source": "mod"
+  },
+  "502": {
+    "name": "Troca de Aliado",
+    "source": "mod"
+  },
+  "503": {
+    "name": "Escaldada",
+    "source": "go"
+  },
+  "504": {
+    "name": "Quebra-concha",
+    "source": "mod"
+  },
+  "505": {
+    "name": "Pulso Curativo",
+    "source": "mod"
+  },
+  "506": {
+    "name": "Feitiço",
+    "source": "go"
+  },
+  "507": {
+    "name": "Queda Livre",
+    "source": "mod"
+  },
+  "508": {
+    "name": "Troca de Marcha",
+    "source": "mod"
+  },
+  "509": {
+    "name": "Arremesso Circular",
+    "source": "mod"
+  },
+  "510": {
+    "name": "Incinerar",
+    "source": "go"
+  },
+  "511": {
+    "name": "Suprimir",
+    "source": "mod"
+  },
+  "512": {
+    "name": "Acrobático",
+    "source": "go"
+  },
+  "513": {
+    "name": "Reflexo de Tipo",
+    "source": "mod"
+  },
+  "514": {
+    "name": "Retaliação",
+    "source": "mod"
+  },
+  "515": {
+    "name": "Última Cartada",
+    "source": "mod"
+  },
+  "516": {
+    "name": "Conceder",
+    "source": "mod"
+  },
+  "517": {
+    "name": "Inferno",
+    "source": "mod"
+  },
+  "518": {
+    "name": "Pacto da Água",
+    "source": "mod"
+  },
+  "519": {
+    "name": "Pacto do Fogo",
+    "source": "mod"
+  },
+  "520": {
+    "name": "Pacto da Grama",
+    "source": "mod"
+  },
+  "521": {
+    "name": "Troca Elétrica",
+    "source": "go"
+  },
+  "522": {
+    "name": "Ira de Inseto",
+    "source": "go"
+  },
+  "523": {
+    "name": "Tremor",
+    "source": "go"
+  },
+  "524": {
+    "name": "Respiração de Gelo",
+    "source": "go"
+  },
+  "525": {
+    "name": "Cauda do Dragão",
+    "source": "go"
+  },
+  "526": {
+    "name": "Empolgação",
+    "source": "mod"
+  },
+  "527": {
+    "name": "Eletroteia",
+    "source": "mod"
+  },
+  "528": {
+    "name": "Ataque Selvagem",
+    "source": "go"
+  },
+  "529": {
+    "name": "Furação",
+    "source": "go"
+  },
+  "530": {
+    "name": "Cutilada Dupla",
+    "source": "mod"
+  },
+  "531": {
+    "name": "Estampa de Coração",
+    "source": "go"
+  },
+  "532": {
+    "name": "Chifre Dreno",
+    "source": "mod"
+  },
+  "533": {
+    "name": "Espada Sagrada",
+    "source": "go"
+  },
+  "534": {
+    "name": "Concha Navalha",
+    "source": "go"
+  },
+  "535": {
+    "name": "Pancada Ardente",
+    "source": "mod"
+  },
+  "536": {
+    "name": "Tornado de Folhas",
+    "source": "go"
+  },
+  "537": {
+    "name": "Rolo Compressor",
+    "source": "mod"
+  },
+  "538": {
+    "name": "Guarda de Algodão",
+    "source": "mod"
+  },
+  "539": {
+    "name": "Torpor Noturno",
+    "source": "mod"
+  },
+  "540": {
+    "name": "Golpe Psíquico",
+    "source": "go"
+  },
+  "541": {
+    "name": "Tapa de Cauda",
+    "source": "mod"
+  },
+  "542": {
+    "name": "Furacão",
+    "source": "go"
+  },
+  "543": {
+    "name": "Investida de Cabeça",
+    "source": "mod"
+  },
+  "544": {
+    "name": "Engrenagem Dupla",
+    "source": "mod"
+  },
+  "545": {
+    "name": "Tiro Incandescente",
+    "source": "mod"
+  },
+  "546": {
+    "name": "Rajada Tecnológica",
+    "source": "go"
+  },
+  "547": {
+    "name": "Canção Ancestral",
+    "source": "mod"
+  },
+  "548": {
+    "name": "Espada Secreta",
+    "source": "mod"
+  },
+  "549": {
+    "name": "Glaciar",
+    "source": "go"
+  },
+  "550": {
+    "name": "Investida do Raio",
+    "source": "mod"
+  },
+  "551": {
+    "name": "Chama Azul",
+    "source": "mod"
+  },
+  "552": {
+    "name": "Dança Flamejante",
+    "source": "mod"
+  },
+  "553": {
+    "name": "Choque Congelante",
+    "source": "go"
+  },
+  "554": {
+    "name": "Queimadura de Gelo",
+    "source": "go"
+  },
+  "555": {
+    "name": "Rosnado",
+    "source": "go"
+  },
+  "556": {
+    "name": "Queda de Gelo",
+    "source": "mod"
+  },
+  "557": {
+    "name": "Criação V",
+    "source": "go"
+  },
+  "558": {
+    "name": "Chama da Fusão",
+    "source": "go"
+  },
+  "559": {
+    "name": "Raio de Fusão",
+    "source": "go"
+  }
+}

@@ -1,0 +1,11 @@
+0 = Equipe Plasma: Hmm. Bem forte...{BE01}\nMas vocês só são fortes porque\nvocês Treinadores controlam os Pokémon!{BE01}
+1 = Cheren: Então, se vocês querem\nlibertar os Pokémon...{BE01}\nSe é isso que vocês querem, deviam\ncomeçar pelos seus próprios.{BE01}\nMas tirar os Pokémon das pessoas à força\nnão é certo.{BE01}\nIsso não é força de verdade!{BE01}
+2 = Equipe Plasma: Opa, aí estão vocês!{BE01}\nAchamos aquilo que estávamos procurando.\nJá podemos ir em direção à torre!{BE01}
+3 = Escutem só! A Equipe Plasma\nobteve o poder de mudar este mundo{BE00}\ne acabar com o controle humano sobre Pokémon.{BE01}
+4 = Equipe Plasma: Isso mesmo!{BE01}\nPrecisamos usar a força para corrigir\nos erros do mundo.{BE01}\nAgora, vamos nos reunir ao redor\ndo nosso rei. Nosso senhor N!{BE01}
+5 = Cheren: Esses caras... Não sei o que eles\nencontraram, mas eles se esforçam ao máximo{BE00}\npra ganhar poder e causar problemas.{BE00}\nQue pessoal mais chato...{BE01}
+6 = {0100:0000}...\nVou ficar aqui\npor um tempo.{BE01}\nQuero pensar um pouco sobre o que\no Campeão me perguntou...{BE01}\nO que quero fazer com meu poder\ndepois de ficar forte?{BE01}\nE por que quero ser forte em primeiro lugar?{BE01}
+7 = {0100:0000}...\nVou ficar aqui\npor um tempo.{BE01}\nQuero pensar um pouco sobre o que\no Campeão me perguntou...{BE01}\nO que quero fazer com meu poder\ndepois de ficar forte?{BE01}\nE por que quero ser forte em primeiro lugar?
+8 = Se procurar por algo num lugar vazio\ncomo este, você pode descobrir coisas!
+9 = Se procurar por algo num lugar vazio\ncomo este, você pode descobrir coisas!{BE01}\nTipo esse Fóssil que acabei de achar! Aceite!{BE01}
+10 = Se voltar amanhã, talvez consiga\nachar um Fóssil pra chamar de seu.{BE00}\nEntão venha brincar aqui se quiser!
