@@ -12,6 +12,7 @@ HOST_BUILD="$BUILD/host"
 OUT="$BUILD/out"
 DIST="$ROOT/dist/eidos-nintendo-switch.zip"
 JOBS="${JOBS:-8}"
+RELAY="${EIDOS_DEFAULT_RELAY:-tls://relay.project-holon.com:20609}"
 
 source "$ROOT/scripts/switch/path.sh"
 assert_physical_paths "$BUILD" "$BUILD/module" "$HOST_BUILD" "$OUT" "$ROOT/dist" "$DIST"
@@ -41,6 +42,7 @@ uv run -q --no-project python "$ROOT/tools/build64.py" \
     --aletheia-root "$TC/src/aletheia" \
     --data-root "$BUILD/no-game-data/extract/data" \
     --sdl3-prefix "$SDL3_PREFIX" \
+    --relay "$RELAY" \
     --release --generate --fast --host-jobs "$JOBS"
 
 cmake -S "$ROOT/host" -B "$HOST_BUILD" \
