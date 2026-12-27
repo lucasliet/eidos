@@ -82,7 +82,7 @@ for f in $SRC/gl_imports.c $WABT/wasm-rt-impl.c $WABT/wasm-rt-mem-impl.c \
          $ROOT/host/main.c $ROOT/host/fiber.c $ROOT/host/par.c $ROOT/host/net.c \
          $ROOT/host/wasi.c $ROOT/host/sdl.c $ROOT/host/sdl_gpu.c $ROOT/host/speech.c $ROOT/host/pick_switch.c \
          $ROOT/install/location.c $ROOT/sdk/plat_save.c $ROOT/sdk/plat_dir.c $ROOT/sdk/crash_log.c $ROOT/sdk/discord_ipc.c \
-         $HERE/sdl3_on_sdl2.c $HERE/sdl3_gpu_stubs.c $HERE/vmem.c $HERE/gl_read.c $HERE/nx_audio.c; do
+         $HERE/sdl3_on_sdl2.c $HERE/sdl3_gpu_stubs.c $HERE/vmem.c $HERE/gl_read.c $HERE/touch_mouse.c $HERE/nx_audio.c; do
     object=$OUT/host/$(basename $f .c).o
     if [ "$(realpath -m "$object")" != "$object" ]; then
         echo "host/switch/build.sh: object path must not cross symlinks: $object" >&2
