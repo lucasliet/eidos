@@ -549,6 +549,7 @@ Leaf = Leaf
 Learn = Aprender
 Leave = Sair
 Left = Esquerda
+Left %u = Restam %u
 Left out. = Deixado de fora.
 Left/Right switches the mode. The rows below and the text above change with it. = Esquerda/Direita alterna o modo. As linhas abaixo e o texto acima mudam junto.
 Left/Right: choose = Esquerda/Direita: escolher

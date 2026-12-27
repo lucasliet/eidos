@@ -524,6 +524,7 @@ Speech and beeps =
 With a screen reader: short tones = 
 Up = 
 Down = 
+Left %u = 
 Left = 
 Right = 
 Window mode = 
