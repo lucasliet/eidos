@@ -69,6 +69,11 @@ They install inside the Ubuntu WSL distribution, so Windows stays clean.
 
 ## The Switch build
 
+For a contained Linux x86_64 build with every downloaded dependency under
+`.toolchain/`, use `scripts/switch/setup-toolchain.sh` and
+`scripts/switch/build.sh` ([switch-toolchain.md](switch-toolchain.md)). This
+route needs neither Docker nor a system devkitPro installation.
+
 `host/switch/build.sh <host build dir> <wabt source> <SDL3 include dir>
 <out dir>`, in devkitPro's image, makes `eidos.nro` from a 64-bit host
 build made with `EIDOS_HOST_BOUNDS_CHECKS=ON` (its `game_*.c`, `game.h`

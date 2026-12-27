@@ -167,11 +167,15 @@ def main():
     sdl = sdl3_prefix(a.sdl3_prefix)
     build = os.path.abspath(a.build_dir)
     mod, host = os.path.join(build, "module"), os.path.join(build, "host")
-    gen = ["-G", "Ninja"] if shutil.which("ninja") else []
+    ninja = shutil.which("ninja")
+    gen = ["-G", "Ninja", "-DCMAKE_MAKE_PROGRAM=%s" % ninja] if ninja else []
 
     # stage one: the module
     sdk = t["WASI_SDK_PREFIX"]
     args = ["cmake", "-S", ROOT, "-B", mod] + gen + [
+        "-DCMAKE_FIND_USE_PACKAGE_REGISTRY=OFF",
+        "-DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=ON",
+        "-DPython3_EXECUTABLE=%s" % sys.executable,
         "-DCMAKE_TOOLCHAIN_FILE=%s/share/cmake/wasi-sdk-p1.cmake" % sdk,
         "-DWASI_SDK_PREFIX=%s" % sdk,
         "-DCMAKE_C_FLAGS=%s" % " ".join([MODULE_FLAGS] + ["-D" + d for d in a.define]),
@@ -208,6 +212,9 @@ def main():
 
     # stage two: the program
     args = ["cmake", "-S", os.path.join(ROOT, "host"), "-B", host] + gen + [
+        "-DCMAKE_FIND_USE_PACKAGE_REGISTRY=OFF",
+        "-DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=ON",
+        "-DPython3_EXECUTABLE=%s" % sys.executable,
         "-DEIDOS_WASM_MODULE=%s" % os.path.join(mod, "eidos_boot.wasm"),
         "-DWABT_ROOT=%s" % t["WABT_ROOT"], "-DWASM2C=%s" % t["WASM2C"],
         "-DWASM_OPT=%s" % t["WASM_OPT"], "-DSDL3_PREFIX=%s" % sdl,

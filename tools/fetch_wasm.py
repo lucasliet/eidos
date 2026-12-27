@@ -180,10 +180,13 @@ def build_wasm2c(cache, src):
         return tool
     os.makedirs(out, exist_ok=True)
     args = ["cmake", "-S", src, "-B", out, "-DCMAKE_BUILD_TYPE=Release",
+            "-DCMAKE_FIND_USE_PACKAGE_REGISTRY=OFF",
+            "-DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=ON",
             "-DBUILD_TESTS=OFF", "-DBUILD_LIBWASM=OFF", "-DUSE_INTERNAL_SHA256=ON",
             "-DWITH_WASI=OFF"]
-    if shutil.which("ninja"):
-        args += ["-G", "Ninja"]
+    ninja = shutil.which("ninja")
+    if ninja:
+        args += ["-G", "Ninja", "-DCMAKE_MAKE_PROGRAM=%s" % ninja]
     subprocess.check_call(args)
     subprocess.check_call(["cmake", "--build", out, "--target", "wasm2c", "--parallel"])
     with open(stamp, "w") as f:

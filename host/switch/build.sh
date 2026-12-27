@@ -18,7 +18,26 @@ HERE=$ROOT/host/switch
 DKA=$DEVKITPRO/devkitA64/bin/aarch64-none-elf
 PORT=$DEVKITPRO/portlibs/switch
 JOBS=${JOBS:-8}
-mkdir -p $OUT/game $OUT/host
+case "$SRC$WABT$SDL3$OUT$ROOT$DEVKITPRO" in
+    *[!A-Za-z0-9_./-]*) echo "host/switch/build.sh: paths contain unsafe characters" >&2; exit 1 ;;
+esac
+for output in "$OUT" "$OUT/game" "$OUT/host"; do
+    if [ "$(realpath -m "$output")" != "$output" ]; then
+        echo "host/switch/build.sh: output path must not cross symlinks: $output" >&2
+        exit 1
+    fi
+done
+mkdir -p "$OUT/game" "$OUT/host"
+for output in "$OUT/eidos.elf" "$OUT/eidos.nro" "$OUT/eidos.nacp" \
+              "$OUT/eidos.map" "$OUT/link.log" "$OUT/sdl2_names.txt" \
+              "$OUT/sdl2_rename.txt" "$OUT/sdl2_rename.h" "$OUT/libSDL2_s2.a" \
+              "$OUT/game/flags.txt"; do
+    if [ "$(realpath -m "$output")" != "$output" ]; then
+        echo "host/switch/build.sh: output file must not cross symlinks: $output" >&2
+        exit 1
+    fi
+done
+rm -f "$OUT/eidos.elf" "$OUT/eidos.nro"
 
 ARCH="-march=armv8-a+crc+crypto -mtune=cortex-a57 -mtp=soft -fPIE"
 # The module's memory (docs/consoles.md, "Memory checks"): guard pages by
@@ -54,9 +73,7 @@ if [ "$(cat $OUT/game/flags.txt 2>/dev/null)" != "$COMMON" ]; then
     rm -f $OUT/game/*.o
     printf '%s' "$COMMON" > $OUT/game/flags.txt
 fi
-ls $SRC/game_*.c | xargs -P $JOBS -I{} sh -c '
-  o=$OUT/game/$(basename {} .c).o
-  [ $o -nt {} ] || $DKA-gcc $COMMON -c {} -o $o || echo "FAIL {}"'
+ls $SRC/game_*.c | xargs -P "$JOBS" -I{} sh "$HERE/compile_game.sh" {}
 echo "game: $(( $(date +%s) - start )) s"
 
 # 3. the runtime, the host and the layer
@@ -66,8 +83,17 @@ for f in $SRC/gl_imports.c $WABT/wasm-rt-impl.c $WABT/wasm-rt-mem-impl.c \
          $ROOT/host/wasi.c $ROOT/host/sdl.c $ROOT/host/sdl_gpu.c $ROOT/host/speech.c $ROOT/host/pick_switch.c \
          $ROOT/install/location.c $ROOT/sdk/plat_save.c $ROOT/sdk/plat_dir.c $ROOT/sdk/crash_log.c $ROOT/sdk/discord_ipc.c \
          $HERE/sdl3_on_sdl2.c $HERE/sdl3_gpu_stubs.c $HERE/vmem.c $HERE/gl_read.c $HERE/nx_audio.c; do
-    $DKA-gcc $HOSTF -c $f -o $OUT/host/$(basename $f .c).o
+    object=$OUT/host/$(basename $f .c).o
+    if [ "$(realpath -m "$object")" != "$object" ]; then
+        echo "host/switch/build.sh: object path must not cross symlinks: $object" >&2
+        exit 1
+    fi
+    $DKA-gcc $HOSTF -c $f -o "$object"
 done
+if [ "$(realpath -m "$OUT/host/sdl2_side.o")" != "$OUT/host/sdl2_side.o" ]; then
+    echo "host/switch/build.sh: object path must not cross symlinks" >&2
+    exit 1
+fi
 $DKA-gcc $COMMON -I$HERE -include $OUT/sdl2_rename.h -c $HERE/sdl2_side.c -o $OUT/host/sdl2_side.o
 
 # 4. the program: SDL2's own libraries (Mesa's EGL and GLES, libnx) by its
@@ -77,7 +103,7 @@ $DKA-gcc -specs=$DEVKITPRO/libnx/switch.specs $ARCH -Wl,--gc-sections -Wl,-Map,$
     -o $OUT/eidos.elf $OUT/game/*.o $OUT/host/*.o \
     $OUT/libSDL2_s2.a -L$PORT/lib $LIBS -L$DEVKITPRO/libnx/lib -lnx -lstdc++ -lm 2> $OUT/link.log \
     || { grep -o "undefined reference to .*" $OUT/link.log | sort | uniq -c | sort -rn | head -40; exit 1; }
-$DEVKITPRO/tools/bin/nacptool --create "eidos" "Project Holon" "${EIDOS_VERSION:-0.2.4}" $OUT/eidos.nacp
+$DEVKITPRO/tools/bin/nacptool --create "${NRO_TITLE:-Pokémon Black}" "Project Holon" "${EIDOS_VERSION:-0.2.4}" $OUT/eidos.nacp
 $DEVKITPRO/tools/bin/elf2nro $OUT/eidos.elf $OUT/eidos.nro --nacp=$OUT/eidos.nacp \
     --icon=$HERE/icon.jpg
 ls -l $OUT/eidos.elf $OUT/eidos.nro

@@ -45,7 +45,7 @@ is changed with it. A finished plan moves to `archive/`.
 | [accessibility-sweep.md](accessibility-sweep.md) | the test that walks everywhere by speech alone: how to run it, the last results |
 | [accessibility.md](accessibility.md), [accessibility-players.md](accessibility-players.md), [accessibility-screens.md](accessibility-screens.md) | speech and navigation for players who cannot see the screen: the code, the player's page, and every screen with what speaks there |
 | [platforms.md](platforms.md) | each system: what it runs, what differs |
-| [consoles.md](consoles.md) | the Switch, the Vita and the PS4 |
+| [consoles.md](consoles.md), [switch-toolchain.md](switch-toolchain.md) | the Switch, the Vita and the PS4; the contained Switch build |
 | [installer.md](installer.md) | the first run and the ROM |
 | [distribution.md](distribution.md) | folders, profiles, saves, a game without the launcher |
 | [launcher.md](launcher.md) | the launcher |
