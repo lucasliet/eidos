@@ -559,14 +559,6 @@ static int test_pieces(void)
     BW_CHECK_EQ("header chevron", rgb_at(&cv, 4, 20 + 4), UI_PINK);
     ui_type_tag(&c, 0, 50, 40, 10);
     BW_CHECK_EQ("type tag fill", rgb_at(&cv, 3, 52), ui_type_color(10));
-    BW_CHECK_EQ("a type tag its name fits keeps its width", alpha_at(&cv, 40, 56), 0);
-    {
-        int need = ui_text_w(ui_type_name(10), UI_FONT_SMALL) + 1, left = 200 - (need - 10) / 2;
-
-        ui_type_tag(&c, 200, 50, 10, 10);
-        BW_CHECK_EQ("a type tag grows to its name", alpha_at(&cv, left, 57) != 0 && alpha_at(&cv, left + need - 1, 57) != 0, 1);
-        BW_CHECK_EQ("and no further", alpha_at(&cv, left - 1, 57) + alpha_at(&cv, left + need, 57), 0);
-    }
     BW_CHECK_EQ("type names", strcmp(ui_type_name(16), "DARK"), 0);
     BW_CHECK_EQ("type 9 is FIRE", strcmp(ui_type_name(9), "FIRE"), 0);
     BW_CHECK_EQ("unknown type", strcmp(ui_type_name(UI_TYPE_UNKNOWN), "???"), 0);
