@@ -12,7 +12,7 @@ HOST_BUILD="$BUILD/host"
 OUT="$BUILD/out"
 DIST="$ROOT/dist/eidos-nintendo-switch.zip"
 JOBS="${JOBS:-8}"
-RELAY="${EIDOS_DEFAULT_RELAY:-tls://relay.project-holon.com:20609}"
+RELAY="${EIDOS_DEFAULT_RELAY:-relay.project-holon.com:20609}"
 
 source "$ROOT/scripts/switch/path.sh"
 assert_physical_paths "$BUILD" "$BUILD/module" "$HOST_BUILD" "$OUT" "$ROOT/dist" "$DIST"
